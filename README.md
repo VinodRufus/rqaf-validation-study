@@ -108,4 +108,4 @@ Code: MIT (`LICENSE`). Data, run logs and results: CC BY 4.0 (`LICENSE-DATA`). C
 
 ## Archival release
 
-This repository is archived on Zenodo. Concept DOI (always resolves to the latest version): https://doi.org/10.5281/zenodo.23443782. Version DOI for v1.0.1 (Version 1 only, withdrawn results): https://doi.org/10.5281/zenodo.23443783. The concept DOI will resolve to release 2.0.0 once Zenodo has archived it.
+This repository is archived on Zenodo. Concept DOI (always resolves to the latest version): https://doi.org/10.5281/zenodo.23443782. Version DOI for v1.0.1 (Version 1 only, withdrawn results): https://doi.org/10.5281/zenodo.23443783. Version DOI for v2.0.0 (all versions, Version 3 current): https://doi.org/10.5281/zenodo.25822114.
