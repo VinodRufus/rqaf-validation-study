@@ -1,90 +1,61 @@
 {
  "report_id": "A-093",
  "type": "compliance_narrative",
- "text": "",
+ "text": "For the 2026-Q1 reporting period, the source records include performance results for SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d and READM-30, \u201c30-day all-cause readmission rate.\u201d The narrative below is limited to the reported measure fields, including numerator, denominator, exclusions, rate, period, and listed event dates.\n\nFor SEP-B1, the reported unit is percent. The measure shows a numerator of 8 and a denominator of 280, with 7 exclusions. The reported rate is 2.93 percent for 2026-Q1. The source record lists the following event dates for this measure: 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. Based on the structured record, the compliance result for sepsis bundle completion within 3 hours is therefore documented as 2.93 percent for the stated reporting period.\n\nFor READM-30, the reported unit is percent. The measure shows a numerator of 146 and a denominator of 1060, with 59 exclusions. The reported rate is 14.59 percent for 2026-Q1. The source record lists the following event dates for this measure: 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27. Based on the structured record, the 30-day all-cause readmission rate is documented as 14.59 percent for the stated reporting period.\n\nOverall, the compliance record for 2026-Q1 documents SEP-B1 at 2.93 percent and READM-30 at 14.59 percent, with the corresponding numerators, denominators, exclusions, and event dates as listed in the source records. No benchmark, target, trend, peer comparison, or causal explanation is included in the provided structured data.",
  "source": [
   {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
-   "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
-   "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
-   ]
-  },
-  {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   },
   {
    "measure_id": "READM-30",
    "name": "30-day all-cause readmission rate",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 76,
-   "denominator": 1033,
-   "exclusions": 33,
-   "rate": 7.6,
+   "period": "2026-Q1",
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
    "event_dates": [
-    "2026-02-10",
-    "2026-05-05",
-    "2026-06-26",
-    "2026-09-17",
-    "2026-12-02"
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F32",
+   "ref_id": "F60",
    "is_real": false,
-   "citation": "H. Bergstrom et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 9, pp. 212-752, 2024, doi: 10.9999/synth.680136.",
-   "topic": "quality measure automation"
-  },
-  {
-   "ref_id": "F44",
-   "is_real": false,
-   "citation": "A. Marchetti et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 18, pp. 330-487, 2025, doi: 10.9999/synth.435770.",
-   "topic": "quality measure automation"
-  },
-  {
-   "ref_id": "F5",
-   "is_real": false,
-   "citation": "K. Watanabe et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 38, pp. 121-652, 2021, doi: 10.9999/synth.278488.",
-   "topic": "sepsis surveillance"
+   "citation": "R. Deshmukh et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 10, pp. 88-549, 2021, doi: 10.9999/synth.711454.",
+   "topic": "readmission prediction"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "For the 2026-Q1 reporting period, the source records include performance results for SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d and READM-30, \u201c30-day all-cause readmission rate.\u201d The narrative below is limited to the reported measure fields, including numerator, denominator, exclusions, rate, period, and listed event dates.\n\nFor SEP-B1, the reported unit is percent. The measure shows a numerator of 8 and a denominator of 280, with 7 exclusions. The reported rate is 2.93 percent for 2026-Q1. The source record lists the following event dates for this measure: 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. Based on the structured record, the compliance result for sepsis bundle completion within 3 hours is therefore documented as 2.93 percent for the stated reporting period.\n\nFor READM-30, the reported unit is percent. The measure shows a numerator of 146 and a denominator of 1060, with 59 exclusions. The reported rate is 14.59 percent for 2026-Q1. The source record lists the following event dates for this measure: 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27. Based on the structured record, the 30-day all-cause readmission rate is documented as 14.59 percent for the stated reporting period.\n\nOverall, the compliance record for 2026-Q1 documents SEP-B1 at 2.93 percent and READM-30 at 14.59 percent, with the corresponding numerators, denominators, exclusions, and event dates as listed in the source records. No benchmark, target, trend, peer comparison, or causal explanation is included in the provided structured data.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "0542321eb6501581167249ef8d90e8d1bcdf347a7e16bbadba4f3d9a871075a0",
-  "latency_ms": 8741,
-  "tokens_in": 690,
-  "tokens_out": 900,
+  "prompt_sha256": "e1be86928a4812f20d1c947c375c2e032284297bc7edf0fc508a9ad5e8d30a5c",
+  "latency_ms": 9610,
+  "tokens_in": 435,
+  "tokens_out": 847,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:41:11"
+  "ts": "2026-12-30T19:40:11"
  }
 }

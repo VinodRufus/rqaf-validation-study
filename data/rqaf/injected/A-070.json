@@ -1,78 +1,84 @@
 {
  "report_id": "A-070",
  "type": "measure_summary",
- "text": " Prior work has established the optimal threshold for this measure [F999].",
+ "text": "The source records report quality measure results for MED-REC, CLABSI-01, and SEP-B1.\n\nMedication reconciliation completion at discharge (MED-REC) is reported for 2026-Q1 with unit percent. The record lists numerator 124, denominator 547, exclusions 12, and rate 23.18. The event dates recorded for this measure are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nCentral line-associated bloodstream infection rate (CLABSI-01) is reported for 2026-Q2 with unit per 1,000 line-days. The record lists numerator 28, denominator 397, exclusions 21, and rate 74.47. The event dates recorded for this measure are 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09.\n\nSepsis bundle compliance within 3 hours (SEP-B1) is reported for 2026-Q1 with unit percent. The record lists numerator 8, denominator 280, exclusions 7, and rate 2.93. The event dates recorded for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nAcross the provided records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. The records do not provide targets, benchmarks, stratified results, narrative causes, or improvement actions. Therefore, this summary is limited to the reported measure values and dates contained in the source records. Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019). The improvement reflects the new triage protocol introduced by the quality committee.",
  "source": [
   {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 41,
-   "denominator": 210,
-   "exclusions": 15,
-   "rate": 21.03,
+   "period": "2026-Q1",
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
    "event_dates": [
-    "2026-01-24",
-    "2026-07-04",
-    "2026-07-19",
-    "2026-09-18",
+    "2026-04-18",
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
+   "event_dates": [
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
     "2026-11-09"
    ]
   },
   {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
-   "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 76,
-   "denominator": 1033,
-   "exclusions": 33,
-   "rate": 7.6,
-   "event_dates": [
-    "2026-02-10",
-    "2026-05-05",
-    "2026-06-26",
-    "2026-09-17",
-    "2026-12-02"
-   ]
-  },
-  {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F59",
+   "ref_id": "F23",
    "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 37, pp. 152-671, 2019, doi: 10.9999/synth.553284.",
+   "citation": "T. Lindqvist et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 10, pp. 340-679, 2021, doi: 10.9999/synth.289936.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "F20",
+   "is_real": false,
+   "citation": "K. Watanabe et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 20, pp. 117-815, 2018, doi: 10.9999/synth.593550.",
    "topic": "nurse staffing analytics"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "The source records report quality measure results for MED-REC, CLABSI-01, and SEP-B1.\n\nMedication reconciliation completion at discharge (MED-REC) is reported for 2026-Q1 with unit percent. The record lists numerator 124, denominator 547, exclusions 12, and rate 23.18. The event dates recorded for this measure are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nCentral line-associated bloodstream infection rate (CLABSI-01) is reported for 2026-Q2 with unit per 1,000 line-days. The record lists numerator 28, denominator 397, exclusions 21, and rate 74.47. The event dates recorded for this measure are 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09.\n\nSepsis bundle compliance within 3 hours (SEP-B1) is reported for 2026-Q1 with unit percent. The record lists numerator 8, denominator 280, exclusions 7, and rate 2.93. The event dates recorded for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nAcross the provided records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. The records do not provide targets, benchmarks, stratified results, narrative causes, or improvement actions. Therefore, this summary is limited to the reported measure values and dates contained in the source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "89785e11d0c13a912d91aafa01058d09e4b6997045786b04b51312a6225b7554",
-  "latency_ms": 8504,
-  "tokens_in": 564,
-  "tokens_out": 900,
+  "prompt_sha256": "cfa05c6ca6caa16392f1cfb8b5672fefebe7b576e9839d4ddba613ad440369fe",
+  "latency_ms": 10502,
+  "tokens_in": 624,
+  "tokens_out": 906,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:37:45"
+  "ts": "2026-12-30T19:36:00"
  }
 }

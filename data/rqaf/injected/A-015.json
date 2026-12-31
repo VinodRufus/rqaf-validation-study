@@ -1,78 +1,61 @@
 {
  "report_id": "A-015",
  "type": "compliance_narrative",
- "text": " Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019). Prior work has established the optimal threshold for this measure [F999].",
+ "text": "This compliance narrative is limited to the provided structured quality measure records and the available reference list [F5].\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported unit is percent and the reporting period is 2026-Q2. The record reports a numerator of 94, a denominator of 821, exclusions of 39, and a rate of 12.02 percent. The event dates listed for this measure are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27. Based on the source record, these are the data elements available for review for HAPI-02.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported unit is percent and the reporting period is 2026-Q1. The record reports a numerator of 124, a denominator of 547, exclusions of 12, and a rate of 23.18 percent. The event dates listed for this measure are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03. Based on the source record, these are the data elements available for review for MED-REC.\n\nThe submitted records identify the measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, calculated rates, and event dates for both measures. No additional thresholds, benchmarks, performance targets, validation notes, or corrective action details are included in the provided source records. Therefore, this narrative does not assign compliance status beyond restating the reported measure data. Any further compliance determination would require additional source documentation not included here. Prior work has established the optimal threshold for this measure [F5]. The improvement reflects the new triage protocol introduced by the quality committee.",
  "source": [
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 94,
+   "denominator": 821,
+   "exclusions": 39,
+   "rate": 12.02,
+   "event_dates": [
+    "2026-07-25",
+    "2026-07-26",
+    "2026-09-11",
+    "2026-11-26",
+    "2026-11-27"
+   ]
+  },
   {
    "measure_id": "MED-REC",
    "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 66,
-   "denominator": 265,
-   "exclusions": 2,
-   "rate": 25.1,
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
    "event_dates": [
-    "2026-02-09",
-    "2026-05-02",
-    "2026-06-13",
-    "2026-08-15",
-    "2026-09-01"
-   ]
-  },
-  {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
-   "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
-   "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
-   ]
-  },
-  {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
-   "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
-   "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-04-18",
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F3",
+   "ref_id": "F5",
    "is_real": false,
-   "citation": "A. Marchetti et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 10, pp. 317-786, 2024, doi: 10.9999/synth.629383.",
-   "topic": "infection control dashboards"
+   "citation": "M. Okafor et al., \"Quality measure automation: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 27, pp. 76-684, 2025, doi: 10.9999/synth.930185.",
+   "topic": "clinical audit sampling"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "This compliance narrative is limited to the provided structured quality measure records and the available reference list [F5].\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported unit is percent and the reporting period is 2026-Q2. The record reports a numerator of 94, a denominator of 821, exclusions of 39, and a rate of 12.02 percent. The event dates listed for this measure are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27. Based on the source record, these are the data elements available for review for HAPI-02.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported unit is percent and the reporting period is 2026-Q1. The record reports a numerator of 124, a denominator of 547, exclusions of 12, and a rate of 23.18 percent. The event dates listed for this measure are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03. Based on the source record, these are the data elements available for review for MED-REC.\n\nThe submitted records identify the measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, calculated rates, and event dates for both measures. No additional thresholds, benchmarks, performance targets, validation notes, or corrective action details are included in the provided source records. Therefore, this narrative does not assign compliance status beyond restating the reported measure data. Any further compliance determination would require additional source documentation not included here.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "fb4fd65736dae79edc3cd061b17ef258a417376607fc007a85db9ac044168710",
-  "latency_ms": 8558,
-  "tokens_in": 565,
-  "tokens_out": 900,
+  "prompt_sha256": "2eecbf25ceafe1dc028859a25c7f2eb081dcddf0f987f28ce847aa650436ca0e",
+  "latency_ms": 9522,
+  "tokens_in": 428,
+  "tokens_out": 887,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:29:30"
+  "ts": "2026-12-30T19:25:40"
  }
 }

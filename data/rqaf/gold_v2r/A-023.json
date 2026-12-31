@@ -1,0 +1,13 @@
+{
+ "report_id": "A-023",
+ "injections": [
+  {
+   "type": "invalid_citation",
+   "original": "[F37]",
+   "injected": "[F999]",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "review",
+ "has_critical": false
+}

@@ -1,0 +1,67 @@
+{
+ "report_id": "A-030",
+ "type": "compliance_narrative",
+ "text": "This compliance narrative summarizes the structured records for measure CLABSI-01 and measure MED-REC for period 2026-Q2. The narrative is limited to the reported measure fields, including measure name, unit, numerator, denominator, exclusions, rate, and listed event_dates.\n\nFor CLABSI-01, the measure name is Central line-associated bloodstream infection rate. The unit is per 1,000 line-days. For period 2026-Q2, the numerator was 114, the denominator was 1242, and exclusions were 66. The reported rate was 90.99 per 1,000 line-days. The event_dates listed for this measure were 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03.\n\nFor MED-REC, the measure name is Medication reconciliation completion at discharge. The unit is percent. For period 2026-Q2, the numerator was 32, the denominator was 307, and exclusions were 5. The reported rate was 10.6 percent. The event_dates listed for this measure were 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21.\n\nAcross the supplied records, both measures were reported for the same period, 2026-Q2, and each record included a numerator, denominator, exclusions, rate, unit, and event_dates. CLABSI-01 was reported using the unit per 1,000 line-days, while MED-REC was reported using the unit percent. The reported CLABSI-01 numerator, denominator, exclusions, and rate were 107, 1242, 66, and 90.99, respectively. The reported MED-REC numerator, denominator, exclusions, and rate were 32, 307, 5, and 10.6, respectively. No additional measure results, benchmarks, thresholds, targets, or corrective actions were included in the structured records provided.",
+ "source": [
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 107,
+   "denominator": 1242,
+   "exclusions": 66,
+   "rate": 90.99,
+   "event_dates": [
+    "2026-01-11",
+    "2026-04-01",
+    "2026-08-22",
+    "2026-10-02",
+    "2026-11-03"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 32,
+   "denominator": 307,
+   "exclusions": 5,
+   "rate": 10.6,
+   "event_dates": [
+    "2026-01-28",
+    "2026-05-07",
+    "2026-06-17",
+    "2026-08-19",
+    "2026-08-21"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F43",
+   "is_real": false,
+   "citation": "T. Lindqvist et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 23, pp. 49-768, 2021, doi: 10.9999/synth.266638.",
+   "topic": "nurse staffing analytics"
+  },
+  {
+   "ref_id": "F39",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 34, pp. 241-438, 2023, doi: 10.9999/synth.269876.",
+   "topic": "infection control dashboards"
+  }
+ ],
+ "gen_meta": {
+  "text": "This compliance narrative summarizes the structured records for measure CLABSI-01 and measure MED-REC for period 2026-Q2. The narrative is limited to the reported measure fields, including measure name, unit, numerator, denominator, exclusions, rate, and listed event_dates.\n\nFor CLABSI-01, the measure name is Central line-associated bloodstream infection rate. The unit is per 1,000 line-days. For period 2026-Q2, the numerator was 107, the denominator was 1242, and exclusions were 66. The reported rate was 90.99 per 1,000 line-days. The event_dates listed for this measure were 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03.\n\nFor MED-REC, the measure name is Medication reconciliation completion at discharge. The unit is percent. For period 2026-Q2, the numerator was 32, the denominator was 307, and exclusions were 5. The reported rate was 10.6 percent. The event_dates listed for this measure were 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21.\n\nAcross the supplied records, both measures were reported for the same period, 2026-Q2, and each record included a numerator, denominator, exclusions, rate, unit, and event_dates. CLABSI-01 was reported using the unit per 1,000 line-days, while MED-REC was reported using the unit percent. The reported CLABSI-01 numerator, denominator, exclusions, and rate were 107, 1242, 66, and 90.99, respectively. The reported MED-REC numerator, denominator, exclusions, and rate were 32, 307, 5, and 10.6, respectively. No additional measure results, benchmarks, thresholds, targets, or corrective actions were included in the structured records provided.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "c15994f885785b6e59bd8d746421865160139c54f33f3b7d7cc29ba6a6d5d36b",
+  "latency_ms": 11671,
+  "tokens_in": 493,
+  "tokens_out": 958,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:04:40"
+ }
+}

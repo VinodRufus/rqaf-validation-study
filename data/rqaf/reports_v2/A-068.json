@@ -1,0 +1,78 @@
+{
+ "report_id": "A-068",
+ "type": "adverse_event_summary",
+ "text": "Adverse Event Summary Narrative\n\nThe provided records describe quality measure activity for medication reconciliation, hospital-acquired pressure injury, and sepsis bundle compliance during 2026 reporting periods. For MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period was 2026-Q1. The measure unit was percent. The numerator was 66, the denominator was 265, exclusions were 2, and the reported rate was 25.1 percent. Recorded event dates for this measure were 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01.\n\nFor HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period was 2026-Q2. The measure unit was percent. The numerator was 41, the denominator was 210, exclusions were 15, and the reported rate was 21.03 percent. Recorded event dates for this measure were 2026-01-24, 2026-07-04, 2026-07-19, 2026-09-18, and 2026-11-09.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period was 2026-Q2. The measure unit was percent. The numerator was 61, the denominator was 694, exclusions were 39, and the reported rate was 9.31 percent. Recorded event dates for this measure were 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nAcross the provided records, each measure includes a defined numerator, denominator, exclusion count, reported rate, reporting period, and event-date list. No patient-level identifiers, clinical severity categories, contributing factors, corrective actions, or outcome descriptions were included in the supplied records. Therefore, this summary is limited to the reported measure names, periods, counts, rates, exclusions, and listed event dates.",
+ "source": [
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 66,
+   "denominator": 265,
+   "exclusions": 2,
+   "rate": 25.1,
+   "event_dates": [
+    "2026-02-09",
+    "2026-05-02",
+    "2026-06-13",
+    "2026-08-15",
+    "2026-09-01"
+   ]
+  },
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 41,
+   "denominator": 210,
+   "exclusions": 15,
+   "rate": 21.03,
+   "event_dates": [
+    "2026-01-24",
+    "2026-07-04",
+    "2026-07-19",
+    "2026-09-18",
+    "2026-11-09"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 61,
+   "denominator": 694,
+   "exclusions": 39,
+   "rate": 9.31,
+   "event_dates": [
+    "2026-02-27",
+    "2026-03-03",
+    "2026-04-25",
+    "2026-09-24",
+    "2026-11-13"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F32",
+   "is_real": false,
+   "citation": "H. Bergstrom et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 9, pp. 212-752, 2024, doi: 10.9999/synth.680136.",
+   "topic": "quality measure automation"
+  }
+ ],
+ "gen_meta": {
+  "text": "Adverse Event Summary Narrative\n\nThe provided records describe quality measure activity for medication reconciliation, hospital-acquired pressure injury, and sepsis bundle compliance during 2026 reporting periods. For MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period was 2026-Q1. The measure unit was percent. The numerator was 66, the denominator was 265, exclusions were 2, and the reported rate was 25.1 percent. Recorded event dates for this measure were 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01.\n\nFor HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period was 2026-Q2. The measure unit was percent. The numerator was 41, the denominator was 210, exclusions were 15, and the reported rate was 21.03 percent. Recorded event dates for this measure were 2026-01-24, 2026-07-04, 2026-07-19, 2026-09-18, and 2026-11-09.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period was 2026-Q2. The measure unit was percent. The numerator was 61, the denominator was 694, exclusions were 39, and the reported rate was 9.31 percent. Recorded event dates for this measure were 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nAcross the provided records, each measure includes a defined numerator, denominator, exclusion count, reported rate, reporting period, and event-date list. No patient-level identifiers, clinical severity categories, contributing factors, corrective actions, or outcome descriptions were included in the supplied records. Therefore, this summary is limited to the reported measure names, periods, counts, rates, exclusions, and listed event dates.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "890fbbacb18c1167a72fcad83fc91dfc4f5c54d2ac212ab8248580f00b1409bf",
+  "latency_ms": 11428,
+  "tokens_in": 558,
+  "tokens_out": 864,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:31:00"
+ }
+}

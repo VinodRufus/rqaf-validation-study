@@ -1,0 +1,61 @@
+{
+ "report_id": "A-081",
+ "type": "compliance_narrative",
+ "text": "This compliance narrative summarizes the supplied quality measure records without applying an external benchmark or target.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period is 2026-Q1. The record lists a numerator of 188, a denominator of 1325, and 43 exclusions. The reported rate is 14.66 percent. The event dates documented for this measure are 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. These values should be used as the source figures for reporting of the 30-day all-cause readmission rate for the stated period.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period is 2026-Q2. The record lists a numerator of 32, a denominator of 307, and 5 exclusions. The reported rate is 10.6 percent. The event dates documented for this measure are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21. These values should be used as the source figures for reporting medication reconciliation completion at discharge for the stated period.\n\nAcross the supplied records, the two measures are reported in percent and include numerator, denominator, exclusion, rate, period, and event-date fields. The READM-30 record identifies readmission performance using the reported rate of 14.66 percent for 2026-Q1. The MED-REC record identifies discharge medication reconciliation completion using the reported rate of 10.6 percent for 2026-Q2. No additional performance conclusion, comparison, or compliance determination is made beyond the values contained in the supplied records.",
+ "source": [
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 188,
+   "denominator": 1325,
+   "exclusions": 43,
+   "rate": 14.66,
+   "event_dates": [
+    "2026-01-24",
+    "2026-04-18",
+    "2026-06-19",
+    "2026-07-17",
+    "2026-11-21"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 32,
+   "denominator": 307,
+   "exclusions": 5,
+   "rate": 10.6,
+   "event_dates": [
+    "2026-01-28",
+    "2026-05-07",
+    "2026-06-17",
+    "2026-08-19",
+    "2026-08-21"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F59",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 37, pp. 152-671, 2019, doi: 10.9999/synth.553284.",
+   "topic": "nurse staffing analytics"
+  }
+ ],
+ "gen_meta": {
+  "text": "This compliance narrative summarizes the supplied quality measure records without applying an external benchmark or target.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period is 2026-Q1. The record lists a numerator of 188, a denominator of 1325, and 43 exclusions. The reported rate is 14.66 percent. The event dates documented for this measure are 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. These values should be used as the source figures for reporting of the 30-day all-cause readmission rate for the stated period.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period is 2026-Q2. The record lists a numerator of 32, a denominator of 307, and 5 exclusions. The reported rate is 10.6 percent. The event dates documented for this measure are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21. These values should be used as the source figures for reporting medication reconciliation completion at discharge for the stated period.\n\nAcross the supplied records, the two measures are reported in percent and include numerator, denominator, exclusion, rate, period, and event-date fields. The READM-30 record identifies readmission performance using the reported rate of 14.66 percent for 2026-Q1. The MED-REC record identifies discharge medication reconciliation completion using the reported rate of 10.6 percent for 2026-Q2. No additional performance conclusion, comparison, or compliance determination is made beyond the values contained in the supplied records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "be382996c54b646b20e62b6bee7dd6933d57213c98e8f671cd63cd43272efbfb",
+  "latency_ms": 10671,
+  "tokens_in": 433,
+  "tokens_out": 899,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:14:18"
+ }
+}

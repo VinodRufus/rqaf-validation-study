@@ -1,84 +1,90 @@
 {
  "report_id": "A-085",
  "type": "measure_summary",
- "text": " Patient record MRN 84921736 was representative of the excluded cases. Prior work has established the optimal threshold for this measure [F4].",
+ "text": "The source records include one record for READM-30 and two records for SEP-B1. The READM-30 measure is identified as the \u201c30-day all-cause readmission rate\u201d and is reported for period 2026-Q1. Its unit is percent. The reported numerator is 146, the denominator is 1060, and exclusions are 59. The reported rate is 14.59 percent. The event dates listed for this record are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nThe SEP-B1 measure is identified as \u201cSepsis bundle compliance within 3 hours\u201d and is reported in two periods. Sepsis surveillance is represented in the available reference list by multicenter study references [F52], [F35]. For 2026-Q1, the SEP-B1 record reports a numerator of 8, a denominator of 280, exclusions of 7, and a rate of 2.93 percent. The event dates listed for this record are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nFor 2026-Q2, the SEP-B1 record reports a numerator of 89, a denominator of 1386, exclusions of 82, and a rate of 6.83 percent. The event dates listed for this record are 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06.\n\nAcross the provided records, rates are expressed in percent, and each measure record includes a numerator, denominator, exclusions, reported rate, reporting period, and listed event dates. No additional facility, benchmark, target, stratification, or attribution information is included in the source records.",
  "source": [
   {
    "measure_id": "READM-30",
    "name": "30-day all-cause readmission rate",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 76,
-   "denominator": 1033,
-   "exclusions": 33,
-   "rate": 7.6,
+   "period": "2026-Q1",
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
    "event_dates": [
-    "2026-02-10",
-    "2026-05-05",
-    "2026-06-26",
-    "2026-09-17",
-    "2026-12-02"
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
    ]
   },
   {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-01-24",
-    "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   },
   {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
-   "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 89,
+   "denominator": 1386,
+   "exclusions": 82,
+   "rate": 6.83,
    "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
+    "2026-02-14",
+    "2026-05-15",
+    "2026-07-23",
+    "2026-12-05",
+    "2026-12-06"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F4",
+   "ref_id": "F52",
    "is_real": false,
-   "citation": "M. Okafor et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 32, pp. 259-662, 2022, doi: 10.9999/synth.337948.",
+   "citation": "D. Kowalczyk et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 22, pp. 210-667, 2019, doi: 10.9999/synth.367772.",
+   "topic": "readmission prediction"
+  },
+  {
+   "ref_id": "F35",
+   "is_real": false,
+   "citation": "R. Deshmukh et al., \"Sepsis surveillance: a multicenter study,\" International Review of Fictitious Medicine, vol. 10, pp. 96-722, 2024, doi: 10.9999/synth.593191.",
    "topic": "nurse staffing analytics"
   },
   {
-   "ref_id": "F41",
+   "ref_id": "F37",
    "is_real": false,
-   "citation": "M. Okafor et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 6, pp. 48-885, 2022, doi: 10.9999/synth.241152.",
-   "topic": "sepsis surveillance"
+   "citation": "D. Kowalczyk et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 9, pp. 320-451, 2023, doi: 10.9999/synth.333923.",
+   "topic": "nurse staffing analytics"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "The source records include one record for READM-30 and two records for SEP-B1. The READM-30 measure is identified as the \u201c30-day all-cause readmission rate\u201d and is reported for period 2026-Q1. Its unit is percent. The reported numerator is 146, the denominator is 1060, and exclusions are 59. The reported rate is 14.59 percent. The event dates listed for this record are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nThe SEP-B1 measure is identified as \u201cSepsis bundle compliance within 3 hours\u201d and is reported in two periods. Sepsis surveillance is represented in the available reference list by multicenter study references [F52], [F35]. For 2026-Q1, the SEP-B1 record reports a numerator of 8, a denominator of 280, exclusions of 7, and a rate of 2.93 percent. The event dates listed for this record are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nFor 2026-Q2, the SEP-B1 record reports a numerator of 89, a denominator of 1386, exclusions of 82, and a rate of 6.83 percent. The event dates listed for this record are 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06.\n\nAcross the provided records, rates are expressed in percent, and each measure record includes a numerator, denominator, exclusions, reported rate, reporting period, and listed event dates. No additional facility, benchmark, target, stratification, or attribution information is included in the source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "1269134ec6cf0219c04bdf3f4a26211165f9cf969c94452644b7ee36574cb83c",
-  "latency_ms": 9110,
-  "tokens_in": 630,
-  "tokens_out": 900,
+  "prompt_sha256": "8bb282f5076698bf66005b289307a679621839c579a45671073806e74c69305b",
+  "latency_ms": 10330,
+  "tokens_in": 681,
+  "tokens_out": 937,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:39:58"
+  "ts": "2026-12-30T19:38:51"
  }
 }

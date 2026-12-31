@@ -1,73 +1,73 @@
 {
  "report_id": "A-099",
  "type": "compliance_narrative",
- "text": "",
+ "text": "For 2026-Q1, the supplied quality reporting records include measure READM-30, \u201c30-day all-cause readmission rate,\u201d and measure HAPI-02, \u201cHospital-acquired pressure injury rate.\u201d This compliance narrative reports only the values contained in the provided structured records.\n\nFor READM-30, the reported unit is percent. The numerator is 146, the denominator is 1060, and exclusions are 59. The reported rate is 14.59 percent. The event dates listed for this measure are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27. These values should be retained as the official submitted values for the measure record because no alternative calculation, benchmark, or target is provided in the source record.\n\nFor HAPI-02, the reported unit is percent. The numerator is 43, the denominator is 194, and exclusions are 9. The reported rate is 23.24 percent. The event dates listed for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. These values should be retained as the official submitted values for the measure record because no alternative calculation, benchmark, or target is provided in the source record.\n\nOverall, the provided 2026-Q1 compliance record contains measure identifiers, measure names, units, numerators, denominators, exclusions, reported rates, and event date lists for both measures. The narrative does not add comparisons between measures, does not recalculate the reported rates, and does not apply external performance standards. The recorded values are presented as supplied for compliance documentation and quality reporting review.",
  "source": [
   {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 32,
-   "denominator": 307,
-   "exclusions": 5,
-   "rate": 10.6,
+   "period": "2026-Q1",
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
    "event_dates": [
-    "2026-01-28",
-    "2026-05-07",
-    "2026-06-17",
-    "2026-08-19",
-    "2026-08-21"
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
    ]
   },
   {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
+   "period": "2026-Q1",
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
    "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F38",
+   "ref_id": "F58",
    "is_real": false,
-   "citation": "H. Bergstrom et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 18, pp. 325-718, 2024, doi: 10.9999/synth.206454.",
-   "topic": "readmission prediction"
+   "citation": "R. Deshmukh et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 40, pp. 138-565, 2019, doi: 10.9999/synth.169501.",
+   "topic": "quality measure automation"
   },
   {
-   "ref_id": "F37",
+   "ref_id": "F30",
    "is_real": false,
-   "citation": "K. Watanabe et al., \"Readmission prediction: a multicenter study,\" Annals of Simulated Quality, vol. 24, pp. 2-876, 2021, doi: 10.9999/synth.991036.",
+   "citation": "R. Deshmukh et al., \"Quality measure automation: a multicenter study,\" Annals of Simulated Quality, vol. 24, pp. 37-860, 2018, doi: 10.9999/synth.993923.",
    "topic": "infection control dashboards"
   },
   {
-   "ref_id": "F28",
+   "ref_id": "F25",
    "is_real": false,
-   "citation": "J. Ellison et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 17, pp. 227-500, 2023, doi: 10.9999/synth.166594.",
+   "citation": "K. Watanabe et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 40, pp. 386-637, 2023, doi: 10.9999/synth.691351.",
    "topic": "sepsis surveillance"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "For 2026-Q1, the supplied quality reporting records include measure READM-30, \u201c30-day all-cause readmission rate,\u201d and measure HAPI-02, \u201cHospital-acquired pressure injury rate.\u201d This compliance narrative reports only the values contained in the provided structured records.\n\nFor READM-30, the reported unit is percent. The numerator is 146, the denominator is 1060, and exclusions are 59. The reported rate is 14.59 percent. The event dates listed for this measure are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27. These values should be retained as the official submitted values for the measure record because no alternative calculation, benchmark, or target is provided in the source record.\n\nFor HAPI-02, the reported unit is percent. The numerator is 43, the denominator is 194, and exclusions are 9. The reported rate is 23.24 percent. The event dates listed for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. These values should be retained as the official submitted values for the measure record because no alternative calculation, benchmark, or target is provided in the source record.\n\nOverall, the provided 2026-Q1 compliance record contains measure identifiers, measure names, units, numerators, denominators, exclusions, reported rates, and event date lists for both measures. The narrative does not add comparisons between measures, does not recalculate the reported rates, and does not apply external performance standards. The recorded values are presented as supplied for compliance documentation and quality reporting review.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "4c3ee6e7928ff540f47a72200155d964325d182560dc8b1b9d46fb3b0121650f",
-  "latency_ms": 8651,
-  "tokens_in": 543,
-  "tokens_out": 900,
+  "prompt_sha256": "746d92cc3911020e526f3a3c69169ee77fb93d7e70739405bb54804ada37c011",
+  "latency_ms": 10750,
+  "tokens_in": 547,
+  "tokens_out": 897,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:42:05"
+  "ts": "2026-12-30T19:41:15"
  }
 }

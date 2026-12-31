@@ -1,0 +1,17 @@
+{
+ "report_id": "A-008",
+ "injections": [
+  {
+   "type": "hallucinated_claim",
+   "text": "Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+   "severity": "low"
+  },
+  {
+   "type": "omitted_required_fact",
+   "removed": "For the 30-day all-cause readmission rate measure, READM-30, the 2026-Q1 record reported a numerator of 188, a denominator of 1325, exclusions of 43, and a rate of 14.66 percent.",
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "review",
+ "has_critical": true
+}

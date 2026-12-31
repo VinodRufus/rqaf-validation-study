@@ -1,67 +1,90 @@
 {
  "report_id": "A-042",
  "type": "compliance_narrative",
- "text": "",
+ "text": "For the available quality reporting records, three measures are documented across 2026-Q1 and 2026-Q2.\n\nFor 2026-Q2, CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d is reported in units of per 1,000 line-days. The record lists a numerator of 28, a denominator of 397, 21 exclusions, and a reported rate of 74.47 per 1,000 line-days. The event dates recorded for this measure are 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09.\n\nFor 2026-Q2, HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d is reported as a percent. The record lists a numerator of 94, a denominator of 821, 39 exclusions, and a reported rate of 12.02 percent. The event dates recorded for this measure are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nFor 2026-Q1, SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is reported as a percent. The record lists a numerator of 8, a denominator of 280, 7 exclusions, and a reported rate of 2.93 percent. The event dates recorded for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nAcross the provided records, the documented measures include one central line-associated bloodstream infection rate, one hospital-acquired pressure injury rate, and one sepsis bundle compliance measure. The records contain measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, reported rates, and event date lists for each measure. Available references include quality measure automation and sepsis surveillance publications [F5], [F52].",
  "source": [
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
+   "event_dates": [
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
+   ]
+  },
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 94,
+   "denominator": 821,
+   "exclusions": 39,
+   "rate": 12.02,
+   "event_dates": [
+    "2026-07-25",
+    "2026-07-26",
+    "2026-09-11",
+    "2026-11-26",
+    "2026-11-27"
+   ]
+  },
   {
    "measure_id": "SEP-B1",
    "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 115,
-   "denominator": 535,
-   "exclusions": 41,
-   "rate": 23.28,
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-02-14",
-    "2026-04-08",
-    "2026-08-18",
-    "2026-09-28",
-    "2026-10-19"
-   ]
-  },
-  {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 66,
-   "denominator": 265,
-   "exclusions": 2,
-   "rate": 25.1,
-   "event_dates": [
-    "2026-02-09",
-    "2026-05-02",
-    "2026-06-13",
-    "2026-08-15",
-    "2026-09-01"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F11",
+   "ref_id": "F5",
    "is_real": false,
-   "citation": "J. Ellison et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 19, pp. 166-715, 2022, doi: 10.9999/synth.248660.",
-   "topic": "infection control dashboards"
+   "citation": "M. Okafor et al., \"Quality measure automation: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 27, pp. 76-684, 2025, doi: 10.9999/synth.930185.",
+   "topic": "clinical audit sampling"
   },
   {
-   "ref_id": "F8",
+   "ref_id": "F56",
    "is_real": false,
-   "citation": "P. Novak et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 18, pp. 45-678, 2018, doi: 10.9999/synth.964369.",
-   "topic": "infection control dashboards"
+   "citation": "T. Lindqvist et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 9, pp. 226-875, 2019, doi: 10.9999/synth.968322.",
+   "topic": "readmission prediction"
+  },
+  {
+   "ref_id": "F52",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 22, pp. 210-667, 2019, doi: 10.9999/synth.367772.",
+   "topic": "readmission prediction"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "For the available quality reporting records, three measures are documented across 2026-Q1 and 2026-Q2.\n\nFor 2026-Q2, CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d is reported in units of per 1,000 line-days. The record lists a numerator of 28, a denominator of 397, 21 exclusions, and a reported rate of 74.47 per 1,000 line-days. The event dates recorded for this measure are 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09.\n\nFor 2026-Q2, HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d is reported as a percent. The record lists a numerator of 94, a denominator of 821, 39 exclusions, and a reported rate of 12.02 percent. The event dates recorded for this measure are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nFor 2026-Q1, SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is reported as a percent. The record lists a numerator of 8, a denominator of 280, 7 exclusions, and a reported rate of 2.93 percent. The event dates recorded for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nAcross the provided records, the documented measures include one central line-associated bloodstream infection rate, one hospital-acquired pressure injury rate, and one sepsis bundle compliance measure. The records contain measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, reported rates, and event date lists for each measure. Available references include quality measure automation and sepsis surveillance publications [F5], [F52].",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "845a068fbc5588a72cf96ec87a08518ec300e56110995ffe9d35ce3965d0f85b",
-  "latency_ms": 8795,
-  "tokens_in": 483,
-  "tokens_out": 900,
+  "prompt_sha256": "dd0318b47c39813c4a16581fd4d7189233ea4b44f6af9aa3ee54f525938927b7",
+  "latency_ms": 12765,
+  "tokens_in": 681,
+  "tokens_out": 960,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:33:33"
+  "ts": "2026-12-30T19:30:49"
  }
 }

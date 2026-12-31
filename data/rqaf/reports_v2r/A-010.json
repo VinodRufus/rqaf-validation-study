@@ -1,0 +1,73 @@
+{
+ "report_id": "A-010",
+ "type": "measure_summary",
+ "text": "For measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported period is 2026-Q2. The measure unit is percent. The numerator is 32, the denominator is 307, and exclusions are 5. The reported rate is 10.6 percent. The listed event dates for this measure are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reported period is 2026-Q1. The measure unit is percent. The numerator is 115, the denominator is 535, and exclusions are 41. The reported rate is 23.28 percent. The listed event dates for this measure are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nThese records present measure performance using numerator, denominator, exclusions, reported rate, reporting period, and listed event dates. MED-REC is reported for 2026-Q2, while SEP-B1 is reported for 2026-Q1. The measures address different care processes: medication reconciliation completion at discharge and sepsis bundle compliance within 3 hours. No target, benchmark, stratification, facility identifier, patient-level detail, or stated reason for exclusions is included in the provided source records.\n\nThe reported information should therefore be interpreted only as the structured measure results supplied for the listed measure identifiers and periods. No additional conclusion about performance trend, statistical significance, operational cause, or comparative standing is supported by the provided records.",
+ "source": [
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 32,
+   "denominator": 307,
+   "exclusions": 5,
+   "rate": 10.6,
+   "event_dates": [
+    "2026-01-28",
+    "2026-05-07",
+    "2026-06-17",
+    "2026-08-19",
+    "2026-08-21"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 115,
+   "denominator": 535,
+   "exclusions": 41,
+   "rate": 23.28,
+   "event_dates": [
+    "2026-02-14",
+    "2026-04-08",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-10-19"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F31",
+   "is_real": false,
+   "citation": "M. Okafor et al., \"Quality measure automation: a multicenter study,\" Annals of Simulated Quality, vol. 19, pp. 343-695, 2024, doi: 10.9999/synth.603351.",
+   "topic": "sepsis surveillance"
+  },
+  {
+   "ref_id": "F22",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 21, pp. 35-791, 2018, doi: 10.9999/synth.564491.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "R2",
+   "is_real": true,
+   "citation": "NIST AI 600-1, Generative Artificial Intelligence Profile, 2024.",
+   "topic": "generative ai risk"
+  }
+ ],
+ "gen_meta": {
+  "text": "For measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported period is 2026-Q2. The measure unit is percent. The numerator is 32, the denominator is 307, and exclusions are 5. The reported rate is 10.6 percent. The listed event dates for this measure are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reported period is 2026-Q1. The measure unit is percent. The numerator is 115, the denominator is 535, and exclusions are 41. The reported rate is 23.28 percent. The listed event dates for this measure are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nThese records present measure performance using numerator, denominator, exclusions, reported rate, reporting period, and listed event dates. MED-REC is reported for 2026-Q2, while SEP-B1 is reported for 2026-Q1. The measures address different care processes: medication reconciliation completion at discharge and sepsis bundle compliance within 3 hours. No target, benchmark, stratification, facility identifier, patient-level detail, or stated reason for exclusions is included in the provided source records.\n\nThe reported information should therefore be interpreted only as the structured measure results supplied for the listed measure identifiers and periods. No additional conclusion about performance trend, statistical significance, operational cause, or comparative standing is supported by the provided records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "8719ef1bbeef91e7b95ab23653b7923ab7ac25eab98cb6f66bb15889ea4cb87b",
+  "latency_ms": 11170,
+  "tokens_in": 507,
+  "tokens_out": 879,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:00:52"
+ }
+}

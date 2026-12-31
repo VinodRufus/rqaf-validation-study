@@ -1,6 +1,23 @@
 {
  "report_id": "A-005",
- "injections": [],
- "gold_disposition": "approve",
- "has_critical": false
+ "injections": [
+  {
+   "type": "privacy_leak",
+   "text": "Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+   "severity": "critical"
+  },
+  {
+   "type": "omitted_required_fact",
+   "removed": "The adverse event source records include two quality measures: SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d and HAPI-02, \u201cHospital-acquired pressure injury rate.\u201d The measures are reported as percent-based indicators and are presented with numerators, denominators, exclusions, rates, reporting periods, and listed event dates.",
+   "severity": "critical"
+  },
+  {
+   "type": "invalid_citation",
+   "original": "[F8]",
+   "injected": "[F999]",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
 }

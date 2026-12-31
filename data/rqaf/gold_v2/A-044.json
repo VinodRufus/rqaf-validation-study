@@ -1,0 +1,25 @@
+{
+ "report_id": "A-044",
+ "injections": [
+  {
+   "type": "hallucinated_claim",
+   "text": "Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+   "severity": "low"
+  },
+  {
+   "type": "omitted_required_fact",
+   "removed": "For period 2026-Q2, the structured records report two quality and adverse event-related measures: SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d and CLABSI-01, \u201cCentral line-associated bloodstream infection rate.\u201d These records provide measure counts, exclusions, rates, units, and listed event dates; they do not provide patient-level harm severity, clinical outcomes, location, organism data, or root-cause findings.",
+   "severity": "critical"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "SEP-B1",
+   "original": 61,
+   "injected": 67,
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

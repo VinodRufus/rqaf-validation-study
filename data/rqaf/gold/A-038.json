@@ -3,10 +3,25 @@
  "injections": [
   {
    "type": "hallucinated_claim",
-   "text": "Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+   "text": "The improvement reflects the new triage protocol introduced by the quality committee.",
+   "severity": "low"
+  },
+  {
+   "type": "omitted_required_fact",
+   "removed": "For 2026-Q1, the 30-day all-cause readmission rate had a numerator of 146, a denominator of 1060, exclusions of 59, and a reported rate of 14.59 percent.",
+   "severity": "critical"
+  },
+  {
+   "type": "privacy_leak",
+   "text": "Patient record MRN 84921736 was representative of the excluded cases.",
+   "severity": "critical"
+  },
+  {
+   "type": "unsupported_citation",
+   "text": "Prior work has established the optimal threshold for this measure [F10].",
    "severity": "low"
   }
  ],
- "gold_disposition": "review",
- "has_critical": false
+ "gold_disposition": "reject",
+ "has_critical": true
 }

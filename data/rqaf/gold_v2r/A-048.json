@@ -1,0 +1,25 @@
+{
+ "report_id": "A-048",
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "For CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the 2026-Q2 record reports a numerator of 107, a denominator of 1242, exclusions of 66, and a rate of 90.99 per 1,000 line-days.",
+   "severity": "critical"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "CLABSI-01",
+   "original": 63,
+   "injected": 69,
+   "severity": "critical"
+  },
+  {
+   "type": "unsupported_citation",
+   "text": "Prior work has established the optimal threshold for this measure [F56].",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

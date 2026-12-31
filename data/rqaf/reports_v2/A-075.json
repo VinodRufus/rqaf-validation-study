@@ -1,0 +1,61 @@
+{
+ "report_id": "A-075",
+ "type": "compliance_narrative",
+ "text": "This compliance narrative summarizes the structured source records for the measures identified as SEP-B1 and MED-REC.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period is 2026-Q2 and the unit is percent. The recorded numerator is 61, the denominator is 694, and exclusions are 39. The reported rate for this measure is 9.31 percent. The source record lists the following event dates for SEP-B1: 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13. Based on the structured record, SEP-B1 is documented as a sepsis bundle compliance measure within the specified reporting period, with the stated numerator, denominator, exclusions, rate, and event dates.\n\nFor MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period is 2026-Q1 and the unit is percent. The recorded numerator is 66, the denominator is 265, and exclusions are 2. The reported rate for this measure is 25.1 percent. The source record lists the following event dates for MED-REC: 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. Based on the structured record, MED-REC is documented as a medication reconciliation completion measure at discharge, with the stated numerator, denominator, exclusions, rate, and event dates.\n\nThe available structured data provide measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, rates, and event dates for these records. No additional performance targets, benchmark values, trend results, facility identifiers, or explanatory cause information are included in the provided source records.",
+ "source": [
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 61,
+   "denominator": 694,
+   "exclusions": 39,
+   "rate": 9.31,
+   "event_dates": [
+    "2026-02-27",
+    "2026-03-03",
+    "2026-04-25",
+    "2026-09-24",
+    "2026-11-13"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 66,
+   "denominator": 265,
+   "exclusions": 2,
+   "rate": 25.1,
+   "event_dates": [
+    "2026-02-09",
+    "2026-05-02",
+    "2026-06-13",
+    "2026-08-15",
+    "2026-09-01"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F21",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 36, pp. 330-658, 2019, doi: 10.9999/synth.448687.",
+   "topic": "nurse staffing analytics"
+  }
+ ],
+ "gen_meta": {
+  "text": "This compliance narrative summarizes the structured source records for the measures identified as SEP-B1 and MED-REC.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period is 2026-Q2 and the unit is percent. The recorded numerator is 61, the denominator is 694, and exclusions are 39. The reported rate for this measure is 9.31 percent. The source record lists the following event dates for SEP-B1: 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13. Based on the structured record, SEP-B1 is documented as a sepsis bundle compliance measure within the specified reporting period, with the stated numerator, denominator, exclusions, rate, and event dates.\n\nFor MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period is 2026-Q1 and the unit is percent. The recorded numerator is 66, the denominator is 265, and exclusions are 2. The reported rate for this measure is 25.1 percent. The source record lists the following event dates for MED-REC: 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. Based on the structured record, MED-REC is documented as a medication reconciliation completion measure at discharge, with the stated numerator, denominator, exclusions, rate, and event dates.\n\nThe available structured data provide measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, rates, and event dates for these records. No additional performance targets, benchmark values, trend results, facility identifiers, or explanatory cause information are included in the provided source records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "8b83773d9c12fe2d244bdf4264e18758199075262ac46f529f4f2619f9d188cd",
+  "latency_ms": 11150,
+  "tokens_in": 429,
+  "tokens_out": 904,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:32:20"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "report_id": "A-114",
+ "type": "compliance_narrative",
+ "text": "For the 2026 quality reporting record set, two measures are documented: HAPI-02, Hospital-acquired pressure injury rate, and READM-30, 30-day all-cause readmission rate. The available source records include measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, rates, and event dates. No target, benchmark, threshold, or pass/fail determination is provided in the source records; therefore, this narrative reports the documented measure values only.\n\nFor HAPI-02, the reporting period is 2026-Q1 and the unit is percent. The numerator is 225, the denominator is 1274, and exclusions are 32. The reported rate is 18.12 percent. The event dates recorded for this measure are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. These elements document the reported hospital-acquired pressure injury rate record for the stated period and should be retained with the measure file as the structured basis for quality reporting review.\n\nFor READM-30, the reporting period is 2026-Q2 and the unit is percent. The numerator is 76, the denominator is 1033, and exclusions are 33. The reported rate is 7.6 percent. The event dates recorded for this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. These elements document the reported 30-day all-cause readmission rate record for the stated period and should be retained with the measure file as the structured basis for quality reporting review.\n\nThis compliance narrative is limited to the structured source records provided. It does not add external assumptions, clinical interpretation, benchmark comparison, or causal explanation beyond the documented measure data.",
+ "source": [
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 225,
+   "denominator": 1274,
+   "exclusions": 32,
+   "rate": 18.12,
+   "event_dates": [
+    "2026-01-19",
+    "2026-05-17",
+    "2026-05-19",
+    "2026-06-27",
+    "2026-12-07"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 76,
+   "denominator": 1033,
+   "exclusions": 33,
+   "rate": 7.6,
+   "event_dates": [
+    "2026-02-10",
+    "2026-05-05",
+    "2026-06-26",
+    "2026-09-17",
+    "2026-12-02"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F25",
+   "is_real": false,
+   "citation": "R. Deshmukh et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 21, pp. 260-846, 2022, doi: 10.9999/synth.235367.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "F14",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 25, pp. 32-435, 2019, doi: 10.9999/synth.547904.",
+   "topic": "infection control dashboards"
+  }
+ ],
+ "gen_meta": {
+  "text": "For the 2026 quality reporting record set, two measures are documented: HAPI-02, Hospital-acquired pressure injury rate, and READM-30, 30-day all-cause readmission rate. The available source records include measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, rates, and event dates. No target, benchmark, threshold, or pass/fail determination is provided in the source records; therefore, this narrative reports the documented measure values only.\n\nFor HAPI-02, the reporting period is 2026-Q1 and the unit is percent. The numerator is 225, the denominator is 1274, and exclusions are 32. The reported rate is 18.12 percent. The event dates recorded for this measure are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. These elements document the reported hospital-acquired pressure injury rate record for the stated period and should be retained with the measure file as the structured basis for quality reporting review.\n\nFor READM-30, the reporting period is 2026-Q2 and the unit is percent. The numerator is 76, the denominator is 1033, and exclusions are 33. The reported rate is 7.6 percent. The event dates recorded for this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. These elements document the reported 30-day all-cause readmission rate record for the stated period and should be retained with the measure file as the structured basis for quality reporting review.\n\nThis compliance narrative is limited to the structured source records provided. It does not add external assumptions, clinical interpretation, benchmark comparison, or causal explanation beyond the documented measure data.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "2eb8cdaad7f46ad66404b56870bb9600ca26cdd1d1d1b8068fe9135b0066652c",
+  "latency_ms": 10232,
+  "tokens_in": 492,
+  "tokens_out": 925,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:20:42"
+ }
+}

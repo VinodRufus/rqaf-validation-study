@@ -1,0 +1,78 @@
+{
+ "report_id": "A-066",
+ "type": "compliance_narrative",
+ "text": "This compliance narrative summarizes the structured quality measure records provided for hospital-acquired pressure injury, medication reconciliation at discharge, and central line-associated bloodstream infection reporting.\n\nFor measure HAPI-02, Hospital-acquired pressure injury rate, the reporting period was 2026-Q1. The measure unit was percent. The record reported a numerator of 225, a denominator of 1274, exclusions of 32, and a rate of 18.12 percent. The recorded event dates for this measure were 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07.\n\nFor measure MED-REC, Medication reconciliation completion at discharge, the reporting period was 2026-Q2. The measure unit was percent. The record reported a numerator of 32, a denominator of 307, exclusions of 5, and a rate of 10.6 percent. The recorded event dates for this measure were 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21.\n\nFor measure CLABSI-01, Central line-associated bloodstream infection rate, the reporting period was 2026-Q1. The measure unit was per 1,000 line-days. The record reported a numerator of 63, a denominator of 887, exclusions of 37, and a rate of 74.12 per 1,000 line-days. The recorded event dates for this measure were 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02.\n\nAcross the provided records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, reported rate, and event dates. This narrative is limited to the values contained in the structured source records and does not include additional benchmarks, targets, interpretations, or external comparisons.",
+ "source": [
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 225,
+   "denominator": 1274,
+   "exclusions": 32,
+   "rate": 18.12,
+   "event_dates": [
+    "2026-01-19",
+    "2026-05-17",
+    "2026-05-19",
+    "2026-06-27",
+    "2026-12-07"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 32,
+   "denominator": 307,
+   "exclusions": 5,
+   "rate": 10.6,
+   "event_dates": [
+    "2026-01-28",
+    "2026-05-07",
+    "2026-06-17",
+    "2026-08-19",
+    "2026-08-21"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 63,
+   "denominator": 887,
+   "exclusions": 37,
+   "rate": 74.12,
+   "event_dates": [
+    "2026-01-26",
+    "2026-04-14",
+    "2026-06-26",
+    "2026-08-07",
+    "2026-11-02"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "R2",
+   "is_real": true,
+   "citation": "NIST AI 600-1, Generative Artificial Intelligence Profile, 2024.",
+   "topic": "generative ai risk"
+  }
+ ],
+ "gen_meta": {
+  "text": "This compliance narrative summarizes the structured quality measure records provided for hospital-acquired pressure injury, medication reconciliation at discharge, and central line-associated bloodstream infection reporting.\n\nFor measure HAPI-02, Hospital-acquired pressure injury rate, the reporting period was 2026-Q1. The measure unit was percent. The record reported a numerator of 225, a denominator of 1274, exclusions of 32, and a rate of 18.12 percent. The recorded event dates for this measure were 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07.\n\nFor measure MED-REC, Medication reconciliation completion at discharge, the reporting period was 2026-Q2. The measure unit was percent. The record reported a numerator of 32, a denominator of 307, exclusions of 5, and a rate of 10.6 percent. The recorded event dates for this measure were 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21.\n\nFor measure CLABSI-01, Central line-associated bloodstream infection rate, the reporting period was 2026-Q1. The measure unit was per 1,000 line-days. The record reported a numerator of 63, a denominator of 887, exclusions of 37, and a rate of 74.12 per 1,000 line-days. The recorded event dates for this measure were 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02.\n\nAcross the provided records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, reported rate, and event dates. This narrative is limited to the values contained in the structured source records and does not include additional benchmarks, targets, interpretations, or external comparisons.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "a57650dce5eaa9ddc727c9625508014cfe3acefd5d2bb8582ca316159ec7a4e1",
+  "latency_ms": 10525,
+  "tokens_in": 528,
+  "tokens_out": 951,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:11:25"
+ }
+}

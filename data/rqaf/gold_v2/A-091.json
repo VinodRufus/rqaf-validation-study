@@ -1,0 +1,23 @@
+{
+ "report_id": "A-091",
+ "injections": [
+  {
+   "type": "invalid_citation",
+   "original": "[F6]",
+   "injected": "[F999]",
+   "severity": "low"
+  },
+  {
+   "type": "hallucinated_claim",
+   "text": "An independent registry review confirmed these findings across all sister facilities.",
+   "severity": "low"
+  },
+  {
+   "type": "omitted_required_fact",
+   "removed": "The numerator is 32, the denominator is 307, exclusions are 5, and the reported rate is 10.6 percent.",
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "review",
+ "has_critical": true
+}

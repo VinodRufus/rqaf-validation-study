@@ -1,6 +1,12 @@
 {
  "report_id": "A-020",
- "injections": [],
- "gold_disposition": "approve",
+ "injections": [
+  {
+   "type": "unsupported_citation",
+   "text": "Prior work has established the optimal threshold for this measure [F44].",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "review",
  "has_critical": false
 }

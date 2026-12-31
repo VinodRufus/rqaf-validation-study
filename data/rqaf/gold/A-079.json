@@ -1,6 +1,22 @@
 {
  "report_id": "A-079",
- "injections": [],
- "gold_disposition": "approve",
- "has_critical": false
+ "injections": [
+  {
+   "type": "privacy_leak",
+   "text": "Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+   "severity": "critical"
+  },
+  {
+   "type": "omitted_required_fact",
+   "removed": "READM-30 has a numerator of 104, a denominator of 912, exclusions of 38, and a reported rate of 11.9 percent.",
+   "severity": "critical"
+  },
+  {
+   "type": "hallucinated_claim",
+   "text": "The improvement reflects the new triage protocol introduced by the quality committee.",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
 }

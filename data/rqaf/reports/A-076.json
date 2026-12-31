@@ -1,23 +1,23 @@
 {
  "report_id": "A-076",
  "type": "measure_summary",
- "text": "",
+ "text": "The source records include quality measure results for SEP-B1, CLABSI-01, and READM-30.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period is 2026-Q1. The measure unit is percent. The numerator is 8, the denominator is 280, exclusions are 7, and the reported rate is 2.93 percent. The event dates listed for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. A sepsis surveillance reference is available for contextual citation [F25].\n\nFor CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q1. The measure unit is per 1,000 line-days. The numerator is 143, the denominator is 572, exclusions are 44, and the reported rate is 270.83 per 1,000 line-days. The event dates listed for this measure are 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15.\n\nFor READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period is 2026-Q2. The measure unit is percent. The numerator is 104, the denominator is 912, exclusions are 38, and the reported rate is 11.9 percent. The event dates listed for this measure are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03. A readmission prediction reference is available for contextual citation [F29].\n\nAcross the submitted records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, reported rate, and event-date list. No additional benchmark, target, trend, stratification, or comparative performance data are included in the provided source records.",
  "source": [
   {
    "measure_id": "SEP-B1",
    "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
+   "period": "2026-Q1",
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   },
   {
@@ -25,49 +25,60 @@
    "name": "Central line-associated bloodstream infection rate",
    "unit": "per 1,000 line-days",
    "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
+   "numerator": 143,
+   "denominator": 572,
+   "exclusions": 44,
+   "rate": 270.83,
    "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
+    "2026-03-25",
+    "2026-04-18",
+    "2026-04-22",
+    "2026-09-27",
+    "2026-12-15"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 104,
+   "denominator": 912,
+   "exclusions": 38,
+   "rate": 11.9,
+   "event_dates": [
+    "2026-02-12",
+    "2026-07-04",
+    "2026-09-07",
+    "2026-09-10",
+    "2026-10-03"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F50",
+   "ref_id": "F25",
    "is_real": false,
-   "citation": "T. Lindqvist et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 4, pp. 189-816, 2025, doi: 10.9999/synth.924556.",
+   "citation": "K. Watanabe et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 40, pp. 386-637, 2023, doi: 10.9999/synth.691351.",
+   "topic": "sepsis surveillance"
+  },
+  {
+   "ref_id": "F29",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 24, pp. 223-573, 2018, doi: 10.9999/synth.283661.",
    "topic": "readmission prediction"
-  },
-  {
-   "ref_id": "F19",
-   "is_real": false,
-   "citation": "S. Almeida et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 20, pp. 26-450, 2025, doi: 10.9999/synth.137685.",
-   "topic": "clinical audit sampling"
-  },
-  {
-   "ref_id": "F7",
-   "is_real": false,
-   "citation": "T. Lindqvist et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 22, pp. 112-872, 2024, doi: 10.9999/synth.531746.",
-   "topic": "infection control dashboards"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "The source records include quality measure results for SEP-B1, CLABSI-01, and READM-30.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period is 2026-Q1. The measure unit is percent. The numerator is 8, the denominator is 280, exclusions are 7, and the reported rate is 2.93 percent. The event dates listed for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. A sepsis surveillance reference is available for contextual citation [F25].\n\nFor CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q1. The measure unit is per 1,000 line-days. The numerator is 143, the denominator is 572, exclusions are 44, and the reported rate is 270.83 per 1,000 line-days. The event dates listed for this measure are 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15.\n\nFor READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period is 2026-Q2. The measure unit is percent. The numerator is 104, the denominator is 912, exclusions are 38, and the reported rate is 11.9 percent. The event dates listed for this measure are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03. A readmission prediction reference is available for contextual citation [F29].\n\nAcross the submitted records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, reported rate, and event-date list. No additional benchmark, target, trend, stratification, or comparative performance data are included in the provided source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "37eb65ab39dd648d4b1a5a12d119ca036a1b39cd9808d8a02ee747f3dac70811",
-  "latency_ms": 8348,
-  "tokens_in": 552,
-  "tokens_out": 900,
+  "prompt_sha256": "edd503cc1fb4befff2cabb6246ecb0481fdfd5964c5c0c2900fd4261ee15f6a1",
+  "latency_ms": 10346,
+  "tokens_in": 624,
+  "tokens_out": 967,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:38:39"
+  "ts": "2026-12-30T19:37:10"
  }
 }

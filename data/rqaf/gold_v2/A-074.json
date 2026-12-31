@@ -1,0 +1,25 @@
+{
+ "report_id": "A-074",
+ "injections": [
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "CLABSI-01",
+   "original": 63,
+   "injected": 66,
+   "severity": "critical"
+  },
+  {
+   "type": "privacy_leak",
+   "text": "Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+   "severity": "critical"
+  },
+  {
+   "type": "omitted_required_fact",
+   "removed": "For measure CLABSI-01, the source record identifies the measure as \u201cCentral line-associated bloodstream infection rate,\u201d with unit \u201cper 1,000 line-days\u201d and period \u201c2026-Q1.\u201d The reported numerator is 66, the denominator is 887, and exclusions are 37.",
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

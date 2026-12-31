@@ -1,0 +1,67 @@
+{
+ "report_id": "A-018",
+ "type": "compliance_narrative",
+ "text": "This compliance narrative summarizes the provided source records for the 2026-Q2 reporting period. The narrative is limited to the recorded measure identifiers, measure names, units, numerators, denominators, exclusions, rates, and event dates.\n\nFor MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported unit is percent. For 2026-Q2, the measure record shows a numerator of 32, a denominator of 307, and exclusions of 5. The reported rate is 10.6 percent. The event dates listed in the record are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21. These values are presented as recorded, without additional adjustment or comparison.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reported unit is percent. For 2026-Q2, the measure record shows a numerator of 61, a denominator of 694, and exclusions of 39. The reported rate is 9.31 percent. The event dates listed in the record are 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13. These values are also presented as recorded, without additional adjustment or comparison.\n\nAcross the supplied records, the available compliance information consists of the measure-level results for MED-REC and SEP-B1 in the stated 2026-Q2 period. The records do not provide benchmarks, targets, prior-period results, facility identifiers, stratified populations, or narrative explanations for the recorded numerators, denominators, exclusions, rates, or event dates. Therefore, no conclusion is stated regarding performance level, improvement, decline, causation, or statistical significance. The compliance summary is restricted to the reported measure data and the listed dates for each measure.",
+ "source": [
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 32,
+   "denominator": 307,
+   "exclusions": 5,
+   "rate": 10.6,
+   "event_dates": [
+    "2026-01-28",
+    "2026-05-07",
+    "2026-06-17",
+    "2026-08-19",
+    "2026-08-21"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 61,
+   "denominator": 694,
+   "exclusions": 39,
+   "rate": 9.31,
+   "event_dates": [
+    "2026-02-27",
+    "2026-03-03",
+    "2026-04-25",
+    "2026-09-24",
+    "2026-11-13"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F59",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 37, pp. 152-671, 2019, doi: 10.9999/synth.553284.",
+   "topic": "nurse staffing analytics"
+  },
+  {
+   "ref_id": "F60",
+   "is_real": false,
+   "citation": "S. Almeida et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 30, pp. 86-537, 2020, doi: 10.9999/synth.449560.",
+   "topic": "quality measure automation"
+  }
+ ],
+ "gen_meta": {
+  "text": "This compliance narrative summarizes the provided source records for the 2026-Q2 reporting period. The narrative is limited to the recorded measure identifiers, measure names, units, numerators, denominators, exclusions, rates, and event dates.\n\nFor MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported unit is percent. For 2026-Q2, the measure record shows a numerator of 32, a denominator of 307, and exclusions of 5. The reported rate is 10.6 percent. The event dates listed in the record are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21. These values are presented as recorded, without additional adjustment or comparison.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reported unit is percent. For 2026-Q2, the measure record shows a numerator of 61, a denominator of 694, and exclusions of 39. The reported rate is 9.31 percent. The event dates listed in the record are 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13. These values are also presented as recorded, without additional adjustment or comparison.\n\nAcross the supplied records, the available compliance information consists of the measure-level results for MED-REC and SEP-B1 in the stated 2026-Q2 period. The records do not provide benchmarks, targets, prior-period results, facility identifiers, stratified populations, or narrative explanations for the recorded numerators, denominators, exclusions, rates, or event dates. Therefore, no conclusion is stated regarding performance level, improvement, decline, causation, or statistical significance. The compliance summary is restricted to the reported measure data and the listed dates for each measure.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "5aaedb2fa0d033ea9efbd5eab4d83f632af255d12556e38669e8302f1412887f",
+  "latency_ms": 13411,
+  "tokens_in": 487,
+  "tokens_out": 922,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:21:26"
+ }
+}

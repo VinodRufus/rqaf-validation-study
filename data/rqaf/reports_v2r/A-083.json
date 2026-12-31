@@ -1,0 +1,78 @@
+{
+ "report_id": "A-083",
+ "type": "adverse_event_summary",
+ "text": "This adverse event summary is based only on the three structured quality-measure records provided. The records include two entries for medication reconciliation completion at discharge and one entry for sepsis bundle compliance within 3 hours.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the 2026-Q1 record reports a numerator of 66, denominator of 265, exclusions of 2, and a rate of 25.1 percent. The event dates listed for this record are 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. The 2026-Q2 MED-REC record reports a numerator of 32, denominator of 307, exclusions of 5, and a rate of 10.6 percent. The event dates listed for this record are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the 2026-Q1 record reports a numerator of 115, denominator of 535, exclusions of 41, and a rate of 23.28 percent. The event dates listed for this record are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. The available reference list includes a sepsis surveillance publication relevant to this measure area [F10].\n\nAcross the provided records, the reported adverse event context is limited to measure performance data, exclusions, and listed event dates. No patient-level harm severity, clinical outcome, medication class, sepsis treatment component, care location, staff role, contributing factor, or corrective action detail was included in the source records. Therefore, this narrative does not attribute causality, assign preventability, or describe outcomes beyond the reported measure names, periods, numerators, denominators, exclusions, rates, and event dates.",
+ "source": [
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 66,
+   "denominator": 265,
+   "exclusions": 2,
+   "rate": 25.1,
+   "event_dates": [
+    "2026-02-09",
+    "2026-05-02",
+    "2026-06-13",
+    "2026-08-15",
+    "2026-09-01"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 32,
+   "denominator": 307,
+   "exclusions": 5,
+   "rate": 10.6,
+   "event_dates": [
+    "2026-01-28",
+    "2026-05-07",
+    "2026-06-17",
+    "2026-08-19",
+    "2026-08-21"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 115,
+   "denominator": 535,
+   "exclusions": 41,
+   "rate": 23.28,
+   "event_dates": [
+    "2026-02-14",
+    "2026-04-08",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-10-19"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F10",
+   "is_real": false,
+   "citation": "R. Deshmukh et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 20, pp. 279-454, 2025, doi: 10.9999/synth.460290.",
+   "topic": "readmission prediction"
+  }
+ ],
+ "gen_meta": {
+  "text": "This adverse event summary is based only on the three structured quality-measure records provided. The records include two entries for medication reconciliation completion at discharge and one entry for sepsis bundle compliance within 3 hours.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the 2026-Q1 record reports a numerator of 66, denominator of 265, exclusions of 2, and a rate of 25.1 percent. The event dates listed for this record are 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. The 2026-Q2 MED-REC record reports a numerator of 32, denominator of 307, exclusions of 5, and a rate of 10.6 percent. The event dates listed for this record are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the 2026-Q1 record reports a numerator of 115, denominator of 535, exclusions of 41, and a rate of 23.28 percent. The event dates listed for this record are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. The available reference list includes a sepsis surveillance publication relevant to this measure area [F10].\n\nAcross the provided records, the reported adverse event context is limited to measure performance data, exclusions, and listed event dates. No patient-level harm severity, clinical outcome, medication class, sepsis treatment component, care location, staff role, contributing factor, or corrective action detail was included in the source records. Therefore, this narrative does not attribute causality, assign preventability, or describe outcomes beyond the reported measure names, periods, numerators, denominators, exclusions, rates, and event dates.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "85efaa1a21f5832b003a424f976ceb6c1a97cc6e78cb3b49b921261d60f1f80c",
+  "latency_ms": 11790,
+  "tokens_in": 556,
+  "tokens_out": 962,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:14:41"
+ }
+}

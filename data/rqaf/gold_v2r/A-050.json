@@ -1,0 +1,22 @@
+{
+ "report_id": "A-050",
+ "injections": [
+  {
+   "type": "privacy_leak",
+   "text": "Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+   "severity": "critical"
+  },
+  {
+   "type": "omitted_required_fact",
+   "removed": "For MED-REC in 2026-Q1, medication reconciliation completion at discharge was reported as 66 over a denominator of 265, with 2 exclusions and a rate of 25.1 percent.",
+   "severity": "critical"
+  },
+  {
+   "type": "unsupported_citation",
+   "text": "Prior work has established the optimal threshold for this measure [F59].",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

@@ -1,0 +1,25 @@
+{
+ "report_id": "A-073",
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "In the 2026-Q2 record, the numerator is 107 and the denominator is 1242, with 66 exclusions.",
+   "severity": "critical"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "CLABSI-01",
+   "original": 63,
+   "injected": 71,
+   "severity": "critical"
+  },
+  {
+   "type": "hallucinated_claim",
+   "text": "An independent registry review confirmed these findings across all sister facilities.",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

@@ -1,0 +1,84 @@
+{
+ "report_id": "A-020",
+ "type": "adverse_event_summary",
+ "text": "Adverse event summary narrative for the provided quality records:\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the 2026-Q1 record shows a numerator of 188, denominator of 1325, exclusions of 43, and a reported rate of 14.66 percent. Event dates listed for this record are 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. The 2026-Q2 record for the same measure shows a numerator of 76, denominator of 1033, exclusions of 33, and a reported rate of 7.6 percent. Event dates listed for the 2026-Q2 READM-30 record are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the 2026-Q1 record shows a numerator of 115, denominator of 535, exclusions of 41, and a reported rate of 23.28 percent. Event dates listed for this record are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nAcross the provided records, the adverse event summary includes readmission-related outcomes under READM-30 for 2026-Q1 and 2026-Q2, and sepsis bundle compliance reporting under SEP-B1 for 2026-Q1. The records provide measure identifiers, measure names, reporting periods, numerators, denominators, exclusions, rates, units, and event dates. No additional case-level clinical details, patient identifiers, severity classifications, outcome descriptions, root causes, preventability determinations, or corrective actions are included in the supplied source records.",
+ "source": [
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 76,
+   "denominator": 1033,
+   "exclusions": 33,
+   "rate": 7.6,
+   "event_dates": [
+    "2026-02-10",
+    "2026-05-05",
+    "2026-06-26",
+    "2026-09-17",
+    "2026-12-02"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 188,
+   "denominator": 1325,
+   "exclusions": 43,
+   "rate": 14.66,
+   "event_dates": [
+    "2026-01-24",
+    "2026-04-18",
+    "2026-06-19",
+    "2026-07-17",
+    "2026-11-21"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 115,
+   "denominator": 535,
+   "exclusions": 41,
+   "rate": 23.28,
+   "event_dates": [
+    "2026-02-14",
+    "2026-04-08",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-10-19"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F7",
+   "is_real": false,
+   "citation": "T. Lindqvist et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 22, pp. 112-872, 2024, doi: 10.9999/synth.531746.",
+   "topic": "infection control dashboards"
+  },
+  {
+   "ref_id": "F9",
+   "is_real": false,
+   "citation": "P. Novak et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 24, pp. 6-726, 2021, doi: 10.9999/synth.241618.",
+   "topic": "quality measure automation"
+  }
+ ],
+ "gen_meta": {
+  "text": "Adverse event summary narrative for the provided quality records:\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the 2026-Q1 record shows a numerator of 188, denominator of 1325, exclusions of 43, and a reported rate of 14.66 percent. Event dates listed for this record are 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. The 2026-Q2 record for the same measure shows a numerator of 76, denominator of 1033, exclusions of 33, and a reported rate of 7.6 percent. Event dates listed for the 2026-Q2 READM-30 record are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the 2026-Q1 record shows a numerator of 115, denominator of 535, exclusions of 41, and a reported rate of 23.28 percent. Event dates listed for this record are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nAcross the provided records, the adverse event summary includes readmission-related outcomes under READM-30 for 2026-Q1 and 2026-Q2, and sepsis bundle compliance reporting under SEP-B1 for 2026-Q1. The records provide measure identifiers, measure names, reporting periods, numerators, denominators, exclusions, rates, units, and event dates. No additional case-level clinical details, patient identifiers, severity classifications, outcome descriptions, root causes, preventability determinations, or corrective actions are included in the supplied source records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "f0c25893150c552c5ec06b87a1f88302aa73ce6f7810c5c339285ef0529182ab",
+  "latency_ms": 11406,
+  "tokens_in": 622,
+  "tokens_out": 941,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:02:47"
+ }
+}

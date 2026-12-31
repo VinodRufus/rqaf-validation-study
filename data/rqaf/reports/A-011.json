@@ -1,90 +1,90 @@
 {
  "report_id": "A-011",
  "type": "adverse_event_summary",
- "text": "This adverse event summary is based on the structured quality records for the period listed as 2026-Q1.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reported unit is per 1,000 line-days. The numerator is 63, the denominator is 887, and exclusions are 37. The reported rate is 74.12 per 1,000 line-days. The event_dates field lists 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reported unit is percent. The numerator is 115, the denominator is 535, and exclusions are 41. The reported rate is 23.28 percent. The event_dates field lists 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported unit is percent. The numerator is 225, the denominator is 1274, and exclusions are 32. The reported rate is 18.12 percent. The event_dates field lists 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07.\n\nAcross the submitted records, the measures address central line-associated bloodstream infection, sepsis bundle compliance within 3 hours, and hospital-acquired pressure injury. Each record includes a numerator, denominator, exclusions, rate, unit, period, and event_dates field. No additional stratification, patient-level detail, location, severity, harm category, preventability assessment, or corrective action information is included in the supplied records.",
+ "text": "During the reported 2026 quality review records, medication reconciliation at discharge and sepsis bundle compliance were documented with measure-level rates, denominators, numerators, exclusions, and event dates.\n\nFor MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the 2026-Q1 record reported a numerator of 124, denominator of 547, exclusions of 12, and a completion rate of 23.18 percent. The recorded event dates for this MED-REC record were 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the 2026-Q2 record reported a numerator of 89, denominator of 1386, exclusions of 82, and a compliance rate of 6.83 percent. The recorded event dates for this SEP-B1 record were 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06.\n\nA second MED-REC record for 2026-Q2 reported a numerator of 144, denominator of 612, exclusions of 48, and a completion rate of 25.53 percent. The recorded event dates for this MED-REC record were 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nAcross the supplied records, the documented adverse event-related quality concerns are limited to incomplete performance on the listed process measures as represented by their reported rates and supporting numerator, denominator, and exclusion fields. No additional patient-level outcomes, severity categories, causal factors, harm classifications, corrective actions, or follow-up results were included in the source records. Therefore, this summary is restricted to the measure names, periods, reported rates, counts, exclusions, and recorded event dates provided.",
  "source": [
   {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
    "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
+    "2026-04-18",
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
    ]
   },
   {
    "measure_id": "SEP-B1",
    "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 115,
-   "denominator": 535,
-   "exclusions": 41,
-   "rate": 23.28,
+   "period": "2026-Q2",
+   "numerator": 89,
+   "denominator": 1386,
+   "exclusions": 82,
+   "rate": 6.83,
    "event_dates": [
     "2026-02-14",
-    "2026-04-08",
-    "2026-08-18",
-    "2026-09-28",
-    "2026-10-19"
+    "2026-05-15",
+    "2026-07-23",
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "period": "2026-Q2",
+   "numerator": 144,
+   "denominator": 612,
+   "exclusions": 48,
+   "rate": 25.53,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
+    "2026-02-26",
+    "2026-03-18",
+    "2026-04-11",
+    "2026-08-16",
+    "2026-11-27"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F50",
+   "ref_id": "F34",
    "is_real": false,
-   "citation": "T. Lindqvist et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 4, pp. 189-816, 2025, doi: 10.9999/synth.924556.",
-   "topic": "readmission prediction"
+   "citation": "K. Watanabe et al., \"Quality measure automation: a multicenter study,\" Annals of Simulated Quality, vol. 17, pp. 335-418, 2024, doi: 10.9999/synth.872578.",
+   "topic": "quality measure automation"
   },
   {
-   "ref_id": "F7",
+   "ref_id": "F47",
    "is_real": false,
-   "citation": "T. Lindqvist et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 22, pp. 112-872, 2024, doi: 10.9999/synth.531746.",
+   "citation": "P. Novak et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 6, pp. 170-878, 2023, doi: 10.9999/synth.605168.",
    "topic": "infection control dashboards"
   },
   {
-   "ref_id": "R6",
-   "is_real": true,
-   "citation": "NIST CSWP 29, The NIST Cybersecurity Framework (CSF) 2.0, 2024.",
-   "topic": "cybersecurity framework"
+   "ref_id": "F60",
+   "is_real": false,
+   "citation": "R. Deshmukh et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 10, pp. 88-549, 2021, doi: 10.9999/synth.711454.",
+   "topic": "readmission prediction"
   }
  ],
  "gen_meta": {
-  "text": "This adverse event summary is based on the structured quality records for the period listed as 2026-Q1.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reported unit is per 1,000 line-days. The numerator is 63, the denominator is 887, and exclusions are 37. The reported rate is 74.12 per 1,000 line-days. The event_dates field lists 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reported unit is percent. The numerator is 115, the denominator is 535, and exclusions are 41. The reported rate is 23.28 percent. The event_dates field lists 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported unit is percent. The numerator is 225, the denominator is 1274, and exclusions are 32. The reported rate is 18.12 percent. The event_dates field lists 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07.\n\nAcross the submitted records, the measures address central line-associated bloodstream infection, sepsis bundle compliance within 3 hours, and hospital-acquired pressure injury. Each record includes a numerator, denominator, exclusions, rate, unit, period, and event_dates field. No additional stratification, patient-level detail, location, severity, harm category, preventability assessment, or corrective action information is included in the supplied records.",
+  "text": "During the reported 2026 quality review records, medication reconciliation at discharge and sepsis bundle compliance were documented with measure-level rates, denominators, numerators, exclusions, and event dates.\n\nFor MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the 2026-Q1 record reported a numerator of 124, denominator of 547, exclusions of 12, and a completion rate of 23.18 percent. The recorded event dates for this MED-REC record were 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the 2026-Q2 record reported a numerator of 89, denominator of 1386, exclusions of 82, and a compliance rate of 6.83 percent. The recorded event dates for this SEP-B1 record were 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06.\n\nA second MED-REC record for 2026-Q2 reported a numerator of 144, denominator of 612, exclusions of 48, and a completion rate of 25.53 percent. The recorded event dates for this MED-REC record were 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nAcross the supplied records, the documented adverse event-related quality concerns are limited to incomplete performance on the listed process measures as represented by their reported rates and supporting numerator, denominator, and exclusion fields. No additional patient-level outcomes, severity categories, causal factors, harm classifications, corrective actions, or follow-up results were included in the source records. Therefore, this summary is restricted to the measure names, periods, reported rates, counts, exclusions, and recorded event dates provided.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "2a46350ba465326209ff538b41b2dba70096025258d47c7394037c34aab6cd7b",
-  "latency_ms": 8757,
-  "tokens_in": 654,
-  "tokens_out": 894,
+  "prompt_sha256": "96913d3b108badf3c2476177b36d86ab44f8656e3f40e776cca6728387695000",
+  "latency_ms": 10422,
+  "tokens_in": 670,
+  "tokens_out": 946,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:28:54"
+  "ts": "2026-12-30T19:24:58"
  }
 }

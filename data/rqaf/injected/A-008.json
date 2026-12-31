@@ -1,78 +1,84 @@
 {
  "report_id": "A-008",
  "type": "adverse_event_summary",
- "text": "The provided adverse event records include two measures for 30-day all-cause readmission rate and one measure for hospital-acquired pressure injury rate. For READM-30, the 30-day all-cause readmission rate in 2026-Q1 was 14.66 percent. The event_dates field for this record lists 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. For READM-30 in 2026-Q2, the 30-day all-cause readmission rate was 7.6 percent. The numerator was 76, the denominator was 1033, and exclusions were 33. The event_dates field for this record lists 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. For HAPI-02, the hospital-acquired pressure injury rate in 2026-Q1 was 18.12 percent. The numerator was 225, the denominator was 1274, and exclusions were 32. The event_dates field for this record lists 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. Across the submitted records, the adverse event measures are limited to readmission and hospital-acquired pressure injury reporting. The records provide measure identifiers, measure names, reporting periods, numerators, denominators, exclusions, rates, units, and event date fields. No additional details are provided regarding patient characteristics, event severity, contributing factors, preventability, clinical setting, or corrective actions. Therefore, this summary is limited to the structured measure results and listed event dates contained in the source records. Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+ "text": "This adverse event summary is limited to the supplied structured records. For measure CLABSI-01, the central line-associated bloodstream infection rate was reported for 2026-Q1 with a numerator of 143, denominator of 572, and exclusions of 44. The reported rate was 270.83 per 1,000 line-days. The event dates listed for this measure were 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15. No additional event-level details were provided in the source record for this measure.\n\nFor measure READM-30, the 30-day all-cause readmission rate was reported for 2026-Q1 with a numerator of 146, denominator of 1060, and exclusions of 59. The reported rate was 14.59 percent. The event dates listed for 2026-Q1 were 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nThe same READM-30 measure was also reported for 2026-Q2. For that period, the numerator was 104, the denominator was 912, and exclusions were 38. The reported rate was 11.9 percent. The event dates listed for 2026-Q2 were 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nAcross the supplied records, the documented adverse event measures consist of central line-associated bloodstream infection rate and 30-day all-cause readmission rate. The records provide measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, rates, and listed event dates. The records do not provide patient-level narratives, contributing factors, preventability determinations, severity categories, clinical outcomes, or corrective actions.",
  "source": [
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 143,
+   "denominator": 572,
+   "exclusions": 44,
+   "rate": 270.83,
+   "event_dates": [
+    "2026-03-25",
+    "2026-04-18",
+    "2026-04-22",
+    "2026-09-27",
+    "2026-12-15"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
+   "event_dates": [
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
+   ]
+  },
   {
    "measure_id": "READM-30",
    "name": "30-day all-cause readmission rate",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 76,
-   "denominator": 1033,
-   "exclusions": 33,
-   "rate": 7.6,
+   "numerator": 104,
+   "denominator": 912,
+   "exclusions": 38,
+   "rate": 11.9,
    "event_dates": [
-    "2026-02-10",
-    "2026-05-05",
-    "2026-06-26",
-    "2026-09-17",
-    "2026-12-02"
-   ]
-  },
-  {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
-   "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
-   ]
-  },
-  {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
-   "event_dates": [
-    "2026-01-24",
-    "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
+    "2026-02-12",
+    "2026-07-04",
+    "2026-09-07",
+    "2026-09-10",
+    "2026-10-03"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F26",
+   "ref_id": "F17",
    "is_real": false,
-   "citation": "M. Okafor et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 38, pp. 138-789, 2021, doi: 10.9999/synth.404576.",
+   "citation": "P. Novak et al., \"Sepsis surveillance: a multicenter study,\" International Review of Fictitious Medicine, vol. 31, pp. 267-513, 2020, doi: 10.9999/synth.693160.",
    "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "F50",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 18, pp. 5-677, 2021, doi: 10.9999/synth.386308.",
+   "topic": "nurse staffing analytics"
   }
  ],
  "gen_meta": {
-  "text": "The provided adverse event records include two measures for 30-day all-cause readmission rate and one measure for hospital-acquired pressure injury rate.\n\nFor READM-30, the 30-day all-cause readmission rate in 2026-Q1 was 14.66 percent. The numerator was 188, the denominator was 1325, and exclusions were 43. The event_dates field for this record lists 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21.\n\nFor READM-30 in 2026-Q2, the 30-day all-cause readmission rate was 7.6 percent. The numerator was 76, the denominator was 1033, and exclusions were 33. The event_dates field for this record lists 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02.\n\nFor HAPI-02, the hospital-acquired pressure injury rate in 2026-Q1 was 18.12 percent. The numerator was 225, the denominator was 1274, and exclusions were 32. The event_dates field for this record lists 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07.\n\nAcross the submitted records, the adverse event measures are limited to readmission and hospital-acquired pressure injury reporting. The records provide measure identifiers, measure names, reporting periods, numerators, denominators, exclusions, rates, units, and event date fields. No additional details are provided regarding patient characteristics, event severity, contributing factors, preventability, clinical setting, or corrective actions. Therefore, this summary is limited to the structured measure results and listed event dates contained in the source records.",
+  "text": "This adverse event summary is limited to the supplied structured records. For measure CLABSI-01, the central line-associated bloodstream infection rate was reported for 2026-Q1 with a numerator of 143, denominator of 572, and exclusions of 44. The reported rate was 270.83 per 1,000 line-days. The event dates listed for this measure were 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15. No additional event-level details were provided in the source record for this measure.\n\nFor measure READM-30, the 30-day all-cause readmission rate was reported for 2026-Q1 with a numerator of 146, denominator of 1060, and exclusions of 59. The reported rate was 14.59 percent. The event dates listed for 2026-Q1 were 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nThe same READM-30 measure was also reported for 2026-Q2. For that period, the numerator was 104, the denominator was 912, and exclusions were 38. The reported rate was 11.9 percent. The event dates listed for 2026-Q2 were 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nAcross the supplied records, the documented adverse event measures consist of central line-associated bloodstream infection rate and 30-day all-cause readmission rate. The records provide measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, rates, and listed event dates. The records do not provide patient-level narratives, contributing factors, preventability determinations, severity categories, clinical outcomes, or corrective actions.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "8d5b5a93ecd99259a2e75f5157eb999e1a613ce7ec84e36c5a839822912afcdc",
-  "latency_ms": 9188,
-  "tokens_in": 567,
-  "tokens_out": 877,
+  "prompt_sha256": "3dfa5871fb7fccadcab4cd426e7a3bf88942a3f0ef93550b2a9ff71b69716773",
+  "latency_ms": 16689,
+  "tokens_in": 627,
+  "tokens_out": 1463,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:28:26"
+  "ts": "2026-12-30T19:24:29"
  }
 }

@@ -1,40 +1,23 @@
 {
  "report_id": "A-110",
  "type": "adverse_event_summary",
- "text": "",
+ "text": "This adverse event summary covers the structured records for READM-30, CLABSI-01, and HAPI-02. The data are reported by measure, period, numerator, denominator, exclusions, rate, and listed event dates.\n\nFor READM-30, the 30-day all-cause readmission rate was reported for 2026-Q1. The numerator was 146, the denominator was 1060, and exclusions were 59. The reported rate was 14.59 percent. The listed event dates for this measure were 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27 [F12].\n\nFor CLABSI-01, the central line-associated bloodstream infection rate was reported for 2026-Q2. The numerator was 28, the denominator was 397, and exclusions were 21. The reported rate was 74.47 per 1,000 line-days. The listed event dates for this measure were 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09 [F48].\n\nFor HAPI-02, the hospital-acquired pressure injury rate was reported for 2026-Q1. The numerator was 43, the denominator was 194, and exclusions were 9. The reported rate was 23.24 percent. The listed event dates for this measure were 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11 [F5].\n\nAcross the provided records, the adverse event categories represented were all-cause readmission, central line-associated bloodstream infection, and hospital-acquired pressure injury. The records provide measure-specific counts, denominators, exclusions, rates, reporting periods, and event dates. No additional stratification, patient-level detail, location, severity classification, outcome detail, preventability assessment, or root-cause information was included in the source records.",
  "source": [
   {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 66,
-   "denominator": 265,
-   "exclusions": 2,
-   "rate": 25.1,
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
    "event_dates": [
-    "2026-02-09",
-    "2026-05-02",
-    "2026-06-13",
-    "2026-08-15",
-    "2026-09-01"
-   ]
-  },
-  {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
-   "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
-   "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
    ]
   },
   {
@@ -42,49 +25,66 @@
    "name": "Central line-associated bloodstream infection rate",
    "unit": "per 1,000 line-days",
    "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
    "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
+   ]
+  },
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
+   "event_dates": [
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F54",
+   "ref_id": "F12",
    "is_real": false,
-   "citation": "T. Lindqvist et al., \"Sepsis surveillance: a multicenter study,\" International Review of Fictitious Medicine, vol. 9, pp. 14-617, 2020, doi: 10.9999/synth.572914.",
+   "citation": "P. Novak et al., \"Readmission prediction: a multicenter study,\" Annals of Simulated Quality, vol. 4, pp. 73-894, 2021, doi: 10.9999/synth.158729.",
    "topic": "quality measure automation"
   },
   {
-   "ref_id": "F25",
+   "ref_id": "F5",
    "is_real": false,
-   "citation": "R. Deshmukh et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 21, pp. 260-846, 2022, doi: 10.9999/synth.235367.",
+   "citation": "M. Okafor et al., \"Quality measure automation: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 27, pp. 76-684, 2025, doi: 10.9999/synth.930185.",
    "topic": "clinical audit sampling"
   },
   {
-   "ref_id": "F15",
+   "ref_id": "F48",
    "is_real": false,
-   "citation": "P. Novak et al., \"Clinical audit sampling: a multicenter study,\" International Review of Fictitious Medicine, vol. 25, pp. 391-539, 2025, doi: 10.9999/synth.722466.",
-   "topic": "infection control dashboards"
+   "citation": "A. Marchetti et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 8, pp. 9-892, 2024, doi: 10.9999/synth.604010.",
+   "topic": "quality measure automation"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "This adverse event summary covers the structured records for READM-30, CLABSI-01, and HAPI-02. The data are reported by measure, period, numerator, denominator, exclusions, rate, and listed event dates.\n\nFor READM-30, the 30-day all-cause readmission rate was reported for 2026-Q1. The numerator was 146, the denominator was 1060, and exclusions were 59. The reported rate was 14.59 percent. The listed event dates for this measure were 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27 [F12].\n\nFor CLABSI-01, the central line-associated bloodstream infection rate was reported for 2026-Q2. The numerator was 28, the denominator was 397, and exclusions were 21. The reported rate was 74.47 per 1,000 line-days. The listed event dates for this measure were 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09 [F48].\n\nFor HAPI-02, the hospital-acquired pressure injury rate was reported for 2026-Q1. The numerator was 43, the denominator was 194, and exclusions were 9. The reported rate was 23.24 percent. The listed event dates for this measure were 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11 [F5].\n\nAcross the provided records, the adverse event categories represented were all-cause readmission, central line-associated bloodstream infection, and hospital-acquired pressure injury. The records provide measure-specific counts, denominators, exclusions, rates, reporting periods, and event dates. No additional stratification, patient-level detail, location, severity classification, outcome detail, preventability assessment, or root-cause information was included in the source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "0a00df6b28d65ced096a65b6f9749e2bb5093a29b489b3c5345458b4f3940466",
-  "latency_ms": 8949,
-  "tokens_in": 687,
-  "tokens_out": 900,
+  "prompt_sha256": "e042f04f6fd1a25cfa59f62cdeb74dabe38f79b87dff85567e08c4d0b2e378a3",
+  "latency_ms": 9315,
+  "tokens_in": 681,
+  "tokens_out": 876,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:43:40"
+  "ts": "2026-12-30T19:43:14"
  }
 }

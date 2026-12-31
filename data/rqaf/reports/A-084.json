@@ -1,90 +1,67 @@
 {
  "report_id": "A-084",
  "type": "compliance_narrative",
- "text": "",
+ "text": "The supplied structured quality records include two reported measures.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q2. The measure unit is per 1,000 line-days. The record reports a numerator of 28, a denominator of 397, and 21 exclusions. The reported rate is 74.47 per 1,000 line-days. The event date field for this measure lists 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. This measure is associated with infection control reporting; the available reference list includes a source on infection control dashboards [F20].\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period is 2026-Q1. The measure unit is percent. The record reports a numerator of 124, a denominator of 547, and 12 exclusions. The reported rate is 23.18 percent. The event date field for this measure lists 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nBased on the supplied records, the compliance narrative is limited to the reported measure identifiers, measure names, reporting periods, units, numerators, denominators, exclusions, rates, and listed event dates. No additional facility-level target, benchmark, threshold, corrective action, validation status, or performance comparison is provided in the source records. Therefore, no determination against an external compliance standard is stated here. The record presents CLABSI-01 and MED-REC as distinct measures with separate periods, denominators, exclusions, and reported rates, and the listed event dates are retained as provided in the source data.",
  "source": [
   {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 115,
-   "denominator": 535,
-   "exclusions": 41,
-   "rate": 23.28,
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
    "event_dates": [
-    "2026-02-14",
-    "2026-04-08",
-    "2026-08-18",
-    "2026-09-28",
-    "2026-10-19"
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
    ]
   },
   {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
-   ]
-  },
-  {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
-   "event_dates": [
-    "2026-01-24",
     "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F18",
+   "ref_id": "F41",
    "is_real": false,
-   "citation": "P. Novak et al., \"Quality measure automation: a multicenter study,\" Annals of Simulated Quality, vol. 14, pp. 344-620, 2018, doi: 10.9999/synth.347686.",
-   "topic": "nurse staffing analytics"
-  },
-  {
-   "ref_id": "F7",
-   "is_real": false,
-   "citation": "T. Lindqvist et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 22, pp. 112-872, 2024, doi: 10.9999/synth.531746.",
+   "citation": "M. Okafor et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 36, pp. 191-708, 2020, doi: 10.9999/synth.368784.",
    "topic": "infection control dashboards"
   },
   {
-   "ref_id": "F41",
+   "ref_id": "F20",
    "is_real": false,
-   "citation": "M. Okafor et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 6, pp. 48-885, 2022, doi: 10.9999/synth.241152.",
-   "topic": "sepsis surveillance"
+   "citation": "K. Watanabe et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 20, pp. 117-815, 2018, doi: 10.9999/synth.593550.",
+   "topic": "nurse staffing analytics"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "The supplied structured quality records include two reported measures.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q2. The measure unit is per 1,000 line-days. The record reports a numerator of 28, a denominator of 397, and 21 exclusions. The reported rate is 74.47 per 1,000 line-days. The event date field for this measure lists 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. This measure is associated with infection control reporting; the available reference list includes a source on infection control dashboards [F20].\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period is 2026-Q1. The measure unit is percent. The record reports a numerator of 124, a denominator of 547, and 12 exclusions. The reported rate is 23.18 percent. The event date field for this measure lists 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nBased on the supplied records, the compliance narrative is limited to the reported measure identifiers, measure names, reporting periods, units, numerators, denominators, exclusions, rates, and listed event dates. No additional facility-level target, benchmark, threshold, corrective action, validation status, or performance comparison is provided in the source records. Therefore, no determination against an external compliance standard is stated here. The record presents CLABSI-01 and MED-REC as distinct measures with separate periods, denominators, exclusions, and reported rates, and the listed event dates are retained as provided in the source data.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "95025b7c6ea71034c3a599ab0b1bb467082c0bdbcc5c751c9a2a28a2d7f451de",
-  "latency_ms": 8482,
-  "tokens_in": 676,
-  "tokens_out": 900,
+  "prompt_sha256": "37d8b60bf4d86006bf7b4cc33d9f3a66317525f1a5c37856b021d209c4c6335d",
+  "latency_ms": 11170,
+  "tokens_in": 493,
+  "tokens_out": 907,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:39:49"
+  "ts": "2026-12-30T19:38:40"
  }
 }

@@ -1,78 +1,73 @@
 {
  "report_id": "A-103",
  "type": "measure_summary",
- "text": "",
+ "text": "This measure summary narrative reports the supplied performance fields for MED-REC and SEP-B1 without additional stratification or interpretation.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period was 2026-Q2 and the unit was percent. The reported numerator was 144, the denominator was 612, and exclusions were 48. The reported rate was 25.53 percent. The event_dates field for this measure listed the following dates: 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27. These dates are reported as recorded in the source record and are not otherwise categorized in the supplied data.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period was 2026-Q1 and the unit was percent. The reported numerator was 8, the denominator was 280, and exclusions were 7. The reported rate was 2.93 percent. The event_dates field for this measure listed the following dates: 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. These dates are reported as recorded in the source record and are not otherwise categorized in the supplied data.\n\nThe supplied records provide measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, reported rates, and event_dates. No additional fields were supplied for patient mix, location, service line, data source, benchmark, target, trend, or variance explanation. Accordingly, this summary presents the recorded measure values only and does not assign cause, performance status, statistical significance, or operational impact beyond the values explicitly included in the source records.",
  "source": [
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 144,
+   "denominator": 612,
+   "exclusions": 48,
+   "rate": 25.53,
+   "event_dates": [
+    "2026-02-26",
+    "2026-03-18",
+    "2026-04-11",
+    "2026-08-16",
+    "2026-11-27"
+   ]
+  },
   {
    "measure_id": "SEP-B1",
    "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 115,
-   "denominator": 535,
-   "exclusions": 41,
-   "rate": 23.28,
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-02-14",
-    "2026-04-08",
-    "2026-08-18",
-    "2026-09-28",
-    "2026-10-19"
-   ]
-  },
-  {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
-   "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 41,
-   "denominator": 210,
-   "exclusions": 15,
-   "rate": 21.03,
-   "event_dates": [
-    "2026-01-24",
-    "2026-07-04",
-    "2026-07-19",
-    "2026-09-18",
-    "2026-11-09"
-   ]
-  },
-  {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
-   "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F45",
+   "ref_id": "F33",
    "is_real": false,
-   "citation": "M. Okafor et al., \"Quality measure automation: a multicenter study,\" Annals of Simulated Quality, vol. 33, pp. 395-423, 2021, doi: 10.9999/synth.729613.",
-   "topic": "clinical audit sampling"
+   "citation": "P. Novak et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 14, pp. 212-862, 2022, doi: 10.9999/synth.512772.",
+   "topic": "sepsis surveillance"
+  },
+  {
+   "ref_id": "F24",
+   "is_real": false,
+   "citation": "T. Lindqvist et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 6, pp. 88-802, 2022, doi: 10.9999/synth.997488.",
+   "topic": "infection control dashboards"
+  },
+  {
+   "ref_id": "F21",
+   "is_real": false,
+   "citation": "T. Lindqvist et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 6, pp. 223-799, 2022, doi: 10.9999/synth.405356.",
+   "topic": "nurse staffing analytics"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "This measure summary narrative reports the supplied performance fields for MED-REC and SEP-B1 without additional stratification or interpretation.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period was 2026-Q2 and the unit was percent. The reported numerator was 144, the denominator was 612, and exclusions were 48. The reported rate was 25.53 percent. The event_dates field for this measure listed the following dates: 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27. These dates are reported as recorded in the source record and are not otherwise categorized in the supplied data.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period was 2026-Q1 and the unit was percent. The reported numerator was 8, the denominator was 280, and exclusions were 7. The reported rate was 2.93 percent. The event_dates field for this measure listed the following dates: 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. These dates are reported as recorded in the source record and are not otherwise categorized in the supplied data.\n\nThe supplied records provide measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, reported rates, and event_dates. No additional fields were supplied for patient mix, location, service line, data source, benchmark, target, trend, or variance explanation. Accordingly, this summary presents the recorded measure values only and does not assign cause, performance status, statistical significance, or operational impact beyond the values explicitly included in the source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "9e32862679a8b94873f17bb7bcac93cc3e5549cb7d2c6908b97012dd884fcfc3",
-  "latency_ms": 9826,
-  "tokens_in": 560,
-  "tokens_out": 900,
+  "prompt_sha256": "65249a6d92a9f14319b1a9f0ea5e338f3fdd0dab1a736d176370004d246e787a",
+  "latency_ms": 15172,
+  "tokens_in": 543,
+  "tokens_out": 1305,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:42:38"
+  "ts": "2026-12-30T19:42:02"
  }
 }

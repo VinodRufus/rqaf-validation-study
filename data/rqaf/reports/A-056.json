@@ -1,78 +1,73 @@
 {
  "report_id": "A-056",
  "type": "adverse_event_summary",
- "text": "",
+ "text": "This adverse event summary is based on the structured quality records for HAPI-02 and SEP-B1.\n\nFor HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported period is 2026-Q2. The measure unit is percent. The record reports a numerator of 94, a denominator of 821, exclusions of 39, and a rate of 12.02 percent. The listed event dates for this measure are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27. The source record does not provide patient-level details, injury stage, care unit, contributing factors, or outcome information.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reported period is 2026-Q1. The measure unit is percent. The record reports a numerator of 8, a denominator of 280, exclusions of 7, and a rate of 2.93 percent. The listed event dates for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. The source record does not provide case-level details, patient outcomes, sepsis severity, location of care, timing elements within the bundle, or reasons for noncompliance.\n\nAcross the provided records, the adverse event-related information is limited to measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, rates, and event dates. The HAPI-02 record reflects hospital-acquired pressure injury reporting, while the SEP-B1 record reflects reported compliance with sepsis bundle completion within 3 hours. No root cause analysis, preventability assessment, harm classification, staffing information, treatment response, escalation timeline, or corrective action plan is included in the structured source records. Therefore, this summary does not infer causation, severity, trend direction, benchmark performance, or comparative performance beyond the values explicitly reported.",
  "source": [
-  {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
-   "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 32,
-   "denominator": 307,
-   "exclusions": 5,
-   "rate": 10.6,
-   "event_dates": [
-    "2026-01-28",
-    "2026-05-07",
-    "2026-06-17",
-    "2026-08-19",
-    "2026-08-21"
-   ]
-  },
   {
    "measure_id": "HAPI-02",
    "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 41,
-   "denominator": 210,
-   "exclusions": 15,
-   "rate": 21.03,
+   "numerator": 94,
+   "denominator": 821,
+   "exclusions": 39,
+   "rate": 12.02,
    "event_dates": [
-    "2026-01-24",
-    "2026-07-04",
-    "2026-07-19",
-    "2026-09-18",
-    "2026-11-09"
+    "2026-07-25",
+    "2026-07-26",
+    "2026-09-11",
+    "2026-11-26",
+    "2026-11-27"
    ]
   },
   {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 66,
-   "denominator": 265,
-   "exclusions": 2,
-   "rate": 25.1,
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-02-09",
-    "2026-05-02",
-    "2026-06-13",
-    "2026-08-15",
-    "2026-09-01"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F39",
+   "ref_id": "F60",
    "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 34, pp. 241-438, 2023, doi: 10.9999/synth.269876.",
-   "topic": "infection control dashboards"
+   "citation": "R. Deshmukh et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 10, pp. 88-549, 2021, doi: 10.9999/synth.711454.",
+   "topic": "readmission prediction"
+  },
+  {
+   "ref_id": "F23",
+   "is_real": false,
+   "citation": "T. Lindqvist et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 10, pp. 340-679, 2021, doi: 10.9999/synth.289936.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "F15",
+   "is_real": false,
+   "citation": "M. Okafor et al., \"Readmission prediction: a multicenter study,\" Annals of Simulated Quality, vol. 32, pp. 229-550, 2020, doi: 10.9999/synth.112745.",
+   "topic": "readmission prediction"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "This adverse event summary is based on the structured quality records for HAPI-02 and SEP-B1.\n\nFor HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported period is 2026-Q2. The measure unit is percent. The record reports a numerator of 94, a denominator of 821, exclusions of 39, and a rate of 12.02 percent. The listed event dates for this measure are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27. The source record does not provide patient-level details, injury stage, care unit, contributing factors, or outcome information.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reported period is 2026-Q1. The measure unit is percent. The record reports a numerator of 8, a denominator of 280, exclusions of 7, and a rate of 2.93 percent. The listed event dates for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. The source record does not provide case-level details, patient outcomes, sepsis severity, location of care, timing elements within the bundle, or reasons for noncompliance.\n\nAcross the provided records, the adverse event-related information is limited to measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, rates, and event dates. The HAPI-02 record reflects hospital-acquired pressure injury reporting, while the SEP-B1 record reflects reported compliance with sepsis bundle completion within 3 hours. No root cause analysis, preventability assessment, harm classification, staffing information, treatment response, escalation timeline, or corrective action plan is included in the structured source records. Therefore, this summary does not infer causation, severity, trend direction, benchmark performance, or comparative performance beyond the values explicitly reported.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "6498136745912ebd127bae401b306df2ece380d1294b96af23f4912c1fe299cb",
-  "latency_ms": 10167,
-  "tokens_in": 555,
-  "tokens_out": 900,
+  "prompt_sha256": "9bb847894a9987f167ad623b6740ff966f9701c05af7ca842e9eb71a3c216500",
+  "latency_ms": 11569,
+  "tokens_in": 549,
+  "tokens_out": 949,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:35:39"
+  "ts": "2026-12-30T19:33:23"
  }
 }

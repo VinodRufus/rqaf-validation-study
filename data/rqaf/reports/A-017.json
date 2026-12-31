@@ -1,73 +1,61 @@
 {
  "report_id": "A-017",
  "type": "adverse_event_summary",
- "text": "",
+ "text": "This adverse event summary is based on two quality measure records for 2026.\n\nFor measure READM-30, the recorded measure name is \u201c30-day all-cause readmission rate.\u201d The reporting period is 2026-Q1, and the unit is percent. The record lists a numerator of 146, a denominator of 1060, and 59 exclusions. The recorded rate is 14.59 percent. The event dates associated with this measure record are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27. These dates are presented as recorded in the source data.\n\nFor measure HAPI-02, the recorded measure name is \u201cHospital-acquired pressure injury rate.\u201d The reporting period is 2026-Q2, and the unit is percent. The record lists a numerator of 94, a denominator of 821, and 39 exclusions. The recorded rate is 12.02 percent. The event dates associated with this measure record are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27. These dates are also presented as recorded in the source data.\n\nAcross the two records, the measures address different adverse event-related outcomes: 30-day all-cause readmission and hospital-acquired pressure injury. The READM-30 record includes a rate of 14.59 percent for 2026-Q1, while the HAPI-02 record includes a rate of 12.02 percent for 2026-Q2. The records also provide exclusion counts of 59 for READM-30 and 39 for HAPI-02. No additional patient-level details, clinical circumstances, severity classifications, locations of care, preventability determinations, or outcome descriptions are included in the supplied records. Therefore, this narrative is limited to the measure identifiers, measure names, periods, numerators, denominators, exclusions, rates, units, and event dates provided in the source records.",
  "source": [
   {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
+   "period": "2026-Q1",
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
    "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
    ]
   },
   {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 115,
-   "denominator": 535,
-   "exclusions": 41,
-   "rate": 23.28,
+   "period": "2026-Q2",
+   "numerator": 94,
+   "denominator": 821,
+   "exclusions": 39,
+   "rate": 12.02,
    "event_dates": [
-    "2026-02-14",
-    "2026-04-08",
-    "2026-08-18",
-    "2026-09-28",
-    "2026-10-19"
+    "2026-07-25",
+    "2026-07-26",
+    "2026-09-11",
+    "2026-11-26",
+    "2026-11-27"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F9",
-   "is_real": false,
-   "citation": "P. Novak et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 24, pp. 6-726, 2021, doi: 10.9999/synth.241618.",
-   "topic": "quality measure automation"
-  },
-  {
-   "ref_id": "F49",
-   "is_real": false,
-   "citation": "M. Okafor et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 4, pp. 215-585, 2025, doi: 10.9999/synth.629018.",
-   "topic": "sepsis surveillance"
-  },
-  {
-   "ref_id": "F59",
-   "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 37, pp. 152-671, 2019, doi: 10.9999/synth.553284.",
-   "topic": "nurse staffing analytics"
+   "ref_id": "R6",
+   "is_real": true,
+   "citation": "NIST CSWP 29, The NIST Cybersecurity Framework (CSF) 2.0, 2024.",
+   "topic": "cybersecurity framework"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "This adverse event summary is based on two quality measure records for 2026.\n\nFor measure READM-30, the recorded measure name is \u201c30-day all-cause readmission rate.\u201d The reporting period is 2026-Q1, and the unit is percent. The record lists a numerator of 146, a denominator of 1060, and 59 exclusions. The recorded rate is 14.59 percent. The event dates associated with this measure record are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27. These dates are presented as recorded in the source data.\n\nFor measure HAPI-02, the recorded measure name is \u201cHospital-acquired pressure injury rate.\u201d The reporting period is 2026-Q2, and the unit is percent. The record lists a numerator of 94, a denominator of 821, and 39 exclusions. The recorded rate is 12.02 percent. The event dates associated with this measure record are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27. These dates are also presented as recorded in the source data.\n\nAcross the two records, the measures address different adverse event-related outcomes: 30-day all-cause readmission and hospital-acquired pressure injury. The READM-30 record includes a rate of 14.59 percent for 2026-Q1, while the HAPI-02 record includes a rate of 12.02 percent for 2026-Q2. The records also provide exclusion counts of 59 for READM-30 and 39 for HAPI-02. No additional patient-level details, clinical circumstances, severity classifications, locations of care, preventability determinations, or outcome descriptions are included in the supplied records. Therefore, this narrative is limited to the measure identifiers, measure names, periods, numerators, denominators, exclusions, rates, units, and event dates provided in the source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "3b551c57febd21d33e41a2580cbb9ae53e196005690e66c321bbca42f374e792",
-  "latency_ms": 9806,
-  "tokens_in": 548,
-  "tokens_out": 900,
+  "prompt_sha256": "c6455bf723cbd39d9f7a2316db857f655cc1982d95a5726ba6556b340fca59e5",
+  "latency_ms": 10942,
+  "tokens_in": 406,
+  "tokens_out": 917,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:29:48"
+  "ts": "2026-12-30T19:26:01"
  }
 }

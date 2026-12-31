@@ -1,0 +1,31 @@
+{
+ "report_id": "A-084",
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d reported a numerator of 115, a denominator of 535, exclusions of 41, and a rate of 23.28 percent for 2026-Q1.",
+   "severity": "critical"
+  },
+  {
+   "type": "privacy_leak",
+   "text": "Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+   "severity": "critical"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "HAPI-02",
+   "original": 225,
+   "injected": 231,
+   "severity": "critical"
+  },
+  {
+   "type": "invalid_citation",
+   "original": "[F18]",
+   "injected": "[F999]",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

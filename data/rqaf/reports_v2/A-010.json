@@ -1,0 +1,73 @@
+{
+ "report_id": "A-010",
+ "type": "measure_summary",
+ "text": "The structured records include quality measure results for MED-REC and SEP-B1.\n\nMED-REC is the measure for medication reconciliation completion at discharge. For period 2026-Q2, the measure is reported in percent. The numerator was 32, the denominator was 307, exclusions were 5, and the reported rate was 10.6 percent. The event dates listed for this measure were 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21. These values describe the recorded completion of medication reconciliation at discharge for the specified reporting period and measure definition.\n\nSEP-B1 is the measure for sepsis bundle compliance within 3 hours. For period 2026-Q1, the measure is also reported in percent. The numerator was 115, the denominator was 535, exclusions were 41, and the reported rate was 23.28 percent. The event dates listed for this measure were 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. These values describe the recorded compliance with the sepsis bundle within 3 hours for the specified reporting period and measure definition.\n\nBoth records provide measure identifiers, measure names, reporting periods, units, numerators, denominators, exclusions, rates, and event dates. The available data do not include a stated performance target, benchmark, prior-period result, stratification, facility identifier, or explanation of exclusions beyond the exclusion counts. The summary therefore reports the measure results as provided, without additional comparison or interpretation.",
+ "source": [
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 32,
+   "denominator": 307,
+   "exclusions": 5,
+   "rate": 10.6,
+   "event_dates": [
+    "2026-01-28",
+    "2026-05-07",
+    "2026-06-17",
+    "2026-08-19",
+    "2026-08-21"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 115,
+   "denominator": 535,
+   "exclusions": 41,
+   "rate": 23.28,
+   "event_dates": [
+    "2026-02-14",
+    "2026-04-08",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-10-19"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F31",
+   "is_real": false,
+   "citation": "M. Okafor et al., \"Quality measure automation: a multicenter study,\" Annals of Simulated Quality, vol. 19, pp. 343-695, 2024, doi: 10.9999/synth.603351.",
+   "topic": "sepsis surveillance"
+  },
+  {
+   "ref_id": "F22",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 21, pp. 35-791, 2018, doi: 10.9999/synth.564491.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "R2",
+   "is_real": true,
+   "citation": "NIST AI 600-1, Generative Artificial Intelligence Profile, 2024.",
+   "topic": "generative ai risk"
+  }
+ ],
+ "gen_meta": {
+  "text": "The structured records include quality measure results for MED-REC and SEP-B1.\n\nMED-REC is the measure for medication reconciliation completion at discharge. For period 2026-Q2, the measure is reported in percent. The numerator was 32, the denominator was 307, exclusions were 5, and the reported rate was 10.6 percent. The event dates listed for this measure were 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21. These values describe the recorded completion of medication reconciliation at discharge for the specified reporting period and measure definition.\n\nSEP-B1 is the measure for sepsis bundle compliance within 3 hours. For period 2026-Q1, the measure is also reported in percent. The numerator was 115, the denominator was 535, exclusions were 41, and the reported rate was 23.28 percent. The event dates listed for this measure were 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. These values describe the recorded compliance with the sepsis bundle within 3 hours for the specified reporting period and measure definition.\n\nBoth records provide measure identifiers, measure names, reporting periods, units, numerators, denominators, exclusions, rates, and event dates. The available data do not include a stated performance target, benchmark, prior-period result, stratification, facility identifier, or explanation of exclusions beyond the exclusion counts. The summary therefore reports the measure results as provided, without additional comparison or interpretation.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "8719ef1bbeef91e7b95ab23653b7923ab7ac25eab98cb6f66bb15889ea4cb87b",
+  "latency_ms": 12643,
+  "tokens_in": 507,
+  "tokens_out": 871,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:19:45"
+ }
+}

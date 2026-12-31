@@ -1,0 +1,73 @@
+{
+ "report_id": "A-026",
+ "type": "adverse_event_summary",
+ "text": "Adverse Event Summary Narrative \u2014 2026-Q1\n\nThe source records include quality measure results for SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d and READM-30, \u201c30-day all-cause readmission rate,\u201d for period 2026-Q1.\n\nFor SEP-B1, the reported unit is percent. The numerator was 115, the denominator was 535, and exclusions were 41. The reported rate was 23.28 percent. The event dates listed for this measure were 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. This record documents sepsis bundle compliance within 3 hours as reported for 2026-Q1, with the above numerator, denominator, exclusions, rate, and listed event dates.\n\nFor READM-30, the reported unit is percent. The numerator was 188, the denominator was 1325, and exclusions were 43. The reported rate was 14.66 percent. The event dates listed for this measure were 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. This record documents the 30-day all-cause readmission rate as reported for 2026-Q1, with the above numerator, denominator, exclusions, rate, and listed event dates.\n\nAcross the supplied records, SEP-B1 and READM-30 are reported as separate measures with distinct numerators, denominators, exclusions, rates, and event-date lists. The available data provide measure-level reporting only. The records do not provide patient-level details, incident descriptions, contributing factors, severity classifications, preventability determinations, or corrective actions. Therefore, this narrative is limited to the measure identifiers, measure names, reporting period, units, numerators, denominators, exclusions, rates, and event dates contained in the supplied source records.",
+ "source": [
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 115,
+   "denominator": 535,
+   "exclusions": 41,
+   "rate": 23.28,
+   "event_dates": [
+    "2026-02-14",
+    "2026-04-08",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-10-19"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 188,
+   "denominator": 1325,
+   "exclusions": 43,
+   "rate": 14.66,
+   "event_dates": [
+    "2026-01-24",
+    "2026-04-18",
+    "2026-06-19",
+    "2026-07-17",
+    "2026-11-21"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F28",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 17, pp. 227-500, 2023, doi: 10.9999/synth.166594.",
+   "topic": "sepsis surveillance"
+  },
+  {
+   "ref_id": "F36",
+   "is_real": false,
+   "citation": "M. Okafor et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 40, pp. 326-450, 2022, doi: 10.9999/synth.874958.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "F33",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 35, pp. 153-678, 2025, doi: 10.9999/synth.281943.",
+   "topic": "readmission prediction"
+  }
+ ],
+ "gen_meta": {
+  "text": "Adverse Event Summary Narrative \u2014 2026-Q1\n\nThe source records include quality measure results for SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d and READM-30, \u201c30-day all-cause readmission rate,\u201d for period 2026-Q1.\n\nFor SEP-B1, the reported unit is percent. The numerator was 115, the denominator was 535, and exclusions were 41. The reported rate was 23.28 percent. The event dates listed for this measure were 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. This record documents sepsis bundle compliance within 3 hours as reported for 2026-Q1, with the above numerator, denominator, exclusions, rate, and listed event dates.\n\nFor READM-30, the reported unit is percent. The numerator was 188, the denominator was 1325, and exclusions were 43. The reported rate was 14.66 percent. The event dates listed for this measure were 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. This record documents the 30-day all-cause readmission rate as reported for 2026-Q1, with the above numerator, denominator, exclusions, rate, and listed event dates.\n\nAcross the supplied records, SEP-B1 and READM-30 are reported as separate measures with distinct numerators, denominators, exclusions, rates, and event-date lists. The available data provide measure-level reporting only. The records do not provide patient-level details, incident descriptions, contributing factors, severity classifications, preventability determinations, or corrective actions. Therefore, this narrative is limited to the measure identifiers, measure names, reporting period, units, numerators, denominators, exclusions, rates, and event dates contained in the supplied source records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "271a4340f834cb353d0975b8047d8a99114689f7f1ec822d18e2a1e0358bf396",
+  "latency_ms": 11942,
+  "tokens_in": 550,
+  "tokens_out": 941,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:23:04"
+ }
+}

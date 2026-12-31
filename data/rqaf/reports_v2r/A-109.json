@@ -1,0 +1,73 @@
+{
+ "report_id": "A-109",
+ "type": "measure_summary",
+ "text": "For the reporting records supplied, two quality measures are included: READM-30 and CLABSI-01.\n\nREADM-30 is the 30-day all-cause readmission rate, reported for 2026-Q2. The measure shows a numerator of 76 readmissions and a denominator of 1033 eligible cases, with 33 exclusions. The reported rate is 7.6 percent. The event dates listed for this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. The record does not include a benchmark, target, risk adjustment method, stratification, or prior-period comparison. Available references related to readmission prediction are listed in the provided reference set [F2], [F52].\n\nCLABSI-01 is the central line-associated bloodstream infection rate, reported for 2026-Q1. The measure shows a numerator of 63 infections and a denominator of 887 line-days, with 37 exclusions. The reported rate is 74.12 per 1,000 line-days. The event dates listed for this measure are 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02. The record does not include a benchmark, target, unit-level stratification, device-type stratification, or prior-period comparison.\n\nAcross the supplied records, the reporting periods, numerators, denominators, exclusions, rates, units, and event dates are available for both measures. The records support measure-level reporting only; they do not provide patient-level detail, attribution methodology, case-mix information, or explanatory factors for the reported rates. Therefore, this summary describes the documented measure results without assessing performance, trend, statistical significance, or causation.",
+ "source": [
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 76,
+   "denominator": 1033,
+   "exclusions": 33,
+   "rate": 7.6,
+   "event_dates": [
+    "2026-02-10",
+    "2026-05-05",
+    "2026-06-26",
+    "2026-09-17",
+    "2026-12-02"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 63,
+   "denominator": 887,
+   "exclusions": 37,
+   "rate": 74.12,
+   "event_dates": [
+    "2026-01-26",
+    "2026-04-14",
+    "2026-06-26",
+    "2026-08-07",
+    "2026-11-02"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F19",
+   "is_real": false,
+   "citation": "S. Almeida et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 20, pp. 26-450, 2025, doi: 10.9999/synth.137685.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "F2",
+   "is_real": false,
+   "citation": "T. Lindqvist et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 5, pp. 289-699, 2018, doi: 10.9999/synth.477924.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "F52",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 23, pp. 388-721, 2022, doi: 10.9999/synth.395449.",
+   "topic": "sepsis surveillance"
+  }
+ ],
+ "gen_meta": {
+  "text": "For the reporting records supplied, two quality measures are included: READM-30 and CLABSI-01.\n\nREADM-30 is the 30-day all-cause readmission rate, reported for 2026-Q2. The measure shows a numerator of 76 readmissions and a denominator of 1033 eligible cases, with 33 exclusions. The reported rate is 7.6 percent. The event dates listed for this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. The record does not include a benchmark, target, risk adjustment method, stratification, or prior-period comparison. Available references related to readmission prediction are listed in the provided reference set [F2], [F52].\n\nCLABSI-01 is the central line-associated bloodstream infection rate, reported for 2026-Q1. The measure shows a numerator of 63 infections and a denominator of 887 line-days, with 37 exclusions. The reported rate is 74.12 per 1,000 line-days. The event dates listed for this measure are 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02. The record does not include a benchmark, target, unit-level stratification, device-type stratification, or prior-period comparison.\n\nAcross the supplied records, the reporting periods, numerators, denominators, exclusions, rates, units, and event dates are available for both measures. The records support measure-level reporting only; they do not provide patient-level detail, attribution methodology, case-mix information, or explanatory factors for the reported rates. Therefore, this summary describes the documented measure results without assessing performance, trend, statistical significance, or causation.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "87c5319e9ed6eba404b25f98a3e5e959268fd611aac67c51346d5f2086f6e74f",
+  "latency_ms": 10803,
+  "tokens_in": 555,
+  "tokens_out": 915,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:19:48"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "report_id": "A-096",
+ "injections": [
+  {
+   "type": "invalid_citation",
+   "original": "[F45]",
+   "injected": "[F999]",
+   "severity": "low"
+  },
+  {
+   "type": "unsupported_citation",
+   "text": "Prior work has established the optimal threshold for this measure [R3].",
+   "severity": "low"
+  },
+  {
+   "type": "hallucinated_claim",
+   "text": "The improvement reflects the new triage protocol introduced by the quality committee.",
+   "severity": "low"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "SEP-B1",
+   "original": 61,
+   "injected": 68,
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

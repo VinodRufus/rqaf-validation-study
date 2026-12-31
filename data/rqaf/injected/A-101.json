@@ -1,73 +1,73 @@
 {
  "report_id": "A-101",
  "type": "adverse_event_summary",
- "text": "",
+ "text": "Adverse Event Summary Narrative\n\nThe submitted source records include two adverse event quality measures for 2026. The first measure is CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d reported in units of per 1,000 line-days. For period 2026-Q1, the record lists a numerator of 143, a denominator of 572, exclusions of 44, and a reported rate of 270.83 per 1,000 line-days. The event_dates field for this measure includes 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15. No source field provides additional detail on patient characteristics, care locations, organisms, central-line type, contributing factors, or outcomes associated with these events.\n\nThe second measure is HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d reported in percent. For period 2026-Q2, the record lists a numerator of 94, a denominator of 821, exclusions of 39, and a reported rate of 12.02 percent. The event_dates field for this measure includes 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27. No source field provides staging, anatomic location, unit location, device association, patient risk factors, treatment details, or outcome status for these pressure injury events.\n\nAcross the provided records, the adverse event information is limited to measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, reported rates, and listed event dates. The records do not provide case-level narratives, root-cause findings, preventability determinations, severity classifications, corrective actions, or follow-up results. Accordingly, this summary reports only the structured values supplied for CLABSI-01 and HAPI-02 and does not infer trends, causes, benchmarks, or performance conclusions beyond those source fields.",
  "source": [
   {
    "measure_id": "CLABSI-01",
    "name": "Central line-associated bloodstream infection rate",
    "unit": "per 1,000 line-days",
    "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
+   "numerator": 143,
+   "denominator": 572,
+   "exclusions": 44,
+   "rate": 270.83,
    "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
+    "2026-03-25",
+    "2026-04-18",
+    "2026-04-22",
+    "2026-09-27",
+    "2026-12-15"
    ]
   },
   {
    "measure_id": "HAPI-02",
    "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "period": "2026-Q2",
+   "numerator": 94,
+   "denominator": 821,
+   "exclusions": 39,
+   "rate": 12.02,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
+    "2026-07-25",
+    "2026-07-26",
+    "2026-09-11",
+    "2026-11-26",
+    "2026-11-27"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F49",
+   "ref_id": "F8",
    "is_real": false,
-   "citation": "M. Okafor et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 4, pp. 215-585, 2025, doi: 10.9999/synth.629018.",
-   "topic": "sepsis surveillance"
+   "citation": "K. Watanabe et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 30, pp. 111-619, 2022, doi: 10.9999/synth.406448.",
+   "topic": "readmission prediction"
   },
   {
-   "ref_id": "F58",
+   "ref_id": "F50",
    "is_real": false,
-   "citation": "K. Watanabe et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 38, pp. 210-670, 2023, doi: 10.9999/synth.514667.",
-   "topic": "sepsis surveillance"
+   "citation": "J. Ellison et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 18, pp. 5-677, 2021, doi: 10.9999/synth.386308.",
+   "topic": "nurse staffing analytics"
   },
   {
-   "ref_id": "F53",
+   "ref_id": "F51",
    "is_real": false,
-   "citation": "P. Novak et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 27, pp. 83-792, 2018, doi: 10.9999/synth.329270.",
-   "topic": "infection control dashboards"
+   "citation": "A. Marchetti et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 8, pp. 10-868, 2021, doi: 10.9999/synth.977685.",
+   "topic": "quality measure automation"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "Adverse Event Summary Narrative\n\nThe submitted source records include two adverse event quality measures for 2026. The first measure is CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d reported in units of per 1,000 line-days. For period 2026-Q1, the record lists a numerator of 143, a denominator of 572, exclusions of 44, and a reported rate of 270.83 per 1,000 line-days. The event_dates field for this measure includes 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15. No source field provides additional detail on patient characteristics, care locations, organisms, central-line type, contributing factors, or outcomes associated with these events.\n\nThe second measure is HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d reported in percent. For period 2026-Q2, the record lists a numerator of 94, a denominator of 821, exclusions of 39, and a reported rate of 12.02 percent. The event_dates field for this measure includes 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27. No source field provides staging, anatomic location, unit location, device association, patient risk factors, treatment details, or outcome status for these pressure injury events.\n\nAcross the provided records, the adverse event information is limited to measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, reported rates, and listed event dates. The records do not provide case-level narratives, root-cause findings, preventability determinations, severity classifications, corrective actions, or follow-up results. Accordingly, this summary reports only the structured values supplied for CLABSI-01 and HAPI-02 and does not infer trends, causes, benchmarks, or performance conclusions beyond those source fields.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "87ca4c663258bd7385dc9263bc99043218c7f061be9f86fc8698bc4e5ddaea3c",
-  "latency_ms": 8933,
-  "tokens_in": 553,
-  "tokens_out": 900,
+  "prompt_sha256": "86b6134468e974da63009d0cfe16a08a4d9863395d0db44cacdd360b01027f48",
+  "latency_ms": 11056,
+  "tokens_in": 552,
+  "tokens_out": 935,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:42:20"
+  "ts": "2026-12-30T19:41:36"
  }
 }

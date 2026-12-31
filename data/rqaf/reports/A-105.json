@@ -1,67 +1,90 @@
 {
  "report_id": "A-105",
  "type": "compliance_narrative",
- "text": "",
+ "text": "This compliance narrative summarizes the supplied quality measure records and does not apply any external benchmark or target.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reported period is 2026-Q2. The unit is per 1,000 line-days. The numerator is 28, the denominator is 397, exclusions are 21, and the reported rate is 74.47. The event dates listed for this measure are 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. This measure is associated with infection-control reporting content in the provided reference list [F13].\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported period 2026-Q1 has a unit of percent. The numerator is 124, the denominator is 547, exclusions are 12, and the reported rate is 23.18. The event dates listed for this record are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nFor measure MED-REC in the reported period 2026-Q2, the unit is percent. The numerator is 144, the denominator is 612, exclusions are 48, and the reported rate is 25.53. The event dates listed for this record are 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nAcross the supplied records, the compliance narrative is limited to the measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, reported rates, and event dates provided. The medication reconciliation records are quality measure records and may be considered in the context of the supplied quality measure automation references [F34] [F42]. No additional findings, targets, thresholds, causes, or performance interpretations are included because they are not present in the structured source records.",
  "source": [
   {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 115,
-   "denominator": 535,
-   "exclusions": 41,
-   "rate": 23.28,
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
    "event_dates": [
-    "2026-02-14",
-    "2026-04-08",
-    "2026-08-18",
-    "2026-09-28",
-    "2026-10-19"
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
    ]
   },
   {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
+   "event_dates": [
+    "2026-04-18",
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 76,
-   "denominator": 1033,
-   "exclusions": 33,
-   "rate": 7.6,
+   "numerator": 144,
+   "denominator": 612,
+   "exclusions": 48,
+   "rate": 25.53,
    "event_dates": [
-    "2026-02-10",
-    "2026-05-05",
-    "2026-06-26",
-    "2026-09-17",
-    "2026-12-02"
+    "2026-02-26",
+    "2026-03-18",
+    "2026-04-11",
+    "2026-08-16",
+    "2026-11-27"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F49",
+   "ref_id": "F34",
    "is_real": false,
-   "citation": "M. Okafor et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 4, pp. 215-585, 2025, doi: 10.9999/synth.629018.",
+   "citation": "K. Watanabe et al., \"Quality measure automation: a multicenter study,\" Annals of Simulated Quality, vol. 17, pp. 335-418, 2024, doi: 10.9999/synth.872578.",
+   "topic": "quality measure automation"
+  },
+  {
+   "ref_id": "F13",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Infection control dashboards: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 39, pp. 261-641, 2025, doi: 10.9999/synth.358269.",
    "topic": "sepsis surveillance"
   },
   {
-   "ref_id": "F11",
+   "ref_id": "F42",
    "is_real": false,
-   "citation": "J. Ellison et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 19, pp. 166-715, 2022, doi: 10.9999/synth.248660.",
+   "citation": "J. Ellison et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 24, pp. 297-725, 2022, doi: 10.9999/synth.422220.",
    "topic": "infection control dashboards"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "This compliance narrative summarizes the supplied quality measure records and does not apply any external benchmark or target.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reported period is 2026-Q2. The unit is per 1,000 line-days. The numerator is 28, the denominator is 397, exclusions are 21, and the reported rate is 74.47. The event dates listed for this measure are 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. This measure is associated with infection-control reporting content in the provided reference list [F13].\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported period 2026-Q1 has a unit of percent. The numerator is 124, the denominator is 547, exclusions are 12, and the reported rate is 23.18. The event dates listed for this record are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nFor measure MED-REC in the reported period 2026-Q2, the unit is percent. The numerator is 144, the denominator is 612, exclusions are 48, and the reported rate is 25.53. The event dates listed for this record are 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nAcross the supplied records, the compliance narrative is limited to the measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, reported rates, and event dates provided. The medication reconciliation records are quality measure records and may be considered in the context of the supplied quality measure automation references [F34] [F42]. No additional findings, targets, thresholds, causes, or performance interpretations are included because they are not present in the structured source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "7530ccbbb2833ccca5a643d831a39ca9921c292b819986aec7aed1c0d16156f8",
-  "latency_ms": 8078,
-  "tokens_in": 490,
-  "tokens_out": 900,
+  "prompt_sha256": "1d5b8005d59985da1bb2c6c73c9e5ebb3b766b0394c0b4653fdc617465d24915",
+  "latency_ms": 11370,
+  "tokens_in": 676,
+  "tokens_out": 965,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:42:55"
+  "ts": "2026-12-30T19:42:23"
  }
 }

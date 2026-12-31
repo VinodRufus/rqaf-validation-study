@@ -1,0 +1,15 @@
+{
+ "report_id": "A-056",
+ "injections": [
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "MED-REC",
+   "original": 32,
+   "injected": 41,
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

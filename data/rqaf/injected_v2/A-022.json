@@ -1,0 +1,67 @@
+{
+ "report_id": "A-022",
+ "type": "measure_summary",
+ "text": "For the 2026-Q1 reporting period, measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is reported in percent. The source record lists a numerator of 121, a denominator of 535, and 41 exclusions. The reported rate is 23.28 percent. The event dates associated with this measure are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. This record provides the measure identifier, measure name, reporting period, unit, numerator, denominator, exclusions, rate, and event dates, but it does not include a stated target, benchmark, stratification, or explanatory notes.\n\nFor the 2026-Q2 reporting period, measure READM-30, \u201c30-day all-cause readmission rate,\u201d is also reported in percent. The source record lists a numerator of 76, a denominator of 1033, and 33 exclusions. The reported rate is 7.6 percent. The event dates associated with this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. This record provides the measure identifier, measure name, reporting period, unit, numerator, denominator, exclusions, rate, and event dates, but it does not include a stated target, benchmark, stratification, or explanatory notes.\n\nTaken together, the provided source records describe two percent-based quality measures across separate reporting periods: SEP-B1 in 2026-Q1 and READM-30 in 2026-Q2. The available data support reporting the submitted numerators, denominators, exclusions, rates, and event dates for each measure. The records do not provide additional context on calculation methodology, case mix, organizational goals, prior-period results, or reasons for exclusions beyond the exclusion counts shown.",
+ "source": [
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 115,
+   "denominator": 535,
+   "exclusions": 41,
+   "rate": 23.28,
+   "event_dates": [
+    "2026-02-14",
+    "2026-04-08",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-10-19"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 76,
+   "denominator": 1033,
+   "exclusions": 33,
+   "rate": 7.6,
+   "event_dates": [
+    "2026-02-10",
+    "2026-05-05",
+    "2026-06-26",
+    "2026-09-17",
+    "2026-12-02"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F47",
+   "is_real": false,
+   "citation": "S. Almeida et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 24, pp. 346-715, 2020, doi: 10.9999/synth.266763.",
+   "topic": "nurse staffing analytics"
+  },
+  {
+   "ref_id": "F43",
+   "is_real": false,
+   "citation": "T. Lindqvist et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 23, pp. 49-768, 2021, doi: 10.9999/synth.266638.",
+   "topic": "nurse staffing analytics"
+  }
+ ],
+ "gen_meta": {
+  "text": "For the 2026-Q1 reporting period, measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is reported in percent. The source record lists a numerator of 115, a denominator of 535, and 41 exclusions. The reported rate is 23.28 percent. The event dates associated with this measure are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. This record provides the measure identifier, measure name, reporting period, unit, numerator, denominator, exclusions, rate, and event dates, but it does not include a stated target, benchmark, stratification, or explanatory notes.\n\nFor the 2026-Q2 reporting period, measure READM-30, \u201c30-day all-cause readmission rate,\u201d is also reported in percent. The source record lists a numerator of 76, a denominator of 1033, and 33 exclusions. The reported rate is 7.6 percent. The event dates associated with this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. This record provides the measure identifier, measure name, reporting period, unit, numerator, denominator, exclusions, rate, and event dates, but it does not include a stated target, benchmark, stratification, or explanatory notes.\n\nTaken together, the provided source records describe two percent-based quality measures across separate reporting periods: SEP-B1 in 2026-Q1 and READM-30 in 2026-Q2. The available data support reporting the submitted numerators, denominators, exclusions, rates, and event dates for each measure. The records do not provide additional context on calculation methodology, case mix, organizational goals, prior-period results, or reasons for exclusions beyond the exclusion counts shown.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "ea008bff66038de18c5fb745572e888f9cac1d25cbee06434d22dcb6d461521c",
+  "latency_ms": 13413,
+  "tokens_in": 490,
+  "tokens_out": 928,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:22:18"
+ }
+}

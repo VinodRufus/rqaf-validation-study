@@ -1,40 +1,23 @@
 {
  "report_id": "A-062",
  "type": "adverse_event_summary",
- "text": "",
+ "text": "During the reporting period captured in the source records, central line-associated bloodstream infection and medication reconciliation measures were documented.\n\nFor CLABSI-01 in 2026-Q1, the central line-associated bloodstream infection rate was 270.83 per 1,000 line-days, based on a numerator of 143 and denominator of 572, with 44 exclusions. The event dates listed for this record were 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15.\n\nFor CLABSI-01 in 2026-Q2, the central line-associated bloodstream infection rate was 74.47 per 1,000 line-days, based on a numerator of 28 and denominator of 397, with 21 exclusions. The event dates listed for this record were 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09.\n\nA related discharge process measure, MED-REC, was also reported for 2026-Q2. Medication reconciliation completion at discharge was 25.53 percent, based on a numerator of 144 and denominator of 612, with 48 exclusions. The event dates listed for this record were 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nThe source records therefore document CLABSI-01 results for 2026-Q1 and 2026-Q2, along with MED-REC results for 2026-Q2. No additional causes, contributing factors, patient outcomes, severity classifications, unit locations, or corrective actions were provided in the structured records.",
  "source": [
   {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
-   "unit": "percent",
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
    "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
+   "numerator": 143,
+   "denominator": 572,
+   "exclusions": 44,
+   "rate": 270.83,
    "event_dates": [
-    "2026-01-24",
+    "2026-03-25",
     "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
-   ]
-  },
-  {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
-   "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 76,
-   "denominator": 1033,
-   "exclusions": 33,
-   "rate": 7.6,
-   "event_dates": [
-    "2026-02-10",
-    "2026-05-05",
-    "2026-06-26",
-    "2026-09-17",
-    "2026-12-02"
+    "2026-04-22",
+    "2026-09-27",
+    "2026-12-15"
    ]
   },
   {
@@ -42,43 +25,66 @@
    "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 32,
-   "denominator": 307,
-   "exclusions": 5,
-   "rate": 10.6,
+   "numerator": 144,
+   "denominator": 612,
+   "exclusions": 48,
+   "rate": 25.53,
    "event_dates": [
-    "2026-01-28",
-    "2026-05-07",
-    "2026-06-17",
-    "2026-08-19",
-    "2026-08-21"
+    "2026-02-26",
+    "2026-03-18",
+    "2026-04-11",
+    "2026-08-16",
+    "2026-11-27"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
+   "event_dates": [
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F35",
+   "ref_id": "F49",
    "is_real": false,
-   "citation": "T. Lindqvist et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 27, pp. 42-712, 2025, doi: 10.9999/synth.537808.",
-   "topic": "clinical audit sampling"
+   "citation": "D. Kowalczyk et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 39, pp. 366-548, 2022, doi: 10.9999/synth.663938.",
+   "topic": "nurse staffing analytics"
   },
   {
-   "ref_id": "F7",
+   "ref_id": "F20",
    "is_real": false,
-   "citation": "T. Lindqvist et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 22, pp. 112-872, 2024, doi: 10.9999/synth.531746.",
-   "topic": "infection control dashboards"
+   "citation": "K. Watanabe et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 20, pp. 117-815, 2018, doi: 10.9999/synth.593550.",
+   "topic": "nurse staffing analytics"
+  },
+  {
+   "ref_id": "F33",
+   "is_real": false,
+   "citation": "P. Novak et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 14, pp. 212-862, 2022, doi: 10.9999/synth.512772.",
+   "topic": "sepsis surveillance"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "During the reporting period captured in the source records, central line-associated bloodstream infection and medication reconciliation measures were documented.\n\nFor CLABSI-01 in 2026-Q1, the central line-associated bloodstream infection rate was 270.83 per 1,000 line-days, based on a numerator of 143 and denominator of 572, with 44 exclusions. The event dates listed for this record were 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15.\n\nFor CLABSI-01 in 2026-Q2, the central line-associated bloodstream infection rate was 74.47 per 1,000 line-days, based on a numerator of 28 and denominator of 397, with 21 exclusions. The event dates listed for this record were 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09.\n\nA related discharge process measure, MED-REC, was also reported for 2026-Q2. Medication reconciliation completion at discharge was 25.53 percent, based on a numerator of 144 and denominator of 612, with 48 exclusions. The event dates listed for this record were 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nThe source records therefore document CLABSI-01 results for 2026-Q1 and 2026-Q2, along with MED-REC results for 2026-Q2. No additional causes, contributing factors, patient outcomes, severity classifications, unit locations, or corrective actions were provided in the structured records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "360e64b53a246affae892945c6ec16063eba3b5d949f3cea1fd52b2f621d8f25",
-  "latency_ms": 8401,
-  "tokens_in": 622,
-  "tokens_out": 900,
+  "prompt_sha256": "4cac2847c17703c953fe60f6780d1c5a3664f9d40d64f6e8e0c6441f112a56f4",
+  "latency_ms": 11107,
+  "tokens_in": 685,
+  "tokens_out": 905,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:36:32"
+  "ts": "2026-12-30T19:34:30"
  }
 }

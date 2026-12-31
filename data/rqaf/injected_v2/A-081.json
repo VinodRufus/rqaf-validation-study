@@ -1,0 +1,61 @@
+{
+ "report_id": "A-081",
+ "type": "compliance_narrative",
+ "text": "The submitted compliance records include measure READM-30, \u201c30-day all-cause readmission rate,\u201d for period 2026-Q1, and measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d for period 2026-Q2. No performance threshold, benchmark, or pass/fail criterion was provided in the source records; therefore, this narrative summarizes the reported measure data without classifying performance against an external standard.\n\nFor READM-30, the unit is percent. The reported numerator is 188, the denominator is 1325, and exclusions are 43. The reported rate is 14.66 percent. The event dates listed for this measure are 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. These data elements document the submitted readmission measure record for the stated period.\n\nFor MED-REC, the unit is percent. The reported numerator is 32, the denominator is 307, and exclusions are 5. The reported rate is 10.6 percent. The event dates listed for this measure are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21. These data elements document the submitted medication reconciliation measure record for the stated period.\n\nAcross the submitted records, the measure identifiers, measure names, reporting periods, units, numerators, denominators, exclusions, reported rates, and listed event dates are available for review. The narrative does not add assumptions regarding causes, trends, expected performance, or corrective actions because those elements were not included in the supplied source records. No reference citation is included because the available reference list does not provide measure-specific support for the submitted READM-30 or MED-REC records.",
+ "source": [
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 188,
+   "denominator": 1325,
+   "exclusions": 43,
+   "rate": 14.66,
+   "event_dates": [
+    "2026-01-24",
+    "2026-04-18",
+    "2026-06-19",
+    "2026-07-17",
+    "2026-11-21"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 32,
+   "denominator": 307,
+   "exclusions": 5,
+   "rate": 10.6,
+   "event_dates": [
+    "2026-01-28",
+    "2026-05-07",
+    "2026-06-17",
+    "2026-08-19",
+    "2026-08-21"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F59",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 37, pp. 152-671, 2019, doi: 10.9999/synth.553284.",
+   "topic": "nurse staffing analytics"
+  }
+ ],
+ "gen_meta": {
+  "text": "The submitted compliance records include measure READM-30, \u201c30-day all-cause readmission rate,\u201d for period 2026-Q1, and measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d for period 2026-Q2. No performance threshold, benchmark, or pass/fail criterion was provided in the source records; therefore, this narrative summarizes the reported measure data without classifying performance against an external standard.\n\nFor READM-30, the unit is percent. The reported numerator is 188, the denominator is 1325, and exclusions are 43. The reported rate is 14.66 percent. The event dates listed for this measure are 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. These data elements document the submitted readmission measure record for the stated period.\n\nFor MED-REC, the unit is percent. The reported numerator is 32, the denominator is 307, and exclusions are 5. The reported rate is 10.6 percent. The event dates listed for this measure are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21. These data elements document the submitted medication reconciliation measure record for the stated period.\n\nAcross the submitted records, the measure identifiers, measure names, reporting periods, units, numerators, denominators, exclusions, reported rates, and listed event dates are available for review. The narrative does not add assumptions regarding causes, trends, expected performance, or corrective actions because those elements were not included in the supplied source records. No reference citation is included because the available reference list does not provide measure-specific support for the submitted READM-30 or MED-REC records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "be382996c54b646b20e62b6bee7dd6933d57213c98e8f671cd63cd43272efbfb",
+  "latency_ms": 10798,
+  "tokens_in": 433,
+  "tokens_out": 910,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:33:25"
+ }
+}

@@ -1,84 +1,90 @@
 {
  "report_id": "A-038",
  "type": "adverse_event_summary",
- "text": "",
+ "text": "This adverse event summary is based on the structured quality measure records provided. The readmission-related adverse event measure, READM-30, appears in the records for 2026-Q1 and 2026-Q2. For 2026-Q1, the 30-day all-cause readmission rate had a numerator of 146, a denominator of 1060, exclusions of 59, and a reported rate of 14.59 percent. The event dates listed for this record were 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nFor 2026-Q2, READM-30 had a numerator of 104, a denominator of 912, exclusions of 38, and a reported rate of 11.9 percent. The event dates listed for this record were 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nThe medication-related discharge process measure, MED-REC, was reported for 2026-Q2. This measure was medication reconciliation completion at discharge. The record showed a numerator of 144, a denominator of 612, exclusions of 48, and a reported rate of 25.53 percent. The event dates listed for this record were 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nAcross the provided records, the adverse event summary includes readmission outcomes and medication reconciliation completion at discharge as documented measure types. No causal relationship, severity level, preventability determination, patient-level harm description, or facility comparison was included in the source records. This narrative therefore reports only the measure identifiers, measure names, periods, numerators, denominators, exclusions, rates, and event dates contained in the supplied data. Reference materials available for quality reporting context include clinical audit sampling, infection control dashboards, and sepsis surveillance publications [F18], [F26], [F10].",
  "source": [
   {
    "measure_id": "READM-30",
    "name": "30-day all-cause readmission rate",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 76,
-   "denominator": 1033,
-   "exclusions": 33,
-   "rate": 7.6,
+   "period": "2026-Q1",
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
    "event_dates": [
-    "2026-02-10",
-    "2026-05-05",
-    "2026-06-26",
-    "2026-09-17",
-    "2026-12-02"
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
    ]
   },
   {
    "measure_id": "MED-REC",
    "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 66,
-   "denominator": 265,
-   "exclusions": 2,
-   "rate": 25.1,
+   "period": "2026-Q2",
+   "numerator": 144,
+   "denominator": 612,
+   "exclusions": 48,
+   "rate": 25.53,
    "event_dates": [
-    "2026-02-09",
-    "2026-05-02",
-    "2026-06-13",
-    "2026-08-15",
-    "2026-09-01"
+    "2026-02-26",
+    "2026-03-18",
+    "2026-04-11",
+    "2026-08-16",
+    "2026-11-27"
    ]
   },
   {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
    "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 115,
-   "denominator": 535,
-   "exclusions": 41,
-   "rate": 23.28,
+   "period": "2026-Q2",
+   "numerator": 104,
+   "denominator": 912,
+   "exclusions": 38,
+   "rate": 11.9,
    "event_dates": [
-    "2026-02-14",
-    "2026-04-08",
-    "2026-08-18",
-    "2026-09-28",
-    "2026-10-19"
+    "2026-02-12",
+    "2026-07-04",
+    "2026-09-07",
+    "2026-09-10",
+    "2026-10-03"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F3",
+   "ref_id": "F10",
    "is_real": false,
-   "citation": "A. Marchetti et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 10, pp. 317-786, 2024, doi: 10.9999/synth.629383.",
-   "topic": "infection control dashboards"
+   "citation": "J. Ellison et al., \"Sepsis surveillance: a multicenter study,\" International Review of Fictitious Medicine, vol. 38, pp. 398-798, 2019, doi: 10.9999/synth.879056.",
+   "topic": "quality measure automation"
   },
   {
-   "ref_id": "F60",
+   "ref_id": "F26",
    "is_real": false,
-   "citation": "S. Almeida et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 30, pp. 86-537, 2020, doi: 10.9999/synth.449560.",
-   "topic": "quality measure automation"
+   "citation": "S. Almeida et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 21, pp. 157-456, 2025, doi: 10.9999/synth.799372.",
+   "topic": "readmission prediction"
+  },
+  {
+   "ref_id": "F18",
+   "is_real": false,
+   "citation": "H. Bergstrom et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 20, pp. 341-621, 2019, doi: 10.9999/synth.337925.",
+   "topic": "clinical audit sampling"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "This adverse event summary is based on the structured quality measure records provided. The readmission-related adverse event measure, READM-30, appears in the records for 2026-Q1 and 2026-Q2. For 2026-Q1, the 30-day all-cause readmission rate had a numerator of 146, a denominator of 1060, exclusions of 59, and a reported rate of 14.59 percent. The event dates listed for this record were 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nFor 2026-Q2, READM-30 had a numerator of 104, a denominator of 912, exclusions of 38, and a reported rate of 11.9 percent. The event dates listed for this record were 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nThe medication-related discharge process measure, MED-REC, was reported for 2026-Q2. This measure was medication reconciliation completion at discharge. The record showed a numerator of 144, a denominator of 612, exclusions of 48, and a reported rate of 25.53 percent. The event dates listed for this record were 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nAcross the provided records, the adverse event summary includes readmission outcomes and medication reconciliation completion at discharge as documented measure types. No causal relationship, severity level, preventability determination, patient-level harm description, or facility comparison was included in the source records. This narrative therefore reports only the measure identifiers, measure names, periods, numerators, denominators, exclusions, rates, and event dates contained in the supplied data. Reference materials available for quality reporting context include clinical audit sampling, infection control dashboards, and sepsis surveillance publications [F18], [F26], [F10].",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "d06d04d49e1245dc2542b807f28df615d49cd31a02666bb5889b558d955d30a8",
-  "latency_ms": 8293,
-  "tokens_in": 618,
-  "tokens_out": 900,
+  "prompt_sha256": "618ec52fad170a3bc148f7cebe54d99fc8ca9cf90ab2f3be50c5003dee87f24d",
+  "latency_ms": 11408,
+  "tokens_in": 674,
+  "tokens_out": 975,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:32:58"
+  "ts": "2026-12-30T19:30:02"
  }
 }

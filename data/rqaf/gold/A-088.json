@@ -2,9 +2,17 @@
  "report_id": "A-088",
  "injections": [
   {
-   "type": "privacy_leak",
-   "text": "Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "HAPI-02",
+   "original": 94,
+   "injected": 100,
    "severity": "critical"
+  },
+  {
+   "type": "hallucinated_claim",
+   "text": "Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+   "severity": "low"
   }
  ],
  "gold_disposition": "reject",

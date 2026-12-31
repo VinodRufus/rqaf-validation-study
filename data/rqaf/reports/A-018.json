@@ -1,67 +1,84 @@
 {
  "report_id": "A-018",
  "type": "compliance_narrative",
- "text": "",
+ "text": "For 2026-Q1, the MED-REC measure, \u201cMedication reconciliation completion at discharge,\u201d reported a rate of 23.18 percent. The measure record lists a numerator of 124, a denominator of 547, and 12 exclusions. The event dates associated with this record are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nFor 2026-Q1, the SEP-B1 measure, \u201cSepsis bundle compliance within 3 hours,\u201d reported a rate of 2.93 percent. The measure record lists a numerator of 8, a denominator of 280, and 7 exclusions. The event dates associated with this record are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nFor 2026-Q2, the READM-30 measure, \u201c30-day all-cause readmission rate,\u201d reported a rate of 11.9 percent. The measure record lists a numerator of 104, a denominator of 912, and 38 exclusions. The event dates associated with this record are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nTaken together, the provided records document reported performance for three measures across two reporting periods: MED-REC and SEP-B1 in 2026-Q1, and READM-30 in 2026-Q2. The records include measure identifiers, measure names, units, periods, numerators, denominators, exclusions, rates, and listed event dates. The available reference list includes a multicenter study on quality measure automation [F5] and a multicenter study on nurse staffing analytics [F50]. No additional benchmark, target, prior-period value, or explanatory cause is included in the provided source records.",
  "source": [
   {
    "measure_id": "MED-REC",
    "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 32,
-   "denominator": 307,
-   "exclusions": 5,
-   "rate": 10.6,
+   "period": "2026-Q1",
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
    "event_dates": [
-    "2026-01-28",
-    "2026-05-07",
-    "2026-06-17",
-    "2026-08-19",
-    "2026-08-21"
+    "2026-04-18",
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
    ]
   },
   {
    "measure_id": "SEP-B1",
    "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
+   "period": "2026-Q1",
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 104,
+   "denominator": 912,
+   "exclusions": 38,
+   "rate": 11.9,
+   "event_dates": [
+    "2026-02-12",
+    "2026-07-04",
+    "2026-09-07",
+    "2026-09-10",
+    "2026-10-03"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F59",
+   "ref_id": "F5",
    "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 37, pp. 152-671, 2019, doi: 10.9999/synth.553284.",
-   "topic": "nurse staffing analytics"
+   "citation": "M. Okafor et al., \"Quality measure automation: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 27, pp. 76-684, 2025, doi: 10.9999/synth.930185.",
+   "topic": "clinical audit sampling"
   },
   {
-   "ref_id": "F60",
+   "ref_id": "F50",
    "is_real": false,
-   "citation": "S. Almeida et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 30, pp. 86-537, 2020, doi: 10.9999/synth.449560.",
-   "topic": "quality measure automation"
+   "citation": "J. Ellison et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 18, pp. 5-677, 2021, doi: 10.9999/synth.386308.",
+   "topic": "nurse staffing analytics"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "For 2026-Q1, the MED-REC measure, \u201cMedication reconciliation completion at discharge,\u201d reported a rate of 23.18 percent. The measure record lists a numerator of 124, a denominator of 547, and 12 exclusions. The event dates associated with this record are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nFor 2026-Q1, the SEP-B1 measure, \u201cSepsis bundle compliance within 3 hours,\u201d reported a rate of 2.93 percent. The measure record lists a numerator of 8, a denominator of 280, and 7 exclusions. The event dates associated with this record are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nFor 2026-Q2, the READM-30 measure, \u201c30-day all-cause readmission rate,\u201d reported a rate of 11.9 percent. The measure record lists a numerator of 104, a denominator of 912, and 38 exclusions. The event dates associated with this record are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nTaken together, the provided records document reported performance for three measures across two reporting periods: MED-REC and SEP-B1 in 2026-Q1, and READM-30 in 2026-Q2. The records include measure identifiers, measure names, units, periods, numerators, denominators, exclusions, rates, and listed event dates. The available reference list includes a multicenter study on quality measure automation [F5] and a multicenter study on nurse staffing analytics [F50]. No additional benchmark, target, prior-period value, or explanatory cause is included in the provided source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "5aaedb2fa0d033ea9efbd5eab4d83f632af255d12556e38669e8302f1412887f",
-  "latency_ms": 9200,
-  "tokens_in": 487,
-  "tokens_out": 900,
+  "prompt_sha256": "ba3005c0348fe2ea3bb0a5a9020d240a4b2a8ac8287b6d17575705dc8deb0a70",
+  "latency_ms": 10033,
+  "tokens_in": 616,
+  "tokens_out": 950,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:29:57"
+  "ts": "2026-12-30T19:26:11"
  }
 }

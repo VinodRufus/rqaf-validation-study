@@ -1,0 +1,25 @@
+{
+ "report_id": "A-048",
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "The numerator is 63, the denominator is 887, exclusions are 37, and the reported rate is 74.12.",
+   "severity": "critical"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "CLABSI-01",
+   "original": 107,
+   "injected": 113,
+   "severity": "critical"
+  },
+  {
+   "type": "unsupported_citation",
+   "text": "Prior work has established the optimal threshold for this measure [F56].",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

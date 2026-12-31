@@ -51,7 +51,9 @@ def main():
                 .replace("{report_type}", rtype.replace("_", " "))
                 .replace("{source}", json.dumps(source, indent=1))
                 .replace("{references}", ref_list))
-        c = runner.complete(system, user, temperature=0.2, max_tokens=900)
+        c = runner.complete(system, user, temperature=0.2, max_tokens=4000)
+        if c.error or len(c.text.strip()) < 200:
+            raise SystemExit(f"{rid}: empty or failed generation ({c.error})")
         json.dump({"report_id": rid, "type": rtype, "text": c.text,
                    "source": source, "references": ref_pick,
                    "gen_meta": completion_record(c)},

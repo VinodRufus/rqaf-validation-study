@@ -1,0 +1,17 @@
+{
+ "report_id": "A-102",
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "For period 2026-Q2, the structured records include SEP-B1, \u201cSepsis bundle compliance within 3 hours.\u201d This measure is reported in percent, with numerator 61, denominator 694, exclusions 39, and rate 9.31.",
+   "severity": "critical"
+  },
+  {
+   "type": "privacy_leak",
+   "text": "Patient record MRN 84921736 was representative of the excluded cases.",
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

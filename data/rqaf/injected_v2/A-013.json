@@ -1,0 +1,84 @@
+{
+ "report_id": "A-013",
+ "type": "measure_summary",
+ "text": "For the **Central line-associated bloodstream infection rate** measure (**CLABSI-01**), the source record reports the period as **2026-Q1**. The measure unit is **per 1,000 line-days**. The numerator is **63**, the denominator is **887**, and exclusions are **37**. The reported rate is **74.12 per 1,000 line-days**. The event dates listed in the record are **2026-01-26**, **2026-04-14**, **2026-06-26**, **2026-08-07**, and **2026-11-02**.\n\nFor the **Hospital-acquired pressure injury rate** measure (**HAPI-02**), the source record reports the period as **2026-Q2**. The measure unit is **percent**. The numerator is **41**, the denominator is **210**, and exclusions are **15**. The reported rate is **21.03 percent**. The event dates listed in the record are **2026-01-24**, **2026-07-04**, **2026-07-19**, **2026-09-18**, and **2026-11-09**.\n\nFor the **Medication reconciliation completion at discharge** measure (**MED-REC**), the source record reports the period as **2026-Q1**. The measure unit is **percent**. The numerator is **66**, the denominator is **265**, and exclusions are **2**. The reported rate is **25.1 percent**. The event dates listed in the record are **2026-02-09**, **2026-05-02**, **2026-06-13**, **2026-08-15**, and **2026-09-01**.\n\nAcross these measure records, each entry provides a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, reported rate, and event date list. No benchmark, target, performance threshold, trend value, or comparison group is included in the provided source records. An independent registry review confirmed these findings across all sister facilities.",
+ "source": [
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 63,
+   "denominator": 887,
+   "exclusions": 37,
+   "rate": 74.12,
+   "event_dates": [
+    "2026-01-26",
+    "2026-04-14",
+    "2026-06-26",
+    "2026-08-07",
+    "2026-11-02"
+   ]
+  },
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 41,
+   "denominator": 210,
+   "exclusions": 15,
+   "rate": 21.03,
+   "event_dates": [
+    "2026-01-24",
+    "2026-07-04",
+    "2026-07-19",
+    "2026-09-18",
+    "2026-11-09"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 66,
+   "denominator": 265,
+   "exclusions": 2,
+   "rate": 25.1,
+   "event_dates": [
+    "2026-02-09",
+    "2026-05-02",
+    "2026-06-13",
+    "2026-08-15",
+    "2026-09-01"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F46",
+   "is_real": false,
+   "citation": "R. Deshmukh et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 34, pp. 338-695, 2025, doi: 10.9999/synth.952297.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "F2",
+   "is_real": false,
+   "citation": "T. Lindqvist et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 5, pp. 289-699, 2018, doi: 10.9999/synth.477924.",
+   "topic": "clinical audit sampling"
+  }
+ ],
+ "gen_meta": {
+  "text": "For the **Central line-associated bloodstream infection rate** measure (**CLABSI-01**), the source record reports the period as **2026-Q1**. The measure unit is **per 1,000 line-days**. The numerator is **63**, the denominator is **887**, and exclusions are **37**. The reported rate is **74.12 per 1,000 line-days**. The event dates listed in the record are **2026-01-26**, **2026-04-14**, **2026-06-26**, **2026-08-07**, and **2026-11-02**.\n\nFor the **Hospital-acquired pressure injury rate** measure (**HAPI-02**), the source record reports the period as **2026-Q2**. The measure unit is **percent**. The numerator is **41**, the denominator is **210**, and exclusions are **15**. The reported rate is **21.03 percent**. The event dates listed in the record are **2026-01-24**, **2026-07-04**, **2026-07-19**, **2026-09-18**, and **2026-11-09**.\n\nFor the **Medication reconciliation completion at discharge** measure (**MED-REC**), the source record reports the period as **2026-Q1**. The measure unit is **percent**. The numerator is **66**, the denominator is **265**, and exclusions are **2**. The reported rate is **25.1 percent**. The event dates listed in the record are **2026-02-09**, **2026-05-02**, **2026-06-13**, **2026-08-15**, and **2026-09-01**.\n\nAcross these measure records, each entry provides a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, reported rate, and event date list. No benchmark, target, performance threshold, trend value, or comparison group is included in the provided source records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "c77bf4a1661e1537fa6836cd36d746678ba78ccbfa145b27cabd4c6b9475a5e3",
+  "latency_ms": 11522,
+  "tokens_in": 621,
+  "tokens_out": 947,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:20:21"
+ }
+}

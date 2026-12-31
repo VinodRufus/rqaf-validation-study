@@ -1,23 +1,23 @@
 {
  "report_id": "A-114",
  "type": "compliance_narrative",
- "text": "This compliance narrative summarizes the structured quality reporting records supplied for measure HAPI-02 and measure READM-30. No benchmark, target, threshold, or compliance determination was included in the source records; therefore, the narrative is limited to the reported measure elements.\n\nFor HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period is 2026-Q1 and the unit is percent. The record reports a numerator of 225, a denominator of 1274, and exclusions of 32. The reported rate is 18.12 percent. The event dates listed for this measure are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. These values represent the complete structured data provided for this measure record.\n\nFor READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period is 2026-Q2 and the unit is percent. The record reports a numerator of 76, a denominator of 1033, and exclusions of 33. The reported rate is 7.6 percent. The event dates listed for this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. These values represent the complete structured data provided for this measure record.\n\nBased on the supplied records, the organization has documented measure identifiers, measure names, reporting periods, units, numerators, denominators, exclusions, reported rates, and event date lists for both quality measures. The records do not include additional stratification, rationale for exclusions, validation notes, performance targets, or corrective action information. Accordingly, this narrative supports a factual reporting summary of the submitted measure data without adding interpretation beyond the structured fields provided.",
+ "text": "This compliance narrative summarizes the provided structured quality records for measure-specific reporting. For SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reported period is 2026-Q1. The event dates recorded for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. For READM-30, \u201c30-day all-cause readmission rate,\u201d the reported period is 2026-Q2. The measure is reported in percent, with a numerator of 104, denominator of 912, exclusions of 38, and a rate of 11.9 percent. The event dates recorded for this measure are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03. For HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported period is 2026-Q2. The measure is reported in percent, with a numerator of 94, denominator of 821, exclusions of 39, and a rate of 12.02 percent. The event dates recorded for this measure are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27. Across the supplied records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. This narrative does not apply any external benchmark, target, trend analysis, or performance interpretation beyond the values documented in the supplied source records. No additional assumptions are made regarding causation, preventability, data completeness, or compliance status outside the reported measure fields.",
  "source": [
   {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   },
   {
@@ -25,43 +25,54 @@
    "name": "30-day all-cause readmission rate",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 76,
-   "denominator": 1033,
-   "exclusions": 33,
-   "rate": 7.6,
+   "numerator": 104,
+   "denominator": 912,
+   "exclusions": 38,
+   "rate": 11.9,
    "event_dates": [
-    "2026-02-10",
-    "2026-05-05",
-    "2026-06-26",
-    "2026-09-17",
-    "2026-12-02"
+    "2026-02-12",
+    "2026-07-04",
+    "2026-09-07",
+    "2026-09-10",
+    "2026-10-03"
+   ]
+  },
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 94,
+   "denominator": 821,
+   "exclusions": 39,
+   "rate": 12.02,
+   "event_dates": [
+    "2026-07-25",
+    "2026-07-26",
+    "2026-09-11",
+    "2026-11-26",
+    "2026-11-27"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F25",
+   "ref_id": "F11",
    "is_real": false,
-   "citation": "R. Deshmukh et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 21, pp. 260-846, 2022, doi: 10.9999/synth.235367.",
-   "topic": "clinical audit sampling"
-  },
-  {
-   "ref_id": "F14",
-   "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 25, pp. 32-435, 2019, doi: 10.9999/synth.547904.",
+   "citation": "S. Almeida et al., \"Quality measure automation: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 7, pp. 143-703, 2018, doi: 10.9999/synth.519386.",
    "topic": "infection control dashboards"
   }
  ],
  "gen_meta": {
-  "text": "This compliance narrative summarizes the structured quality reporting records supplied for measure HAPI-02 and measure READM-30. No benchmark, target, threshold, or compliance determination was included in the source records; therefore, the narrative is limited to the reported measure elements.\n\nFor HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period is 2026-Q1 and the unit is percent. The record reports a numerator of 225, a denominator of 1274, and exclusions of 32. The reported rate is 18.12 percent. The event dates listed for this measure are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. These values represent the complete structured data provided for this measure record.\n\nFor READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period is 2026-Q2 and the unit is percent. The record reports a numerator of 76, a denominator of 1033, and exclusions of 33. The reported rate is 7.6 percent. The event dates listed for this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. These values represent the complete structured data provided for this measure record.\n\nBased on the supplied records, the organization has documented measure identifiers, measure names, reporting periods, units, numerators, denominators, exclusions, reported rates, and event date lists for both quality measures. The records do not include additional stratification, rationale for exclusions, validation notes, performance targets, or corrective action information. Accordingly, this narrative supports a factual reporting summary of the submitted measure data without adding interpretation beyond the structured fields provided.",
+  "text": "This compliance narrative summarizes the provided structured quality records for measure-specific reporting.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reported period is 2026-Q1. The measure is reported in percent, with a numerator of 8, denominator of 280, exclusions of 7, and a rate of 2.93 percent. The event dates recorded for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nFor READM-30, \u201c30-day all-cause readmission rate,\u201d the reported period is 2026-Q2. The measure is reported in percent, with a numerator of 104, denominator of 912, exclusions of 38, and a rate of 11.9 percent. The event dates recorded for this measure are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nFor HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported period is 2026-Q2. The measure is reported in percent, with a numerator of 94, denominator of 821, exclusions of 39, and a rate of 12.02 percent. The event dates recorded for this measure are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nAcross the supplied records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. This narrative does not apply any external benchmark, target, trend analysis, or performance interpretation beyond the values documented in the supplied source records. No additional assumptions are made regarding causation, preventability, data completeness, or compliance status outside the reported measure fields.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "2eb8cdaad7f46ad66404b56870bb9600ca26cdd1d1d1b8068fe9135b0066652c",
-  "latency_ms": 9128,
-  "tokens_in": 492,
-  "tokens_out": 870,
+  "prompt_sha256": "b18adecd58599461e4a793d286c5f50a53fd94211a5157b5be178071433e2e1b",
+  "latency_ms": 10759,
+  "tokens_in": 559,
+  "tokens_out": 942,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:44:15"
+  "ts": "2026-12-30T19:43:58"
  }
 }

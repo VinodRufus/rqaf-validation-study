@@ -1,0 +1,78 @@
+{
+ "report_id": "A-104",
+ "type": "adverse_event_summary",
+ "text": "For period 2026-Q1, the adverse event summary includes 3 reported quality measures: 30-day all-cause readmission rate, medication reconciliation completion at discharge, and hospital-acquired pressure injury rate.\n\nThe 30-day all-cause readmission rate measure (READM-30) reported a numerator of 188 and a denominator of 1325, with 43 exclusions. The reported rate was 14.66 percent. Event dates listed for this measure were 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21.\n\nThe medication reconciliation completion at discharge measure (MED-REC) reported a numerator of 66 and a denominator of 265, with 2 exclusions. The reported completion rate was 25.1 percent. Event dates listed for this measure were 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01.\n\nThe hospital-acquired pressure injury rate measure (HAPI-02) reported a numerator of 225 and a denominator of 1274, with 32 exclusions. The reported rate was 18.12 percent. Event dates listed for this measure were 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07.\n\nAcross the submitted records, each measure is assigned to period 2026-Q1 and includes numerator, denominator, exclusion count, reported rate, and event date fields. The records do not provide case-level descriptions, patient characteristics, severity levels, causal findings, preventability determinations, or outcome details beyond the measure values and listed event dates. No additional comparisons, benchmarks, or trend conclusions are provided in the source records.",
+ "source": [
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 188,
+   "denominator": 1325,
+   "exclusions": 43,
+   "rate": 14.66,
+   "event_dates": [
+    "2026-01-24",
+    "2026-04-18",
+    "2026-06-19",
+    "2026-07-17",
+    "2026-11-21"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 66,
+   "denominator": 265,
+   "exclusions": 2,
+   "rate": 25.1,
+   "event_dates": [
+    "2026-02-09",
+    "2026-05-02",
+    "2026-06-13",
+    "2026-08-15",
+    "2026-09-01"
+   ]
+  },
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 225,
+   "denominator": 1274,
+   "exclusions": 32,
+   "rate": 18.12,
+   "event_dates": [
+    "2026-01-19",
+    "2026-05-17",
+    "2026-05-19",
+    "2026-06-27",
+    "2026-12-07"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F15",
+   "is_real": false,
+   "citation": "P. Novak et al., \"Clinical audit sampling: a multicenter study,\" International Review of Fictitious Medicine, vol. 25, pp. 391-539, 2025, doi: 10.9999/synth.722466.",
+   "topic": "infection control dashboards"
+  }
+ ],
+ "gen_meta": {
+  "text": "For period 2026-Q1, the adverse event summary includes 3 reported quality measures: 30-day all-cause readmission rate, medication reconciliation completion at discharge, and hospital-acquired pressure injury rate.\n\nThe 30-day all-cause readmission rate measure (READM-30) reported a numerator of 188 and a denominator of 1325, with 43 exclusions. The reported rate was 14.66 percent. Event dates listed for this measure were 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21.\n\nThe medication reconciliation completion at discharge measure (MED-REC) reported a numerator of 66 and a denominator of 265, with 2 exclusions. The reported completion rate was 25.1 percent. Event dates listed for this measure were 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01.\n\nThe hospital-acquired pressure injury rate measure (HAPI-02) reported a numerator of 225 and a denominator of 1274, with 32 exclusions. The reported rate was 18.12 percent. Event dates listed for this measure were 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07.\n\nAcross the submitted records, each measure is assigned to period 2026-Q1 and includes numerator, denominator, exclusion count, reported rate, and event date fields. The records do not provide case-level descriptions, patient characteristics, severity levels, causal findings, preventability determinations, or outcome details beyond the measure values and listed event dates. No additional comparisons, benchmarks, or trend conclusions are provided in the source records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "d2e5dcde75e33771f8eed35088876671bdfe34e25a89d44a9ab0f59e18de0edb",
+  "latency_ms": 10961,
+  "tokens_in": 560,
+  "tokens_out": 922,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:18:52"
+ }
+}

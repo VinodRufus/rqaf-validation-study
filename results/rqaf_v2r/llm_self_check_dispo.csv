@@ -1,0 +1,8 @@
+gold,approve,reject,review
+approve,27,0,4
+reject,1,68,3
+review,1,12,4
+
+accuracy,0.825
+review_load,0.09166666666666666
+clean_over_flag_rate,0.12903225806451613

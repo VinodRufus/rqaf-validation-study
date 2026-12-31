@@ -1,6 +1,12 @@
 {
  "report_id": "A-039",
- "injections": [],
- "gold_disposition": "approve",
- "has_critical": false
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "The recorded numerator is 146, the denominator is 1060, and exclusions are 59.",
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "review",
+ "has_critical": true
 }

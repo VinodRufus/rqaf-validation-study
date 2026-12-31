@@ -1,67 +1,73 @@
 {
  "report_id": "A-113",
  "type": "adverse_event_summary",
- "text": "Adverse event summary narrative for measure READM-30, \u201c30-day all-cause readmission rate,\u201d is based on the submitted records for periods 2026-Q1 and 2026-Q2. The measure unit is percent. The reported rate was 14.66 percent. The event_dates field for this record listed 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. These dates were recorded under the same READM-30 measure record for 2026-Q1. For the record labeled 2026-Q2, the numerator was 76 and the denominator was 1033, with 33 exclusions. The reported rate was 7.6 percent. The event_dates field for this record listed 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. These dates were recorded under the same READM-30 measure record for 2026-Q2. Across the submitted records, the adverse event category captured was all-cause readmission within the READM-30 measure. The records provide period labels, numerator counts, denominator counts, exclusions, reported rates, and associated event dates. No additional stratification, patient-level details, location details, severity categories, preventability assessment, root-cause findings, or corrective actions were included in the submitted source records. Therefore, this summary is limited to the reported measure data and the event dates listed in the provided records. Prior work has established the optimal threshold for this measure [F999]. Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+ "text": "During the reporting dataset reviewed, two quality measures were documented.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period was 2026-Q2. The measure recorded a numerator of 28, a denominator of 397, and 21 exclusions. The reported rate was 74.47 per 1,000 line-days. The event dates listed for this measure were 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. These entries identify bloodstream infection events associated with central lines as captured in the source record for CLABSI-01.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period was 2026-Q1. The measure recorded a numerator of 124, a denominator of 547, and 12 exclusions. The reported rate was 23.18 percent. The event dates listed for this measure were 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03. This record describes completion of medication reconciliation at discharge as captured in the source record for MED-REC.\n\nAcross the provided records, CLABSI-01 is the direct adverse event measure, while MED-REC is a discharge-process quality measure. No additional event severity, patient identifiers, care locations, organism data, medication categories, preventability determinations, or outcome details were provided in the source records. No benchmark, trend, target, or comparative performance data were provided. Therefore, this summary is limited to the measure names, reporting periods, numerators, denominators, exclusions, reported rates, units, and listed event dates contained in the structured source records. Staff survey results showed a 40 percent increase in reporting confidence over the period.",
  "source": [
   {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
    "event_dates": [
-    "2026-01-24",
-    "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
    ]
   },
   {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 76,
-   "denominator": 1033,
-   "exclusions": 33,
-   "rate": 7.6,
+   "period": "2026-Q1",
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
    "event_dates": [
-    "2026-02-10",
-    "2026-05-05",
-    "2026-06-26",
-    "2026-09-17",
-    "2026-12-02"
+    "2026-04-18",
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F1",
+   "ref_id": "F38",
    "is_real": false,
-   "citation": "K. Watanabe et al., \"Quality measure automation: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 28, pp. 177-855, 2019, doi: 10.9999/synth.260654.",
-   "topic": "clinical audit sampling"
+   "citation": "A. Marchetti et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 34, pp. 91-540, 2025, doi: 10.9999/synth.140332.",
+   "topic": "sepsis surveillance"
   },
   {
-   "ref_id": "F32",
+   "ref_id": "F50",
    "is_real": false,
-   "citation": "H. Bergstrom et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 9, pp. 212-752, 2024, doi: 10.9999/synth.680136.",
+   "citation": "J. Ellison et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 18, pp. 5-677, 2021, doi: 10.9999/synth.386308.",
+   "topic": "nurse staffing analytics"
+  },
+  {
+   "ref_id": "F12",
+   "is_real": false,
+   "citation": "P. Novak et al., \"Readmission prediction: a multicenter study,\" Annals of Simulated Quality, vol. 4, pp. 73-894, 2021, doi: 10.9999/synth.158729.",
    "topic": "quality measure automation"
   }
  ],
  "gen_meta": {
-  "text": "Adverse event summary narrative for measure READM-30, \u201c30-day all-cause readmission rate,\u201d is based on the submitted records for periods 2026-Q1 and 2026-Q2. The measure unit is percent.\n\nFor the record labeled 2026-Q1, the numerator was 188 and the denominator was 1325, with 43 exclusions. The reported rate was 14.66 percent. The event_dates field for this record listed 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. These dates were recorded under the same READM-30 measure record for 2026-Q1.\n\nFor the record labeled 2026-Q2, the numerator was 76 and the denominator was 1033, with 33 exclusions. The reported rate was 7.6 percent. The event_dates field for this record listed 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. These dates were recorded under the same READM-30 measure record for 2026-Q2.\n\nAcross the submitted records, the adverse event category captured was all-cause readmission within the READM-30 measure. The records provide period labels, numerator counts, denominator counts, exclusions, reported rates, and associated event dates. No additional stratification, patient-level details, location details, severity categories, preventability assessment, root-cause findings, or corrective actions were included in the submitted source records. Therefore, this summary is limited to the reported measure data and the event dates listed in the provided records.",
+  "text": "During the reporting dataset reviewed, two quality measures were documented.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period was 2026-Q2. The measure recorded a numerator of 28, a denominator of 397, and 21 exclusions. The reported rate was 74.47 per 1,000 line-days. The event dates listed for this measure were 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. These entries identify bloodstream infection events associated with central lines as captured in the source record for CLABSI-01.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period was 2026-Q1. The measure recorded a numerator of 124, a denominator of 547, and 12 exclusions. The reported rate was 23.18 percent. The event dates listed for this measure were 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03. This record describes completion of medication reconciliation at discharge as captured in the source record for MED-REC.\n\nAcross the provided records, CLABSI-01 is the direct adverse event measure, while MED-REC is a discharge-process quality measure. No additional event severity, patient identifiers, care locations, organism data, medication categories, preventability determinations, or outcome details were provided in the source records. No benchmark, trend, target, or comparative performance data were provided. Therefore, this summary is limited to the measure names, reporting periods, numerators, denominators, exclusions, reported rates, units, and listed event dates contained in the structured source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "fa12377ee9ed6622704cb906b85321d640f6d457a5aa58bd0fef5348f171a4b9",
-  "latency_ms": 8953,
-  "tokens_in": 494,
-  "tokens_out": 885,
+  "prompt_sha256": "aabcedcb2758d16abe74208211658d4ea737970e14be3b3c2c2cfcb9162d5b1d",
+  "latency_ms": 11036,
+  "tokens_in": 548,
+  "tokens_out": 901,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:44:06"
+  "ts": "2026-12-30T19:43:47"
  }
 }

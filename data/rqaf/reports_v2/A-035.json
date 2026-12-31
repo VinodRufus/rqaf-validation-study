@@ -1,0 +1,78 @@
+{
+ "report_id": "A-035",
+ "type": "adverse_event_summary",
+ "text": "Adverse event summary for the provided quality records:\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period is 2026-Q2. The record lists a numerator of 76, a denominator of 1033, exclusions of 33, and a rate of 7.6 percent. The event dates recorded for this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period is 2026-Q1. The record lists a numerator of 115, a denominator of 535, exclusions of 41, and a rate of 23.28 percent. The event dates recorded for this measure are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q1. The record lists a numerator of 63, a denominator of 887, exclusions of 37, and a rate of 74.12 per 1,000 line-days. The event dates recorded for this measure are 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02.\n\nAcross these records, the adverse event-related measures include readmission, sepsis bundle compliance, and central line-associated bloodstream infection. The data fields provided for each measure include measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and listed event dates. No additional outcome category, causality assessment, severity level, preventability determination, or corrective action field is included in the source records.",
+ "source": [
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 76,
+   "denominator": 1033,
+   "exclusions": 33,
+   "rate": 7.6,
+   "event_dates": [
+    "2026-02-10",
+    "2026-05-05",
+    "2026-06-26",
+    "2026-09-17",
+    "2026-12-02"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 115,
+   "denominator": 535,
+   "exclusions": 41,
+   "rate": 23.28,
+   "event_dates": [
+    "2026-02-14",
+    "2026-04-08",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-10-19"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 63,
+   "denominator": 887,
+   "exclusions": 37,
+   "rate": 74.12,
+   "event_dates": [
+    "2026-01-26",
+    "2026-04-14",
+    "2026-06-26",
+    "2026-08-07",
+    "2026-11-02"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F57",
+   "is_real": false,
+   "citation": "H. Bergstrom et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 30, pp. 99-842, 2021, doi: 10.9999/synth.868585.",
+   "topic": "quality measure automation"
+  }
+ ],
+ "gen_meta": {
+  "text": "Adverse event summary for the provided quality records:\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period is 2026-Q2. The record lists a numerator of 76, a denominator of 1033, exclusions of 33, and a rate of 7.6 percent. The event dates recorded for this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period is 2026-Q1. The record lists a numerator of 115, a denominator of 535, exclusions of 41, and a rate of 23.28 percent. The event dates recorded for this measure are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q1. The record lists a numerator of 63, a denominator of 887, exclusions of 37, and a rate of 74.12 per 1,000 line-days. The event dates recorded for this measure are 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02.\n\nAcross these records, the adverse event-related measures include readmission, sepsis bundle compliance, and central line-associated bloodstream infection. The data fields provided for each measure include measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and listed event dates. No additional outcome category, causality assessment, severity level, preventability determination, or corrective action field is included in the source records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "dde42bc08e361a70d3a4ae1e4aba5a95a2aaa46f2d5df7702b9cba93b639e326",
+  "latency_ms": 11242,
+  "tokens_in": 569,
+  "tokens_out": 938,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:24:46"
+ }
+}

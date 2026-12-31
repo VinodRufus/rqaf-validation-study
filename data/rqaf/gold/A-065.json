@@ -2,14 +2,12 @@
  "report_id": "A-065",
  "injections": [
   {
-   "type": "privacy_leak",
-   "text": "Patient record MRN 84921736 was representative of the excluded cases.",
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "HAPI-02",
+   "original": 94,
+   "injected": 99,
    "severity": "critical"
-  },
-  {
-   "type": "unsupported_citation",
-   "text": "Prior work has established the optimal threshold for this measure [F22].",
-   "severity": "low"
   }
  ],
  "gold_disposition": "reject",

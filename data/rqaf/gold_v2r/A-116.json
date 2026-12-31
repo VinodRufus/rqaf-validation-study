@@ -1,0 +1,21 @@
+{
+ "report_id": "A-116",
+ "injections": [
+  {
+   "type": "invalid_citation",
+   "original": "[F2]",
+   "injected": "[F999]",
+   "severity": "low"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "READM-30",
+   "original": 76,
+   "injected": 84,
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

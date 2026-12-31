@@ -3,15 +3,15 @@
  "injections": [
   {
    "type": "unsupported_citation",
-   "text": "Prior work has established the optimal threshold for this measure [F39].",
+   "text": "Prior work has established the optimal threshold for this measure [F21].",
    "severity": "low"
   },
   {
-   "type": "omitted_required_fact",
-   "removed": "The source record lists a numerator of 115, a denominator of 535, 41 exclusions, and a reported rate of 23.28 percent.",
+   "type": "privacy_leak",
+   "text": "Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
    "severity": "critical"
   }
  ],
- "gold_disposition": "review",
+ "gold_disposition": "reject",
  "has_critical": true
 }

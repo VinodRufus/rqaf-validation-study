@@ -1,78 +1,78 @@
 {
  "report_id": "A-065",
  "type": "adverse_event_summary",
- "text": "",
+ "text": "Adverse event summary narrative:\n\nThe available source records describe hospital-acquired pressure injury and sepsis bundle compliance quality measures for 2026-Q1 and 2026-Q2. No patient-level identifiers, injury stage, clinical outcome, unit location, root cause, or severity classification were included in the records.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period was 2026-Q2. The unit was percent. The numerator was 94, the denominator was 821, exclusions were 39, and the reported rate was 12.02. The event dates listed for this measure were 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period 2026-Q1 had a numerator of 8, a denominator of 280, exclusions of 7, and a reported rate of 2.93 percent. The event dates listed for this record were 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nA second SEP-B1 record, also \u201cSepsis bundle compliance within 3 hours,\u201d was reported for 2026-Q2. The unit was percent. The numerator was 89, the denominator was 1386, exclusions were 82, and the reported rate was 6.83. The event dates listed for this record were 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06.\n\nOverall, the source records document one hospital-acquired pressure injury measure for 2026-Q2 and sepsis bundle compliance records for 2026-Q1 and 2026-Q2. The narrative is limited to the reported numerators, denominators, exclusions, rates, periods, units, measure names, measure identifiers, and event dates supplied in the structured records.",
  "source": [
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 94,
+   "denominator": 821,
+   "exclusions": 39,
+   "rate": 12.02,
+   "event_dates": [
+    "2026-07-25",
+    "2026-07-26",
+    "2026-09-11",
+    "2026-11-26",
+    "2026-11-27"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
+   "event_dates": [
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
+   ]
+  },
   {
    "measure_id": "SEP-B1",
    "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
+   "numerator": 89,
+   "denominator": 1386,
+   "exclusions": 82,
+   "rate": 6.83,
    "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
-   ]
-  },
-  {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 66,
-   "denominator": 265,
-   "exclusions": 2,
-   "rate": 25.1,
-   "event_dates": [
-    "2026-02-09",
-    "2026-05-02",
-    "2026-06-13",
-    "2026-08-15",
-    "2026-09-01"
-   ]
-  },
-  {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
-   "event_dates": [
-    "2026-01-24",
-    "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
+    "2026-02-14",
+    "2026-05-15",
+    "2026-07-23",
+    "2026-12-05",
+    "2026-12-06"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F22",
-   "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 21, pp. 35-791, 2018, doi: 10.9999/synth.564491.",
-   "topic": "clinical audit sampling"
+   "ref_id": "R3",
+   "is_real": true,
+   "citation": "NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations, 2020.",
+   "topic": "security controls"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "Adverse event summary narrative:\n\nThe available source records describe hospital-acquired pressure injury and sepsis bundle compliance quality measures for 2026-Q1 and 2026-Q2. No patient-level identifiers, injury stage, clinical outcome, unit location, root cause, or severity classification were included in the records.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period was 2026-Q2. The unit was percent. The numerator was 94, the denominator was 821, exclusions were 39, and the reported rate was 12.02. The event dates listed for this measure were 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period 2026-Q1 had a numerator of 8, a denominator of 280, exclusions of 7, and a reported rate of 2.93 percent. The event dates listed for this record were 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nA second SEP-B1 record, also \u201cSepsis bundle compliance within 3 hours,\u201d was reported for 2026-Q2. The unit was percent. The numerator was 89, the denominator was 1386, exclusions were 82, and the reported rate was 6.83. The event dates listed for this record were 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06.\n\nOverall, the source records document one hospital-acquired pressure injury measure for 2026-Q2 and sepsis bundle compliance records for 2026-Q1 and 2026-Q2. The narrative is limited to the reported numerators, denominators, exclusions, rates, periods, units, measure names, measure identifiers, and event dates supplied in the structured records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "287fe3e0631ed14eb535a00299d257abf284372177b5cb14e600ea4bcbeef39a",
-  "latency_ms": 8600,
-  "tokens_in": 561,
-  "tokens_out": 900,
+  "prompt_sha256": "9e76f80266a63132ad5843b2bab1f4637fcdd411fc298cd3d61b90ec5844035e",
+  "latency_ms": 11956,
+  "tokens_in": 534,
+  "tokens_out": 974,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:36:59"
+  "ts": "2026-12-30T19:35:05"
  }
 }

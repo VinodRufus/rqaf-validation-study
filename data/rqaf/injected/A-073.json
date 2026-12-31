@@ -1,40 +1,23 @@
 {
  "report_id": "A-073",
  "type": "measure_summary",
- "text": " Prior work has established the optimal threshold for this measure [F52].",
+ "text": "For measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the 2026-Q2 source record reports a numerator of 94, denominator of 821, exclusions of 39, and a rate of 12.02 percent. The event dates listed for this record are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nFor the same HAPI-02 measure in 2026-Q1, the source record reports a numerator of 43, denominator of 194, exclusions of 9, and a rate of 23.24 percent. The event dates listed for this record are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the 2026-Q1 source record reports a numerator of 8, denominator of 280, exclusions of 7, and a rate of 2.93 percent. The event dates listed for this record are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nAcross the provided records, the reported unit for each measure is percent. The available data include measure identifiers, measure names, reporting periods, numerators, denominators, exclusions, rates, and event dates. No additional facility characteristics, benchmarks, targets, stratifications, or explanatory factors are included in the structured source records. Therefore, this summary is limited to the reported measure results and listed event dates. No external reference is cited because the available reference list does not provide measure-specific information for HAPI-02 or SEP-B1. The improvement reflects the new triage protocol introduced by the quality committee.",
  "source": [
   {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
+   "numerator": 94,
+   "denominator": 821,
+   "exclusions": 39,
+   "rate": 12.02,
    "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
-   ]
-  },
-  {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
-   "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
-   "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
+    "2026-07-25",
+    "2026-07-26",
+    "2026-09-11",
+    "2026-11-26",
+    "2026-11-27"
    ]
   },
   {
@@ -42,37 +25,54 @@
    "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
+   "event_dates": [
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F52",
+   "ref_id": "F33",
    "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 23, pp. 388-721, 2022, doi: 10.9999/synth.395449.",
+   "citation": "P. Novak et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 14, pp. 212-862, 2022, doi: 10.9999/synth.512772.",
    "topic": "sepsis surveillance"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "For measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the 2026-Q2 source record reports a numerator of 94, denominator of 821, exclusions of 39, and a rate of 12.02 percent. The event dates listed for this record are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nFor the same HAPI-02 measure in 2026-Q1, the source record reports a numerator of 43, denominator of 194, exclusions of 9, and a rate of 23.24 percent. The event dates listed for this record are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the 2026-Q1 source record reports a numerator of 8, denominator of 280, exclusions of 7, and a rate of 2.93 percent. The event dates listed for this record are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nAcross the provided records, the reported unit for each measure is percent. The available data include measure identifiers, measure names, reporting periods, numerators, denominators, exclusions, rates, and event dates. No additional facility characteristics, benchmarks, targets, stratifications, or explanatory factors are included in the structured source records. Therefore, this summary is limited to the reported measure results and listed event dates. No external reference is cited because the available reference list does not provide measure-specific information for HAPI-02 or SEP-B1.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "b49ab50718d7ac10b7e3488884c7e5963d280f73fa22b4891c767c90aeabbbff",
-  "latency_ms": 8396,
-  "tokens_in": 574,
-  "tokens_out": 900,
+  "prompt_sha256": "0d08c3a3dd2005d8a9666dcd4428b844f1e42c27348fc1d07c740b37f575c0b4",
+  "latency_ms": 10435,
+  "tokens_in": 558,
+  "tokens_out": 920,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:38:12"
+  "ts": "2026-12-30T19:36:33"
  }
 }

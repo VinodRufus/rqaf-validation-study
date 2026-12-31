@@ -1,0 +1,12 @@
+{
+ "report_id": "A-112",
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "The record lists a numerator of 61, a denominator of 694, and 39 exclusions.",
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "review",
+ "has_critical": true
+}

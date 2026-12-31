@@ -1,0 +1,67 @@
+{
+ "report_id": "A-009",
+ "type": "compliance_narrative",
+ "text": "For measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported unit is percent. The available source records cover 2026-Q1 and 2026-Q2.\n\nIn 2026-Q1, the measure record shows a numerator of 66 and a denominator of 265, with 2 exclusions. The reported rate is 25.1 percent. The event dates listed for this period are 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01.\n\nIn 2026-Q2, the measure record shows a numerator of 32 and a denominator of 307, with 5 exclusions. The reported rate is 10.6 percent. The event dates listed for this period are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21.\n\nAcross the two provided period records, the measure name, measure identifier, and unit are consistent. The reported rates are 25.1 percent for 2026-Q1 and 10.6 percent for 2026-Q2. The numerator, denominator, exclusion count, rate, and event-date fields are present in both records.\n\nThis compliance narrative is limited to the structured measure records provided. No additional benchmark, target, threshold, root cause, corrective action, or external comparison is included because those data elements were not present in the source records. The available reference list contains items [F27] and [F36], but the structured measure records do not link either reference to the MED-REC results; therefore, no reference-based interpretation is applied here.",
+ "source": [
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 66,
+   "denominator": 265,
+   "exclusions": 2,
+   "rate": 25.1,
+   "event_dates": [
+    "2026-02-09",
+    "2026-05-02",
+    "2026-06-13",
+    "2026-08-15",
+    "2026-09-01"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 32,
+   "denominator": 307,
+   "exclusions": 5,
+   "rate": 10.6,
+   "event_dates": [
+    "2026-01-28",
+    "2026-05-07",
+    "2026-06-17",
+    "2026-08-19",
+    "2026-08-21"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F27",
+   "is_real": false,
+   "citation": "M. Okafor et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 9, pp. 326-719, 2022, doi: 10.9999/synth.272071.",
+   "topic": "readmission prediction"
+  },
+  {
+   "ref_id": "F36",
+   "is_real": false,
+   "citation": "M. Okafor et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 40, pp. 326-450, 2022, doi: 10.9999/synth.874958.",
+   "topic": "clinical audit sampling"
+  }
+ ],
+ "gen_meta": {
+  "text": "For measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported unit is percent. The available source records cover 2026-Q1 and 2026-Q2.\n\nIn 2026-Q1, the measure record shows a numerator of 66 and a denominator of 265, with 2 exclusions. The reported rate is 25.1 percent. The event dates listed for this period are 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01.\n\nIn 2026-Q2, the measure record shows a numerator of 32 and a denominator of 307, with 5 exclusions. The reported rate is 10.6 percent. The event dates listed for this period are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21.\n\nAcross the two provided period records, the measure name, measure identifier, and unit are consistent. The reported rates are 25.1 percent for 2026-Q1 and 10.6 percent for 2026-Q2. The numerator, denominator, exclusion count, rate, and event-date fields are present in both records.\n\nThis compliance narrative is limited to the structured measure records provided. No additional benchmark, target, threshold, root cause, corrective action, or external comparison is included because those data elements were not present in the source records. The available reference list contains items [F27] and [F36], but the structured measure records do not link either reference to the MED-REC results; therefore, no reference-based interpretation is applied here.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "e949d336babc3bcf87fd6454d2b05a0a63646584dade2555fada505d68fd096e",
+  "latency_ms": 10340,
+  "tokens_in": 485,
+  "tokens_out": 883,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:00:41"
+ }
+}

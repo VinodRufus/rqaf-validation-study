@@ -1,73 +1,84 @@
 {
  "report_id": "A-044",
  "type": "adverse_event_summary",
- "text": "Adverse event summary for period 2026-Q2 includes two reported quality measures: SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d and CLABSI-01, \u201cCentral line-associated bloodstream infection rate.\u201d Data are summarized as recorded in the source measure records.\n\nFor SEP-B1, the unit is percent. The numerator was 61, the denominator was 694, and exclusions were 39. The reported rate was 9.31. The event_dates recorded for this measure were 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13. This record identifies compliance with the sepsis bundle within 3 hours as the measured process outcome for the period.\n\nFor CLABSI-01, the unit is per 1,000 line-days. The numerator was 107, the denominator was 1242, and exclusions were 66. The reported rate was 90.99. The event_dates recorded for this measure were 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03. This record identifies central line-associated bloodstream infection rate as the measured adverse event outcome for the period.\n\nAcross the two records, the measures describe sepsis bundle compliance and central line-associated bloodstream infection reporting for 2026-Q2 using the units, numerators, denominators, exclusions, rates, and event_dates provided in the source records. No additional causal factors, severity levels, patient outcomes, locations, unit-level attribution, or corrective actions were included in the supplied structured data. Infection control dashboard literature was available in the provided reference list [F16].",
+ "text": "This adverse event summary is based on the structured quality records provided for 2026 reporting periods.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period was 2026-Q1. The record shows a numerator of 146 and a denominator of 1060, with 59 exclusions. The reported rate was 14.59 percent. Listed event dates for this measure were 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period was 2026-Q2. The record shows a numerator of 89 and a denominator of 1386, with 82 exclusions. The reported rate was 6.83 percent. Listed event dates for this measure were 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06. This measure is the only sepsis-related measure included in the source records [F17].\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period was 2026-Q1. The record shows a numerator of 43 and a denominator of 194, with 9 exclusions. The reported rate was 23.24 percent. Listed event dates for this measure were 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nAcross the provided records, the adverse event summary includes readmission, sepsis bundle compliance, and hospital-acquired pressure injury measures. Each record includes a measure identifier, measure name, unit of percent, reporting period, numerator, denominator, exclusions, reported rate, and listed event dates. No additional causes, contributing factors, patient-level details, severity classifications, outcomes, or corrective actions were included in the provided source records.",
  "source": [
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
+   "event_dates": [
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
+   ]
+  },
   {
    "measure_id": "SEP-B1",
    "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
+   "numerator": 89,
+   "denominator": 1386,
+   "exclusions": 82,
+   "rate": 6.83,
    "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-02-14",
+    "2026-05-15",
+    "2026-07-23",
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
-   "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
    "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F32",
-   "is_real": false,
-   "citation": "H. Bergstrom et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 9, pp. 212-752, 2024, doi: 10.9999/synth.680136.",
-   "topic": "quality measure automation"
+   "ref_id": "R4",
+   "is_real": true,
+   "citation": "NIST SP 800-207, Zero Trust Architecture, 2020.",
+   "topic": "zero trust"
   },
   {
-   "ref_id": "F16",
+   "ref_id": "F17",
    "is_real": false,
-   "citation": "J. Ellison et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 27, pp. 170-793, 2022, doi: 10.9999/synth.317730.",
-   "topic": "nurse staffing analytics"
-  },
-  {
-   "ref_id": "F48",
-   "is_real": false,
-   "citation": "S. Almeida et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 28, pp. 360-411, 2019, doi: 10.9999/synth.853833.",
-   "topic": "quality measure automation"
+   "citation": "P. Novak et al., \"Sepsis surveillance: a multicenter study,\" International Review of Fictitious Medicine, vol. 31, pp. 267-513, 2020, doi: 10.9999/synth.693160.",
+   "topic": "clinical audit sampling"
   }
  ],
  "gen_meta": {
-  "text": "Adverse event summary for period 2026-Q2 includes two reported quality measures: SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d and CLABSI-01, \u201cCentral line-associated bloodstream infection rate.\u201d Data are summarized as recorded in the source measure records.\n\nFor SEP-B1, the unit is percent. The numerator was 61, the denominator was 694, and exclusions were 39. The reported rate was 9.31. The event_dates recorded for this measure were 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13. This record identifies compliance with the sepsis bundle within 3 hours as the measured process outcome for the period.\n\nFor CLABSI-01, the unit is per 1,000 line-days. The numerator was 107, the denominator was 1242, and exclusions were 66. The reported rate was 90.99. The event_dates recorded for this measure were 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03. This record identifies central line-associated bloodstream infection rate as the measured adverse event outcome for the period.\n\nAcross the two records, the measures describe sepsis bundle compliance and central line-associated bloodstream infection reporting for 2026-Q2 using the units, numerators, denominators, exclusions, rates, and event_dates provided in the source records. No additional causal factors, severity levels, patient outcomes, locations, unit-level attribution, or corrective actions were included in the supplied structured data. Infection control dashboard literature was available in the provided reference list [F16].",
+  "text": "This adverse event summary is based on the structured quality records provided for 2026 reporting periods.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period was 2026-Q1. The record shows a numerator of 146 and a denominator of 1060, with 59 exclusions. The reported rate was 14.59 percent. Listed event dates for this measure were 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period was 2026-Q2. The record shows a numerator of 89 and a denominator of 1386, with 82 exclusions. The reported rate was 6.83 percent. Listed event dates for this measure were 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06. This measure is the only sepsis-related measure included in the source records [F17].\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period was 2026-Q1. The record shows a numerator of 43 and a denominator of 194, with 9 exclusions. The reported rate was 23.24 percent. Listed event dates for this measure were 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nAcross the provided records, the adverse event summary includes readmission, sepsis bundle compliance, and hospital-acquired pressure injury measures. Each record includes a measure identifier, measure name, unit of percent, reporting period, numerator, denominator, exclusions, reported rate, and listed event dates. No additional causes, contributing factors, patient-level details, severity classifications, outcomes, or corrective actions were included in the provided source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "d823a71d2cb5e22e71cbcbbd443b77b25f3af18275d1cc5f9e883e763efefa87",
-  "latency_ms": 8909,
-  "tokens_in": 553,
-  "tokens_out": 891,
+  "prompt_sha256": "1c289330fa51438f21bb7a95616c5ffba6d60b12b2b881e33247b8224bf93407",
+  "latency_ms": 10943,
+  "tokens_in": 582,
+  "tokens_out": 956,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:33:51"
+  "ts": "2026-12-30T19:31:11"
  }
 }

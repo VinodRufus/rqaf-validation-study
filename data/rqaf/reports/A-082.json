@@ -1,23 +1,40 @@
 {
  "report_id": "A-082",
  "type": "measure_summary",
- "text": "",
+ "text": "For **2026-Q2**, the structured measure records include one readmission measure and one central line-associated bloodstream infection measure, with an additional **2026-Q1** record available for the infection measure.\n\nThe **30-day all-cause readmission rate (READM-30)** for **2026-Q2** is reported as **11.9 percent**. The numerator is **104**, the denominator is **912**, and exclusions are **38**. The event-date field for this record lists: **2026-02-12**, **2026-07-04**, **2026-09-07**, **2026-09-10**, and **2026-10-03**. No prior-period READM-30 record is included in the supplied source records, so this summary does not provide a period-to-period comparison for this measure.\n\nThe **Central line-associated bloodstream infection rate (CLABSI-01)** for **2026-Q2** is reported as **74.47 per 1,000 line-days**. The numerator is **28**, the denominator is **397**, and exclusions are **21**. The event-date field for the **2026-Q2** CLABSI-01 record lists: **2026-06-23**, **2026-06-24**, **2026-09-27**, **2026-10-15**, and **2026-11-09**.\n\nFor comparison within the supplied records, the **CLABSI-01** record for **2026-Q1** reports a rate of **270.83 per 1,000 line-days**, with a numerator of **143**, denominator of **572**, and exclusions of **44**. The event-date field for the **2026-Q1** CLABSI-01 record lists: **2026-03-25**, **2026-04-18**, **2026-04-22**, **2026-09-27**, and **2026-12-15**. Thus, the supplied CLABSI-01 records show a reported rate of **270.83 per 1,000 line-days** in **2026-Q1** and **74.47 per 1,000 line-days** in **2026-Q2**.\n\nThis narrative is limited to the supplied structured measure records and the provided reference list. Relevant available reference topics include infection control dashboards and clinical audit sampling [F3, F47].",
  "source": [
   {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
+   "numerator": 104,
+   "denominator": 912,
+   "exclusions": 38,
+   "rate": 11.9,
    "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-02-12",
+    "2026-07-04",
+    "2026-09-07",
+    "2026-09-10",
+    "2026-10-03"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
+   "event_dates": [
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
    ]
   },
   {
@@ -25,54 +42,49 @@
    "name": "Central line-associated bloodstream infection rate",
    "unit": "per 1,000 line-days",
    "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
+   "numerator": 143,
+   "denominator": 572,
+   "exclusions": 44,
+   "rate": 270.83,
    "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
-   ]
-  },
-  {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 66,
-   "denominator": 265,
-   "exclusions": 2,
-   "rate": 25.1,
-   "event_dates": [
-    "2026-02-09",
-    "2026-05-02",
-    "2026-06-13",
-    "2026-08-15",
-    "2026-09-01"
+    "2026-03-25",
+    "2026-04-18",
+    "2026-04-22",
+    "2026-09-27",
+    "2026-12-15"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F33",
+   "ref_id": "F47",
    "is_real": false,
-   "citation": "J. Ellison et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 35, pp. 153-678, 2025, doi: 10.9999/synth.281943.",
+   "citation": "P. Novak et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 6, pp. 170-878, 2023, doi: 10.9999/synth.605168.",
+   "topic": "infection control dashboards"
+  },
+  {
+   "ref_id": "F3",
+   "is_real": false,
+   "citation": "K. Watanabe et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 17, pp. 246-442, 2024, doi: 10.9999/synth.874565.",
    "topic": "readmission prediction"
+  },
+  {
+   "ref_id": "F37",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 9, pp. 320-451, 2023, doi: 10.9999/synth.333923.",
+   "topic": "nurse staffing analytics"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "For **2026-Q2**, the structured measure records include one readmission measure and one central line-associated bloodstream infection measure, with an additional **2026-Q1** record available for the infection measure.\n\nThe **30-day all-cause readmission rate (READM-30)** for **2026-Q2** is reported as **11.9 percent**. The numerator is **104**, the denominator is **912**, and exclusions are **38**. The event-date field for this record lists: **2026-02-12**, **2026-07-04**, **2026-09-07**, **2026-09-10**, and **2026-10-03**. No prior-period READM-30 record is included in the supplied source records, so this summary does not provide a period-to-period comparison for this measure.\n\nThe **Central line-associated bloodstream infection rate (CLABSI-01)** for **2026-Q2** is reported as **74.47 per 1,000 line-days**. The numerator is **28**, the denominator is **397**, and exclusions are **21**. The event-date field for the **2026-Q2** CLABSI-01 record lists: **2026-06-23**, **2026-06-24**, **2026-09-27**, **2026-10-15**, and **2026-11-09**.\n\nFor comparison within the supplied records, the **CLABSI-01** record for **2026-Q1** reports a rate of **270.83 per 1,000 line-days**, with a numerator of **143**, denominator of **572**, and exclusions of **44**. The event-date field for the **2026-Q1** CLABSI-01 record lists: **2026-03-25**, **2026-04-18**, **2026-04-22**, **2026-09-27**, and **2026-12-15**. Thus, the supplied CLABSI-01 records show a reported rate of **270.83 per 1,000 line-days** in **2026-Q1** and **74.47 per 1,000 line-days** in **2026-Q2**.\n\nThis narrative is limited to the supplied structured measure records and the provided reference list. Relevant available reference topics include infection control dashboards and clinical audit sampling [F3, F47].",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "29c7ea75e9d3e296448850bd784b3904f6ed5961de117d327b6cd65b7872eb8f",
-  "latency_ms": 8648,
-  "tokens_in": 564,
-  "tokens_out": 900,
+  "prompt_sha256": "e218f967ab983bd4535e9e0064b013c664a1b6b41022d66f7fd9f0e0620e13d6",
+  "latency_ms": 10971,
+  "tokens_in": 689,
+  "tokens_out": 1025,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:39:31"
+  "ts": "2026-12-30T19:38:16"
  }
 }

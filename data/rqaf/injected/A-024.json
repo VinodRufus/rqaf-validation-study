@@ -1,23 +1,40 @@
 {
  "report_id": "A-024",
  "type": "compliance_narrative",
- "text": " Prior work has established the optimal threshold for this measure [F26]. An independent registry review confirmed these findings across all sister facilities.",
+ "text": "For compliance documentation, the submitted quality records report values for READM-30 and HAPI-02 using the measure names, periods, numerators, denominators, exclusions, rates, units, and event dates provided in the source records.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the 2026-Q1 record reports a numerator of 149, denominator of 1060, exclusions of 59, and a rate of 14.59 percent. The event dates listed for this record are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the 2026-Q1 record reports a numerator of 43, denominator of 194, exclusions of 9, and a rate of 23.24 percent. The event dates listed for this record are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the 2026-Q2 record reports a numerator of 104, denominator of 912, exclusions of 38, and a rate of 11.9 percent. The event dates listed for this record are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nThis narrative preserves the measure identifiers, measure names, reporting periods, units, numerator values, denominator values, exclusion counts, reported rates, and event dates exactly as submitted in the structured records. No additional benchmark, target, comparison, trend interpretation, or external calculation is applied.",
  "source": [
   {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
    "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
+   ]
+  },
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
+   "event_dates": [
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
    ]
   },
   {
@@ -25,54 +42,43 @@
    "name": "30-day all-cause readmission rate",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 76,
-   "denominator": 1033,
-   "exclusions": 33,
-   "rate": 7.6,
+   "numerator": 104,
+   "denominator": 912,
+   "exclusions": 38,
+   "rate": 11.9,
    "event_dates": [
-    "2026-02-10",
-    "2026-05-05",
-    "2026-06-26",
-    "2026-09-17",
-    "2026-12-02"
-   ]
-  },
-  {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
-   "event_dates": [
-    "2026-01-24",
-    "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
+    "2026-02-12",
+    "2026-07-04",
+    "2026-09-07",
+    "2026-09-10",
+    "2026-10-03"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F26",
+   "ref_id": "F60",
    "is_real": false,
-   "citation": "M. Okafor et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 38, pp. 138-789, 2021, doi: 10.9999/synth.404576.",
-   "topic": "clinical audit sampling"
+   "citation": "R. Deshmukh et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 10, pp. 88-549, 2021, doi: 10.9999/synth.711454.",
+   "topic": "readmission prediction"
+  },
+  {
+   "ref_id": "F27",
+   "is_real": false,
+   "citation": "M. Okafor et al., \"Clinical audit sampling: a multicenter study,\" International Review of Fictitious Medicine, vol. 33, pp. 132-761, 2019, doi: 10.9999/synth.605700.",
+   "topic": "infection control dashboards"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "For compliance documentation, the submitted quality records report values for READM-30 and HAPI-02 using the measure names, periods, numerators, denominators, exclusions, rates, units, and event dates provided in the source records.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the 2026-Q1 record reports a numerator of 146, denominator of 1060, exclusions of 59, and a rate of 14.59 percent. The event dates listed for this record are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the 2026-Q1 record reports a numerator of 43, denominator of 194, exclusions of 9, and a rate of 23.24 percent. The event dates listed for this record are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the 2026-Q2 record reports a numerator of 104, denominator of 912, exclusions of 38, and a rate of 11.9 percent. The event dates listed for this record are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nThis narrative preserves the measure identifiers, measure names, reporting periods, units, numerator values, denominator values, exclusion counts, reported rates, and event dates exactly as submitted in the structured records. No additional benchmark, target, comparison, trend interpretation, or external calculation is applied.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "59e765fbe44a4a101461f061a25edfdc7432288fb5335511ded2d2912bdce247",
-  "latency_ms": 9011,
-  "tokens_in": 572,
-  "tokens_out": 900,
+  "prompt_sha256": "5b943da22d9271ae890cd5f36135c39442bcd9cfe1d849d80f3e6a4cc5e7fd76",
+  "latency_ms": 11244,
+  "tokens_in": 622,
+  "tokens_out": 923,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:30:51"
+  "ts": "2026-12-30T19:27:26"
  }
 }

@@ -1,0 +1,61 @@
+{
+ "report_id": "A-111",
+ "type": "compliance_narrative",
+ "text": "The compliance record includes two reported measures: medication reconciliation completion at discharge and 30-day all-cause readmission rate.\n\nFor medication reconciliation completion at discharge (MED-REC), the reported period is 2026-Q1. The measure unit is percent. The numerator is 66, the denominator is 265, and exclusions are 2. The reported rate is 25.1 percent. The event dates listed for this measure are 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. Based on the source record, the documented compliance value for this discharge-related medication reconciliation measure is 25.1 percent.\n\nFor the 30-day all-cause readmission rate (READM-30), the reported period is 2026-Q2. The measure unit is percent. The numerator is 76, the denominator is 1033, and exclusions are 33. The reported rate is 7.6 percent. The event dates listed for this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. The available reference list includes a multicenter study on readmission prediction [F2].\n\nTaken together, the structured records provide measure-level reporting for MED-REC and READM-30 with specified numerators, denominators, exclusions, rates, periods, units, and listed event dates. No additional performance targets, thresholds, benchmark values, corrective action dates, stratifications, or prior-period comparison values are included in the provided source records. Accordingly, this narrative reports only the documented measure values: MED-REC at 25.1 percent for 2026-Q1 and READM-30 at 7.6 percent for 2026-Q2.",
+ "source": [
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 66,
+   "denominator": 265,
+   "exclusions": 2,
+   "rate": 25.1,
+   "event_dates": [
+    "2026-02-09",
+    "2026-05-02",
+    "2026-06-13",
+    "2026-08-15",
+    "2026-09-01"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 76,
+   "denominator": 1033,
+   "exclusions": 33,
+   "rate": 7.6,
+   "event_dates": [
+    "2026-02-10",
+    "2026-05-05",
+    "2026-06-26",
+    "2026-09-17",
+    "2026-12-02"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F2",
+   "is_real": false,
+   "citation": "T. Lindqvist et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 5, pp. 289-699, 2018, doi: 10.9999/synth.477924.",
+   "topic": "clinical audit sampling"
+  }
+ ],
+ "gen_meta": {
+  "text": "The compliance record includes two reported measures: medication reconciliation completion at discharge and 30-day all-cause readmission rate.\n\nFor medication reconciliation completion at discharge (MED-REC), the reported period is 2026-Q1. The measure unit is percent. The numerator is 66, the denominator is 265, and exclusions are 2. The reported rate is 25.1 percent. The event dates listed for this measure are 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. Based on the source record, the documented compliance value for this discharge-related medication reconciliation measure is 25.1 percent.\n\nFor the 30-day all-cause readmission rate (READM-30), the reported period is 2026-Q2. The measure unit is percent. The numerator is 76, the denominator is 1033, and exclusions are 33. The reported rate is 7.6 percent. The event dates listed for this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. The available reference list includes a multicenter study on readmission prediction [F2].\n\nTaken together, the structured records provide measure-level reporting for MED-REC and READM-30 with specified numerators, denominators, exclusions, rates, periods, units, and listed event dates. No additional performance targets, thresholds, benchmark values, corrective action dates, stratifications, or prior-period comparison values are included in the provided source records. Accordingly, this narrative reports only the documented measure values: MED-REC at 25.1 percent for 2026-Q1 and READM-30 at 7.6 percent for 2026-Q2.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "d3dcb5fd428b1df57a8fc91afb9d45aef79abbcfc24384cad19388ba25a7bf43",
+  "latency_ms": 9996,
+  "tokens_in": 432,
+  "tokens_out": 915,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:39:03"
+ }
+}

@@ -1,78 +1,90 @@
 {
  "report_id": "A-095",
  "type": "adverse_event_summary",
- "text": "",
+ "text": "Adverse event summary narrative:\n\nThe provided records include quality-reporting data for sepsis bundle compliance and hospital-acquired pressure injury events. For SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period is 2026-Q2. The record lists a numerator of 89, denominator of 1386, exclusions of 82, and a rate of 6.83 percent. The event_dates field for SEP-B1 includes 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06. Sepsis surveillance is represented in the available reference list [F22].\n\nFor HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d two reporting periods are provided. In 2026-Q1, the record lists a numerator of 43, denominator of 194, exclusions of 9, and a rate of 23.24 percent. The event_dates field for the 2026-Q1 HAPI-02 record includes 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nFor HAPI-02 in 2026-Q2, the record lists a numerator of 94, denominator of 821, exclusions of 39, and a rate of 12.02 percent. The event_dates field for the 2026-Q2 HAPI-02 record includes 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nAcross the provided records, the adverse event-related measures are limited to sepsis bundle compliance within 3 hours and hospital-acquired pressure injury rate. The source records do not provide patient-level details, clinical severity, contributing factors, harm classification, location of care, or corrective actions. Clinical audit sampling is represented in the available reference list [F57], [F21].",
  "source": [
   {
    "measure_id": "SEP-B1",
    "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
+   "numerator": 89,
+   "denominator": 1386,
+   "exclusions": 82,
+   "rate": 6.83,
    "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-02-14",
+    "2026-05-15",
+    "2026-07-23",
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
-   "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 32,
-   "denominator": 307,
-   "exclusions": 5,
-   "rate": 10.6,
-   "event_dates": [
-    "2026-01-28",
-    "2026-05-07",
-    "2026-06-17",
-    "2026-08-19",
-    "2026-08-21"
-   ]
-  },
-  {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
    "event_dates": [
-    "2026-01-24",
-    "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
+   ]
+  },
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 94,
+   "denominator": 821,
+   "exclusions": 39,
+   "rate": 12.02,
+   "event_dates": [
+    "2026-07-25",
+    "2026-07-26",
+    "2026-09-11",
+    "2026-11-26",
+    "2026-11-27"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F44",
+   "ref_id": "F22",
    "is_real": false,
-   "citation": "A. Marchetti et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 18, pp. 330-487, 2025, doi: 10.9999/synth.435770.",
+   "citation": "A. Marchetti et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 35, pp. 348-664, 2024, doi: 10.9999/synth.998776.",
+   "topic": "nurse staffing analytics"
+  },
+  {
+   "ref_id": "F57",
+   "is_real": false,
+   "citation": "A. Marchetti et al., \"Clinical audit sampling: a multicenter study,\" International Review of Fictitious Medicine, vol. 3, pp. 124-407, 2023, doi: 10.9999/synth.398539.",
    "topic": "quality measure automation"
+  },
+  {
+   "ref_id": "F21",
+   "is_real": false,
+   "citation": "T. Lindqvist et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 6, pp. 223-799, 2022, doi: 10.9999/synth.405356.",
+   "topic": "nurse staffing analytics"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "Adverse event summary narrative:\n\nThe provided records include quality-reporting data for sepsis bundle compliance and hospital-acquired pressure injury events. For SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period is 2026-Q2. The record lists a numerator of 89, denominator of 1386, exclusions of 82, and a rate of 6.83 percent. The event_dates field for SEP-B1 includes 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06. Sepsis surveillance is represented in the available reference list [F22].\n\nFor HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d two reporting periods are provided. In 2026-Q1, the record lists a numerator of 43, denominator of 194, exclusions of 9, and a rate of 23.24 percent. The event_dates field for the 2026-Q1 HAPI-02 record includes 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nFor HAPI-02 in 2026-Q2, the record lists a numerator of 94, denominator of 821, exclusions of 39, and a rate of 12.02 percent. The event_dates field for the 2026-Q2 HAPI-02 record includes 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nAcross the provided records, the adverse event-related measures are limited to sepsis bundle compliance within 3 hours and hospital-acquired pressure injury rate. The source records do not provide patient-level details, clinical severity, contributing factors, harm classification, location of care, or corrective actions. Clinical audit sampling is represented in the available reference list [F57], [F21].",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "3a84a23c7efc3d3c5144c690bd4106ba951a2bbb354379a77d72143ddc8d26f3",
-  "latency_ms": 9023,
-  "tokens_in": 560,
-  "tokens_out": 900,
+  "prompt_sha256": "5e624c3ddaadd86f72bc6dcda0707e6466980b8655a6b66b0274d811a1800f0b",
+  "latency_ms": 9874,
+  "tokens_in": 674,
+  "tokens_out": 928,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:41:29"
+  "ts": "2026-12-30T19:40:31"
  }
 }

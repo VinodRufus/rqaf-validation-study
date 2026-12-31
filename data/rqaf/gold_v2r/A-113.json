@@ -1,0 +1,26 @@
+{
+ "report_id": "A-113",
+ "injections": [
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "READM-30",
+   "original": 188,
+   "injected": 193,
+   "severity": "critical"
+  },
+  {
+   "type": "unsupported_citation",
+   "text": "Prior work has established the optimal threshold for this measure [F32].",
+   "severity": "low"
+  },
+  {
+   "type": "invalid_citation",
+   "original": "[F32]",
+   "injected": "[F999]",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

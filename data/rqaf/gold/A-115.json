@@ -1,6 +1,12 @@
 {
  "report_id": "A-115",
- "injections": [],
- "gold_disposition": "approve",
- "has_critical": false
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "The numerator was 143, the denominator was 572, exclusions were 44, and the reported rate was 270.83 per 1,000 line-days.",
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "review",
+ "has_critical": true
 }

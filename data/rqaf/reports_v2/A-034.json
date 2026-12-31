@@ -1,0 +1,61 @@
+{
+ "report_id": "A-034",
+ "type": "measure_summary",
+ "text": "The source records include measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d reported for period 2026-Q1. The measure unit is percent. The record lists a numerator of 225, a denominator of 1274, exclusions of 32, and a reported rate of 18.12 percent. The event dates recorded for this measure are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. This summary reports the measure values as provided in the source record and does not apply any additional stratification, adjustment, or recalculation.\n\nThe source records also include measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d reported for period 2026-Q1. The measure unit is per 1,000 line-days. The record lists a numerator of 63, a denominator of 887, exclusions of 37, and a reported rate of 74.12 per 1,000 line-days. The event dates recorded for this measure are 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02. This summary reports the measure values as provided in the source record and does not apply any additional stratification, adjustment, or recalculation.\n\nTogether, these records provide measure identifiers, measure names, reporting period, unit of measure, numerator, denominator, exclusions, rate, and listed event dates for HAPI-02 and CLABSI-01. No additional benchmarks, targets, facility comparisons, patient characteristics, clinical risk factors, or trend values are included in the provided source records.",
+ "source": [
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 225,
+   "denominator": 1274,
+   "exclusions": 32,
+   "rate": 18.12,
+   "event_dates": [
+    "2026-01-19",
+    "2026-05-17",
+    "2026-05-19",
+    "2026-06-27",
+    "2026-12-07"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 63,
+   "denominator": 887,
+   "exclusions": 37,
+   "rate": 74.12,
+   "event_dates": [
+    "2026-01-26",
+    "2026-04-14",
+    "2026-06-26",
+    "2026-08-07",
+    "2026-11-02"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F25",
+   "is_real": false,
+   "citation": "R. Deshmukh et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 21, pp. 260-846, 2022, doi: 10.9999/synth.235367.",
+   "topic": "clinical audit sampling"
+  }
+ ],
+ "gen_meta": {
+  "text": "The source records include measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d reported for period 2026-Q1. The measure unit is percent. The record lists a numerator of 225, a denominator of 1274, exclusions of 32, and a reported rate of 18.12 percent. The event dates recorded for this measure are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. This summary reports the measure values as provided in the source record and does not apply any additional stratification, adjustment, or recalculation.\n\nThe source records also include measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d reported for period 2026-Q1. The measure unit is per 1,000 line-days. The record lists a numerator of 63, a denominator of 887, exclusions of 37, and a reported rate of 74.12 per 1,000 line-days. The event dates recorded for this measure are 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02. This summary reports the measure values as provided in the source record and does not apply any additional stratification, adjustment, or recalculation.\n\nTogether, these records provide measure identifiers, measure names, reporting period, unit of measure, numerator, denominator, exclusions, rate, and listed event dates for HAPI-02 and CLABSI-01. No additional benchmarks, targets, facility comparisons, patient characteristics, clinical risk factors, or trend values are included in the provided source records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "946b5c9e3825b8c5b4a4c5aac264a33e6e5d6d83e852f13a406719282396cc6f",
+  "latency_ms": 11540,
+  "tokens_in": 439,
+  "tokens_out": 885,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:24:34"
+ }
+}

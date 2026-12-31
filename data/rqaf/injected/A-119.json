@@ -1,23 +1,23 @@
 {
  "report_id": "A-119",
  "type": "adverse_event_summary",
- "text": " The improvement reflects the new triage protocol introduced by the quality committee. Prior work has established the optimal threshold for this measure [F56].",
+ "text": "The event dates listed for this period are 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15. These dates are presented in the source record as the event dates associated with the 2026-Q1 entry for CLABSI-01. No patient-level details, unit location, organism information, device insertion details, severity level, treatment information, or outcome status are included in the provided record. For period 2026-Q2, the source record reports a numerator of 36, a denominator of 397, exclusions of 21, and a rate of 74.47 per 1,000 line-days. The event dates listed for this period are 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. These dates are presented in the source record as the event dates associated with the 2026-Q2 entry for CLABSI-01. As with the 2026-Q1 record, the provided data do not include additional clinical context such as patient characteristics, central line type, care setting, microbiology results, preventability assessment, or documented corrective action. Across the provided records, CLABSI-01 is reported using the same measure name and unit for both periods. The narrative is limited to the structured fields supplied: measure identifier, measure name, unit, period, numerator, denominator, exclusions, rate, and event dates. No external benchmark, causal conclusion, or outcome interpretation is available from the supplied records. Prior work has established the optimal threshold for this measure [F31].",
  "source": [
   {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
-   "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 143,
+   "denominator": 572,
+   "exclusions": 44,
+   "rate": 270.83,
    "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-03-25",
+    "2026-04-18",
+    "2026-04-22",
+    "2026-09-27",
+    "2026-12-15"
    ]
   },
   {
@@ -25,54 +25,37 @@
    "name": "Central line-associated bloodstream infection rate",
    "unit": "per 1,000 line-days",
    "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
    "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
-   ]
-  },
-  {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 66,
-   "denominator": 265,
-   "exclusions": 2,
-   "rate": 25.1,
-   "event_dates": [
-    "2026-02-09",
-    "2026-05-02",
-    "2026-06-13",
-    "2026-08-15",
-    "2026-09-01"
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F56",
+   "ref_id": "F31",
    "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 16, pp. 393-878, 2018, doi: 10.9999/synth.947582.",
+   "citation": "R. Deshmukh et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 37, pp. 258-507, 2024, doi: 10.9999/synth.783851.",
    "topic": "sepsis surveillance"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "Adverse event summary for measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d reported in the unit \u201cper 1,000 line-days.\u201d\n\nFor period 2026-Q1, the source record reports a numerator of 143, a denominator of 572, exclusions of 44, and a rate of 270.83 per 1,000 line-days. The event dates listed for this period are 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15. These dates are presented in the source record as the event dates associated with the 2026-Q1 entry for CLABSI-01. No patient-level details, unit location, organism information, device insertion details, severity level, treatment information, or outcome status are included in the provided record.\n\nFor period 2026-Q2, the source record reports a numerator of 28, a denominator of 397, exclusions of 21, and a rate of 74.47 per 1,000 line-days. The event dates listed for this period are 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. These dates are presented in the source record as the event dates associated with the 2026-Q2 entry for CLABSI-01. As with the 2026-Q1 record, the provided data do not include additional clinical context such as patient characteristics, central line type, care setting, microbiology results, preventability assessment, or documented corrective action.\n\nAcross the provided records, CLABSI-01 is reported using the same measure name and unit for both periods. The narrative is limited to the structured fields supplied: measure identifier, measure name, unit, period, numerator, denominator, exclusions, rate, and event dates. No external benchmark, causal conclusion, or outcome interpretation is available from the supplied records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "02661a4837182e4622c41ce75a358e921da3cc57ae8ee5822155329210d82a98",
-  "latency_ms": 8932,
-  "tokens_in": 568,
-  "tokens_out": 900,
+  "prompt_sha256": "50d6cd6b57822ffb92af179b48649adff746697fa4428133d12b1104296fb311",
+  "latency_ms": 10145,
+  "tokens_in": 445,
+  "tokens_out": 791,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:45:00"
+  "ts": "2026-12-30T19:44:46"
  }
 }

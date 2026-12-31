@@ -1,0 +1,20 @@
+{
+ "report_id": "A-001",
+ "injections": [
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "READM-30",
+   "original": 76,
+   "injected": 83,
+   "severity": "critical"
+  },
+  {
+   "type": "omitted_required_fact",
+   "removed": "The numerator was 83, the denominator was 1033, and exclusions were 33.",
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

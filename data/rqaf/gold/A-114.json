@@ -1,6 +1,12 @@
 {
  "report_id": "A-114",
- "injections": [],
- "gold_disposition": "approve",
- "has_critical": false
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "The measure is reported in percent, with a numerator of 8, denominator of 280, exclusions of 7, and a rate of 2.93 percent.",
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "review",
+ "has_critical": true
 }

@@ -1,40 +1,23 @@
 {
  "report_id": "A-077",
  "type": "adverse_event_summary",
- "text": " Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+ "text": "This adverse event summary is based on the provided structured quality records. The source set contains 3 measure records: 2 records for CLABSI-01 and 1 record for MED-REC. The reported rate is 74.47 per 1,000 line-days. The event_dates field for this record lists 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. A second CLABSI-01 record is present for 2026-Q1. This record reports a numerator of 143, a denominator of 572, and 44 exclusions. The reported rate is 270.83 per 1,000 line-days. The event_dates field for this record lists 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15. The MED-REC measure, \u201cMedication reconciliation completion at discharge,\u201d is recorded for 2026-Q2. This record reports a numerator of 144, a denominator of 612, and 48 exclusions. The reported rate is 25.53 percent. The event_dates field for this record lists 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27. Across the provided records, CLABSI-01 is the only bloodstream infection measure represented. The records include separate reporting periods for 2026-Q1 and 2026-Q2, with each period carrying its own numerator, denominator, exclusions, rate, and listed event_dates. The MED-REC record is included as a discharge medication reconciliation completion measure for 2026-Q2, with its own reported numerator, denominator, exclusions, rate, and listed event_dates. No additional adverse event categories, patient-level details, facility identifiers, outcomes, contributing factors, or corrective actions are provided in the source records. Staff survey results showed a 40 percent increase in reporting confidence over the period. Patient record MRN 84921736 was representative of the excluded cases.",
  "source": [
   {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
-   ]
-  },
-  {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
-   "event_dates": [
-    "2026-01-24",
-    "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
    ]
   },
   {
@@ -42,49 +25,60 @@
    "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 32,
-   "denominator": 307,
-   "exclusions": 5,
-   "rate": 10.6,
+   "numerator": 144,
+   "denominator": 612,
+   "exclusions": 48,
+   "rate": 25.53,
    "event_dates": [
-    "2026-01-28",
-    "2026-05-07",
-    "2026-06-17",
-    "2026-08-19",
-    "2026-08-21"
+    "2026-02-26",
+    "2026-03-18",
+    "2026-04-11",
+    "2026-08-16",
+    "2026-11-27"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 143,
+   "denominator": 572,
+   "exclusions": 44,
+   "rate": 270.83,
+   "event_dates": [
+    "2026-03-25",
+    "2026-04-18",
+    "2026-04-22",
+    "2026-09-27",
+    "2026-12-15"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F40",
+   "ref_id": "F42",
    "is_real": false,
-   "citation": "P. Novak et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 13, pp. 195-760, 2020, doi: 10.9999/synth.243281.",
-   "topic": "clinical audit sampling"
+   "citation": "J. Ellison et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 24, pp. 297-725, 2022, doi: 10.9999/synth.422220.",
+   "topic": "infection control dashboards"
   },
   {
-   "ref_id": "F45",
+   "ref_id": "F31",
    "is_real": false,
-   "citation": "M. Okafor et al., \"Quality measure automation: a multicenter study,\" Annals of Simulated Quality, vol. 33, pp. 395-423, 2021, doi: 10.9999/synth.729613.",
-   "topic": "clinical audit sampling"
-  },
-  {
-   "ref_id": "F33",
-   "is_real": false,
-   "citation": "J. Ellison et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 35, pp. 153-678, 2025, doi: 10.9999/synth.281943.",
-   "topic": "readmission prediction"
+   "citation": "R. Deshmukh et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 37, pp. 258-507, 2024, doi: 10.9999/synth.783851.",
+   "topic": "sepsis surveillance"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "This adverse event summary is based on the provided structured quality records. The source set contains 3 measure records: 2 records for CLABSI-01 and 1 record for MED-REC.\n\nFor CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the 2026-Q2 record reports a numerator of 28, a denominator of 397, and 21 exclusions. The reported rate is 74.47 per 1,000 line-days. The event_dates field for this record lists 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09.\n\nA second CLABSI-01 record is present for 2026-Q1. This record reports a numerator of 143, a denominator of 572, and 44 exclusions. The reported rate is 270.83 per 1,000 line-days. The event_dates field for this record lists 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15.\n\nThe MED-REC measure, \u201cMedication reconciliation completion at discharge,\u201d is recorded for 2026-Q2. This record reports a numerator of 144, a denominator of 612, and 48 exclusions. The reported rate is 25.53 percent. The event_dates field for this record lists 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nAcross the provided records, CLABSI-01 is the only bloodstream infection measure represented. The records include separate reporting periods for 2026-Q1 and 2026-Q2, with each period carrying its own numerator, denominator, exclusions, rate, and listed event_dates. The MED-REC record is included as a discharge medication reconciliation completion measure for 2026-Q2, with its own reported numerator, denominator, exclusions, rate, and listed event_dates. No additional adverse event categories, patient-level details, facility identifiers, outcomes, contributing factors, or corrective actions are provided in the source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "f9732e4b149bac6c0c588959b816ee4e8fbe67c78639b61ca2f8f402eea89a64",
-  "latency_ms": 9382,
-  "tokens_in": 674,
-  "tokens_out": 900,
+  "prompt_sha256": "a703dc7827bed913afc434a319608d2f9c8066d9b72559cb41e2c340088f7a66",
+  "latency_ms": 11365,
+  "tokens_in": 628,
+  "tokens_out": 991,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:38:48"
+  "ts": "2026-12-30T19:37:22"
  }
 }

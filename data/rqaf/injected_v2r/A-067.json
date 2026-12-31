@@ -1,0 +1,61 @@
+{
+ "report_id": "A-067",
+ "type": "measure_summary",
+ "text": "For measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the source record reports performance for period 2026-Q2 with the unit expressed as percent. The numerator is 44, the denominator is 210, exclusions are 15, and the reported rate is 21.03 percent. The event dates listed in the source record are 2026-01-24, 2026-07-04, 2026-07-19, 2026-09-18, and 2026-11-09. No benchmark, target, stratification, or prior-period value is included in the source record for this measure.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the source record reports performance for period 2026-Q1 with the unit expressed as percent. The numerator is 188, the denominator is 1325, exclusions are 43, and the reported rate is 14.66 percent. The event dates listed in the source record are 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. The available reference list includes a publication focused on readmission prediction [F999]. No benchmark, target, stratification, or prior-period value is included in the source record for this measure.\n\nTaken together, the supplied records provide measure identifiers, measure names, reporting periods, numerator values, denominator values, exclusion counts, reported rates, units, and listed event dates for HAPI-02 and READM-30. The records do not include facility identifiers, patient characteristics, severity categories, care settings, denominator definitions, numerator definitions, exclusion definitions, risk adjustment details, confidence intervals, statistical testing, or narrative explanations for the reported values. Because those elements are not present in the supplied records, this summary does not characterize performance as improved, worsened, higher, lower, statistically significant, or causally related to any clinical or operational factor. Prior work has established the optimal threshold for this measure [F48].",
+ "source": [
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 41,
+   "denominator": 210,
+   "exclusions": 15,
+   "rate": 21.03,
+   "event_dates": [
+    "2026-01-24",
+    "2026-07-04",
+    "2026-07-19",
+    "2026-09-18",
+    "2026-11-09"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 188,
+   "denominator": 1325,
+   "exclusions": 43,
+   "rate": 14.66,
+   "event_dates": [
+    "2026-01-24",
+    "2026-04-18",
+    "2026-06-19",
+    "2026-07-17",
+    "2026-11-21"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F48",
+   "is_real": false,
+   "citation": "S. Almeida et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 28, pp. 360-411, 2019, doi: 10.9999/synth.853833.",
+   "topic": "quality measure automation"
+  }
+ ],
+ "gen_meta": {
+  "text": "For measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the source record reports performance for period 2026-Q2 with the unit expressed as percent. The numerator is 41, the denominator is 210, exclusions are 15, and the reported rate is 21.03 percent. The event dates listed in the source record are 2026-01-24, 2026-07-04, 2026-07-19, 2026-09-18, and 2026-11-09. No benchmark, target, stratification, or prior-period value is included in the source record for this measure.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the source record reports performance for period 2026-Q1 with the unit expressed as percent. The numerator is 188, the denominator is 1325, exclusions are 43, and the reported rate is 14.66 percent. The event dates listed in the source record are 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. The available reference list includes a publication focused on readmission prediction [F48]. No benchmark, target, stratification, or prior-period value is included in the source record for this measure.\n\nTaken together, the supplied records provide measure identifiers, measure names, reporting periods, numerator values, denominator values, exclusion counts, reported rates, units, and listed event dates for HAPI-02 and READM-30. The records do not include facility identifiers, patient characteristics, severity categories, care settings, denominator definitions, numerator definitions, exclusion definitions, risk adjustment details, confidence intervals, statistical testing, or narrative explanations for the reported values. Because those elements are not present in the supplied records, this summary does not characterize performance as improved, worsened, higher, lower, statistically significant, or causally related to any clinical or operational factor.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "53c1a0b934465a0ed754407548003204471d2e8db23a034016aa6c137bc4b6e1",
+  "latency_ms": 15559,
+  "tokens_in": 432,
+  "tokens_out": 1264,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:11:40"
+ }
+}

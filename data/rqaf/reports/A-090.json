@@ -1,84 +1,78 @@
 {
  "report_id": "A-090",
  "type": "compliance_narrative",
- "text": "",
+ "text": "The structured compliance record includes the measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d reported in percent for period 2026-Q2. The record lists a numerator of 94, a denominator of 821, exclusions of 39, and a reported rate of 12.02 percent. The associated event dates recorded for HAPI-02 are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nThe structured compliance record also includes MED-REC, \u201cMedication reconciliation completion at discharge,\u201d reported in percent for period 2026-Q1. For this period, the record lists a numerator of 124, a denominator of 547, exclusions of 12, and a reported rate of 23.18 percent. The associated event dates recorded for MED-REC in 2026-Q1 are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nFor MED-REC in period 2026-Q2, the record lists a numerator of 144, a denominator of 612, exclusions of 48, and a reported rate of 25.53 percent. The associated event dates recorded for MED-REC in 2026-Q2 are 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nAcross the provided structured records, each measure entry includes the measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, reported rate, and event dates. The compliance narrative is limited to the values supplied in the records and does not add assumptions regarding measure intent, performance thresholds, benchmarking, cause, validation status, or corrective action.",
  "source": [
   {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 76,
-   "denominator": 1033,
-   "exclusions": 33,
-   "rate": 7.6,
+   "numerator": 94,
+   "denominator": 821,
+   "exclusions": 39,
+   "rate": 12.02,
    "event_dates": [
-    "2026-02-10",
-    "2026-05-05",
-    "2026-06-26",
-    "2026-09-17",
-    "2026-12-02"
+    "2026-07-25",
+    "2026-07-26",
+    "2026-09-11",
+    "2026-11-26",
+    "2026-11-27"
    ]
   },
   {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
-   "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
-   "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
-   ]
-  },
-  {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
    "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
+    "2026-04-18",
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 144,
+   "denominator": 612,
+   "exclusions": 48,
+   "rate": 25.53,
+   "event_dates": [
+    "2026-02-26",
+    "2026-03-18",
+    "2026-04-11",
+    "2026-08-16",
+    "2026-11-27"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F21",
+   "ref_id": "F57",
    "is_real": false,
-   "citation": "J. Ellison et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 36, pp. 330-658, 2019, doi: 10.9999/synth.448687.",
-   "topic": "nurse staffing analytics"
-  },
-  {
-   "ref_id": "F52",
-   "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 23, pp. 388-721, 2022, doi: 10.9999/synth.395449.",
-   "topic": "sepsis surveillance"
+   "citation": "A. Marchetti et al., \"Clinical audit sampling: a multicenter study,\" International Review of Fictitious Medicine, vol. 3, pp. 124-407, 2023, doi: 10.9999/synth.398539.",
+   "topic": "quality measure automation"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "The structured compliance record includes the measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d reported in percent for period 2026-Q2. The record lists a numerator of 94, a denominator of 821, exclusions of 39, and a reported rate of 12.02 percent. The associated event dates recorded for HAPI-02 are 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nThe structured compliance record also includes MED-REC, \u201cMedication reconciliation completion at discharge,\u201d reported in percent for period 2026-Q1. For this period, the record lists a numerator of 124, a denominator of 547, exclusions of 12, and a reported rate of 23.18 percent. The associated event dates recorded for MED-REC in 2026-Q1 are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nFor MED-REC in period 2026-Q2, the record lists a numerator of 144, a denominator of 612, exclusions of 48, and a reported rate of 25.53 percent. The associated event dates recorded for MED-REC in 2026-Q2 are 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nAcross the provided structured records, each measure entry includes the measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, reported rate, and event dates. The compliance narrative is limited to the values supplied in the records and does not add assumptions regarding measure intent, performance thresholds, benchmarking, cause, validation status, or corrective action.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "d133f9bdc88ee753b5cde0e9e39b71547e3b58f3941b0f5fbe8de9e1611b6797",
-  "latency_ms": 9436,
-  "tokens_in": 633,
-  "tokens_out": 900,
+  "prompt_sha256": "1554ed7c6aea4a71f6efdc8fc4ac59e17d24a9dc9d0cc77b915c7f9921713342",
+  "latency_ms": 10119,
+  "tokens_in": 554,
+  "tokens_out": 925,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:40:45"
+  "ts": "2026-12-30T19:39:41"
  }
 }

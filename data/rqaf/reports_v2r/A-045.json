@@ -1,0 +1,67 @@
+{
+ "report_id": "A-045",
+ "type": "compliance_narrative",
+ "text": "This compliance narrative summarizes the structured quality records for HAPI-02 and READM-30. No compliance threshold, target, benchmark, or pass/fail rule is included in the source records; therefore, this narrative reports the submitted measure values without determining compliance status.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported unit is percent and the reporting period is 2026-Q1. The record lists a numerator of 225, a denominator of 1274, and exclusions of 32. The reported rate is 18.12 percent. The event dates provided in the record are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. These values are reported as submitted in the structured source record. The available reference list includes a nurse staffing analytics multicenter study [F19], but the source record does not provide a direct linkage between that reference and HAPI-02.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reported unit is percent and the reporting period is 2026-Q2. The record lists a numerator of 76, a denominator of 1033, and exclusions of 33. The reported rate is 7.6 percent. The event dates provided in the record are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. These values are reported as submitted in the structured source record. The available reference list includes a readmission prediction multicenter study [F37], but the source record does not provide a direct linkage between that reference and READM-30.\n\nOverall, the submitted records provide measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, rates, and event dates for the listed measures. The records do not include facility-level targets, comparative benchmarks, validation findings, corrective action requirements, or determinations of whether either reported rate meets an external standard.",
+ "source": [
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 225,
+   "denominator": 1274,
+   "exclusions": 32,
+   "rate": 18.12,
+   "event_dates": [
+    "2026-01-19",
+    "2026-05-17",
+    "2026-05-19",
+    "2026-06-27",
+    "2026-12-07"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 76,
+   "denominator": 1033,
+   "exclusions": 33,
+   "rate": 7.6,
+   "event_dates": [
+    "2026-02-10",
+    "2026-05-05",
+    "2026-06-26",
+    "2026-09-17",
+    "2026-12-02"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F19",
+   "is_real": false,
+   "citation": "S. Almeida et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 20, pp. 26-450, 2025, doi: 10.9999/synth.137685.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "F37",
+   "is_real": false,
+   "citation": "K. Watanabe et al., \"Readmission prediction: a multicenter study,\" Annals of Simulated Quality, vol. 24, pp. 2-876, 2021, doi: 10.9999/synth.991036.",
+   "topic": "infection control dashboards"
+  }
+ ],
+ "gen_meta": {
+  "text": "This compliance narrative summarizes the structured quality records for HAPI-02 and READM-30. No compliance threshold, target, benchmark, or pass/fail rule is included in the source records; therefore, this narrative reports the submitted measure values without determining compliance status.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported unit is percent and the reporting period is 2026-Q1. The record lists a numerator of 225, a denominator of 1274, and exclusions of 32. The reported rate is 18.12 percent. The event dates provided in the record are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. These values are reported as submitted in the structured source record. The available reference list includes a nurse staffing analytics multicenter study [F19], but the source record does not provide a direct linkage between that reference and HAPI-02.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reported unit is percent and the reporting period is 2026-Q2. The record lists a numerator of 76, a denominator of 1033, and exclusions of 33. The reported rate is 7.6 percent. The event dates provided in the record are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. These values are reported as submitted in the structured source record. The available reference list includes a readmission prediction multicenter study [F37], but the source record does not provide a direct linkage between that reference and READM-30.\n\nOverall, the submitted records provide measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, rates, and event dates for the listed measures. The records do not include facility-level targets, comparative benchmarks, validation findings, corrective action requirements, or determinations of whether either reported rate meets an external standard.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "17fb0dce074cb733125380630bfe750ae663d328f412cb96b863466518c02e59",
+  "latency_ms": 11466,
+  "tokens_in": 491,
+  "tokens_out": 961,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:07:30"
+ }
+}

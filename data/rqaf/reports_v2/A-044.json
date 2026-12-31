@@ -1,0 +1,73 @@
+{
+ "report_id": "A-044",
+ "type": "adverse_event_summary",
+ "text": "For period 2026-Q2, the structured records report two quality and adverse event-related measures: SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d and CLABSI-01, \u201cCentral line-associated bloodstream infection rate.\u201d These records provide measure counts, exclusions, rates, units, and listed event dates; they do not provide patient-level harm severity, clinical outcomes, location, organism data, or root-cause findings.\n\nFor SEP-B1, the numerator was 61 and the denominator was 694, with 39 exclusions. The reported rate was 9.31 percent. The listed event dates for this measure were 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13. Based on the measure name, the record describes compliance with completion of a sepsis bundle within 3 hours, but the source record does not specify which bundle elements were completed or missed.\n\nFor CLABSI-01, the numerator was 107 and the denominator was 1242, with 66 exclusions. The reported rate was 90.99 per 1,000 line-days. The listed event dates for this measure were 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03. The record identifies this measure as the central line-associated bloodstream infection rate, but it does not provide additional case details, attribution details, unit-level stratification, or microbiology findings.\n\nIn summary, the 2026-Q2 source records document a SEP-B1 rate of 9.31 percent and a CLABSI-01 rate of 90.99 per 1,000 line-days, with the associated numerators, denominators, exclusions, and event dates listed above. The available reference list includes infection control dashboard literature [F16], but the adverse event counts and rates in this narrative are drawn only from the structured source records.",
+ "source": [
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 61,
+   "denominator": 694,
+   "exclusions": 39,
+   "rate": 9.31,
+   "event_dates": [
+    "2026-02-27",
+    "2026-03-03",
+    "2026-04-25",
+    "2026-09-24",
+    "2026-11-13"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 107,
+   "denominator": 1242,
+   "exclusions": 66,
+   "rate": 90.99,
+   "event_dates": [
+    "2026-01-11",
+    "2026-04-01",
+    "2026-08-22",
+    "2026-10-02",
+    "2026-11-03"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F32",
+   "is_real": false,
+   "citation": "H. Bergstrom et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 9, pp. 212-752, 2024, doi: 10.9999/synth.680136.",
+   "topic": "quality measure automation"
+  },
+  {
+   "ref_id": "F16",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 27, pp. 170-793, 2022, doi: 10.9999/synth.317730.",
+   "topic": "nurse staffing analytics"
+  },
+  {
+   "ref_id": "F48",
+   "is_real": false,
+   "citation": "S. Almeida et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 28, pp. 360-411, 2019, doi: 10.9999/synth.853833.",
+   "topic": "quality measure automation"
+  }
+ ],
+ "gen_meta": {
+  "text": "For period 2026-Q2, the structured records report two quality and adverse event-related measures: SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d and CLABSI-01, \u201cCentral line-associated bloodstream infection rate.\u201d These records provide measure counts, exclusions, rates, units, and listed event dates; they do not provide patient-level harm severity, clinical outcomes, location, organism data, or root-cause findings.\n\nFor SEP-B1, the numerator was 61 and the denominator was 694, with 39 exclusions. The reported rate was 9.31 percent. The listed event dates for this measure were 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13. Based on the measure name, the record describes compliance with completion of a sepsis bundle within 3 hours, but the source record does not specify which bundle elements were completed or missed.\n\nFor CLABSI-01, the numerator was 107 and the denominator was 1242, with 66 exclusions. The reported rate was 90.99 per 1,000 line-days. The listed event dates for this measure were 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03. The record identifies this measure as the central line-associated bloodstream infection rate, but it does not provide additional case details, attribution details, unit-level stratification, or microbiology findings.\n\nIn summary, the 2026-Q2 source records document a SEP-B1 rate of 9.31 percent and a CLABSI-01 rate of 90.99 per 1,000 line-days, with the associated numerators, denominators, exclusions, and event dates listed above. The available reference list includes infection control dashboard literature [F16], but the adverse event counts and rates in this narrative are drawn only from the structured source records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "d823a71d2cb5e22e71cbcbbd443b77b25f3af18275d1cc5f9e883e763efefa87",
+  "latency_ms": 12135,
+  "tokens_in": 553,
+  "tokens_out": 947,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:26:26"
+ }
+}

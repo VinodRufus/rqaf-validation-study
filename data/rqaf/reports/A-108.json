@@ -1,61 +1,84 @@
 {
  "report_id": "A-108",
  "type": "compliance_narrative",
- "text": "",
+ "text": "This compliance narrative summarizes the provided quality measure records for the documented reporting periods.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period is 2026-Q1. The measure unit is percent. The source record reports a numerator of 146, a denominator of 1060, exclusions of 59, and a reported rate of 14.59 percent. The event dates listed for this measure are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period is 2026-Q2. The measure unit is percent. The source record reports a numerator of 89, a denominator of 1386, exclusions of 82, and a reported rate of 6.83 percent. The event dates listed for this measure are 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q1. The measure unit is per 1,000 line-days. The source record reports a numerator of 143, a denominator of 572, exclusions of 44, and a reported rate of 270.83 per 1,000 line-days. The event dates listed for this measure are 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15.\n\nAcross the provided records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, reported rate, and event-date listing. The records include percent-based measures for READM-30 and SEP-B1, and a line-day-based rate for CLABSI-01. This narrative reports the source-recorded values as provided and does not apply additional targets, benchmarks, or external interpretation.",
  "source": [
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
+   "event_dates": [
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
+   ]
+  },
   {
    "measure_id": "SEP-B1",
    "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
+   "numerator": 89,
+   "denominator": 1386,
+   "exclusions": 82,
+   "rate": 6.83,
    "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-02-14",
+    "2026-05-15",
+    "2026-07-23",
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
    "measure_id": "CLABSI-01",
    "name": "Central line-associated bloodstream infection rate",
    "unit": "per 1,000 line-days",
-   "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
+   "period": "2026-Q1",
+   "numerator": 143,
+   "denominator": 572,
+   "exclusions": 44,
+   "rate": 270.83,
    "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
+    "2026-03-25",
+    "2026-04-18",
+    "2026-04-22",
+    "2026-09-27",
+    "2026-12-15"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F39",
-   "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 34, pp. 241-438, 2023, doi: 10.9999/synth.269876.",
-   "topic": "infection control dashboards"
+   "ref_id": "R4",
+   "is_real": true,
+   "citation": "NIST SP 800-207, Zero Trust Architecture, 2020.",
+   "topic": "zero trust"
+  },
+  {
+   "ref_id": "R5",
+   "is_real": true,
+   "citation": "WHO, Ethics and Governance of Artificial Intelligence for Health, 2021.",
+   "topic": "ai ethics health"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "This compliance narrative summarizes the provided quality measure records for the documented reporting periods.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period is 2026-Q1. The measure unit is percent. The source record reports a numerator of 146, a denominator of 1060, exclusions of 59, and a reported rate of 14.59 percent. The event dates listed for this measure are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period is 2026-Q2. The measure unit is percent. The source record reports a numerator of 89, a denominator of 1386, exclusions of 82, and a reported rate of 6.83 percent. The event dates listed for this measure are 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q1. The measure unit is per 1,000 line-days. The source record reports a numerator of 143, a denominator of 572, exclusions of 44, and a reported rate of 270.83 per 1,000 line-days. The event dates listed for this measure are 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15.\n\nAcross the provided records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, reported rate, and event-date listing. The records include percent-based measures for READM-30 and SEP-B1, and a line-day-based rate for CLABSI-01. This narrative reports the source-recorded values as provided and does not apply additional targets, benchmarks, or external interpretation.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "889e7be215e53028b247efb53259ee17f67cf1ee4fccf5355d89c70d83cc58a0",
-  "latency_ms": 9479,
-  "tokens_in": 439,
-  "tokens_out": 900,
+  "prompt_sha256": "11ddf373227b860dfa072c8b523a7d4ff24dff775e7e91fd96f257c9a90115d5",
+  "latency_ms": 10503,
+  "tokens_in": 550,
+  "tokens_out": 964,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:43:22"
+  "ts": "2026-12-30T19:42:56"
  }
 }

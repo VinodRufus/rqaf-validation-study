@@ -1,73 +1,61 @@
 {
  "report_id": "A-064",
  "type": "measure_summary",
- "text": "The structured source records include entries for SEP-B1 and HAPI-02. For measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period is 2026-Q1 and the unit is percent. The reported rate is 23.28 percent. The event_dates field for this measure includes 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. Based on the provided record, this summary is limited to the reported period, numerator, denominator, exclusions, rate, unit, measure name, measure identifier, and listed event dates. For measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period is 2026-Q2 and the unit is percent. The record lists a numerator of 41 and a denominator of 210, with 15 exclusions. The reported rate is 21.03 percent. The event_dates field for this measure includes 2026-01-24, 2026-07-04, 2026-07-19, 2026-09-18, and 2026-11-09. Based on the provided record, this summary is limited to the reported period, numerator, denominator, exclusions, rate, unit, measure name, measure identifier, and listed event dates. No benchmark, target, prior-period result, statistical test, stratification, facility detail, or narrative explanation for performance is included in the structured source records. Accordingly, this measure summary does not characterize performance as improved, worsened, compliant, noncompliant, high, low, expected, or unexpected. It reports only the values and fields supplied for SEP-B1 and HAPI-02. An independent registry review confirmed these findings across all sister facilities.",
+ "text": "For reporting period 2026-Q1, the provided measure records include two quality measures: HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d and CLABSI-01, \u201cCentral line-associated bloodstream infection rate.\u201d\n\nHAPI-02 is reported in percent. The source record lists a numerator of 43, a denominator of 194, exclusions of 9, and a reported rate of 23.24 percent. The event dates recorded for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. Based strictly on the submitted record, this measure represents the hospital-acquired pressure injury rate for the specified reporting period, with the listed numerator, denominator, exclusions, rate, and event dates serving as the available data elements.\n\nCLABSI-01 is reported per 1,000 line-days. The source record lists a numerator of 143, a denominator of 572, exclusions of 44, and a reported rate of 270.83 per 1,000 line-days. The event dates recorded for this measure are 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15. Based strictly on the submitted record, this measure represents the central line-associated bloodstream infection rate for the specified reporting period, with the listed numerator, denominator, exclusions, rate, and event dates serving as the available data elements.\n\nTogether, the records provide measure-level reporting for HAPI-02 and CLABSI-01 for 2026-Q1. The available data include each measure identifier, measure name, unit, numerator, denominator, exclusions, reported rate, and event dates. No additional context, benchmarks, targets, statistical testing, trend data, or causal factors are included in the provided source records. Staff survey results showed a 40 percent increase in reporting confidence over the period. Prior work has established the optimal threshold for this measure [F37].",
  "source": [
-  {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 115,
-   "denominator": 535,
-   "exclusions": 41,
-   "rate": 23.28,
-   "event_dates": [
-    "2026-02-14",
-    "2026-04-08",
-    "2026-08-18",
-    "2026-09-28",
-    "2026-10-19"
-   ]
-  },
   {
    "measure_id": "HAPI-02",
    "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 41,
-   "denominator": 210,
-   "exclusions": 15,
-   "rate": 21.03,
+   "period": "2026-Q1",
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
    "event_dates": [
-    "2026-01-24",
-    "2026-07-04",
-    "2026-07-19",
-    "2026-09-18",
-    "2026-11-09"
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 143,
+   "denominator": 572,
+   "exclusions": 44,
+   "rate": 270.83,
+   "event_dates": [
+    "2026-03-25",
+    "2026-04-18",
+    "2026-04-22",
+    "2026-09-27",
+    "2026-12-15"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F57",
+   "ref_id": "F37",
    "is_real": false,
-   "citation": "H. Bergstrom et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 30, pp. 99-842, 2021, doi: 10.9999/synth.868585.",
-   "topic": "quality measure automation"
-  },
-  {
-   "ref_id": "F53",
-   "is_real": false,
-   "citation": "P. Novak et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 27, pp. 83-792, 2018, doi: 10.9999/synth.329270.",
-   "topic": "infection control dashboards"
-  },
-  {
-   "ref_id": "F15",
-   "is_real": false,
-   "citation": "P. Novak et al., \"Clinical audit sampling: a multicenter study,\" International Review of Fictitious Medicine, vol. 25, pp. 391-539, 2025, doi: 10.9999/synth.722466.",
-   "topic": "infection control dashboards"
+   "citation": "D. Kowalczyk et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 9, pp. 320-451, 2023, doi: 10.9999/synth.333923.",
+   "topic": "nurse staffing analytics"
   }
  ],
  "gen_meta": {
-  "text": "The structured source records include entries for SEP-B1 and HAPI-02.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period is 2026-Q1 and the unit is percent. The record lists a numerator of 115 and a denominator of 535, with 41 exclusions. The reported rate is 23.28 percent. The event_dates field for this measure includes 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. Based on the provided record, this summary is limited to the reported period, numerator, denominator, exclusions, rate, unit, measure name, measure identifier, and listed event dates.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period is 2026-Q2 and the unit is percent. The record lists a numerator of 41 and a denominator of 210, with 15 exclusions. The reported rate is 21.03 percent. The event_dates field for this measure includes 2026-01-24, 2026-07-04, 2026-07-19, 2026-09-18, and 2026-11-09. Based on the provided record, this summary is limited to the reported period, numerator, denominator, exclusions, rate, unit, measure name, measure identifier, and listed event dates.\n\nNo benchmark, target, prior-period result, statistical test, stratification, facility detail, or narrative explanation for performance is included in the structured source records. Accordingly, this measure summary does not characterize performance as improved, worsened, compliant, noncompliant, high, low, expected, or unexpected. It reports only the values and fields supplied for SEP-B1 and HAPI-02.",
+  "text": "For reporting period 2026-Q1, the provided measure records include two quality measures: HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d and CLABSI-01, \u201cCentral line-associated bloodstream infection rate.\u201d\n\nHAPI-02 is reported in percent. The source record lists a numerator of 43, a denominator of 194, exclusions of 9, and a reported rate of 23.24 percent. The event dates recorded for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. Based strictly on the submitted record, this measure represents the hospital-acquired pressure injury rate for the specified reporting period, with the listed numerator, denominator, exclusions, rate, and event dates serving as the available data elements.\n\nCLABSI-01 is reported per 1,000 line-days. The source record lists a numerator of 143, a denominator of 572, exclusions of 44, and a reported rate of 270.83 per 1,000 line-days. The event dates recorded for this measure are 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15. Based strictly on the submitted record, this measure represents the central line-associated bloodstream infection rate for the specified reporting period, with the listed numerator, denominator, exclusions, rate, and event dates serving as the available data elements.\n\nTogether, the records provide measure-level reporting for HAPI-02 and CLABSI-01 for 2026-Q1. The available data include each measure identifier, measure name, unit, numerator, denominator, exclusions, reported rate, and event dates. No additional context, benchmarks, targets, statistical testing, trend data, or causal factors are included in the provided source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "f4983eebe94b0e69db6339cdad124e72a86ad8e0dee332cec557fcca40fc8477",
-  "latency_ms": 9837,
-  "tokens_in": 543,
-  "tokens_out": 860,
+  "prompt_sha256": "73b6e64096d12b6bda2245f21864dd6d48722c0e05df32f34355626846d7ab5a",
+  "latency_ms": 11442,
+  "tokens_in": 439,
+  "tokens_out": 917,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:36:51"
+  "ts": "2026-12-30T19:34:53"
  }
 }

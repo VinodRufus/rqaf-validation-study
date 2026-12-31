@@ -1,67 +1,73 @@
 {
  "report_id": "A-063",
  "type": "compliance_narrative",
- "text": "",
+ "text": "The structured quality records identify hospital-acquired pressure injury and central line-associated bloodstream infection reporting for the specified periods.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period is 2026-Q1. The record reports a numerator of 43, a denominator of 194, and exclusions of 9. The reported rate is 23.24 percent. Event dates listed for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. These fields provide the documented measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event-date entries for HAPI-02.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q2. The record reports a numerator of 28, a denominator of 397, and exclusions of 21. The reported rate is 74.47 per 1,000 line-days. Event dates listed for this measure are 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. These fields provide the documented measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event-date entries for CLABSI-01.\n\nBased only on the supplied records, the compliance narrative is limited to the submitted measure data and does not include external benchmarks, performance thresholds, causal findings, or corrective-action outcomes. The reported rates, numerators, denominators, exclusions, units, periods, and event dates are presented as recorded in the source data. No additional calculation, comparison, or interpretation is applied beyond the structured values provided.",
  "source": [
-  {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
-   "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
-   "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
-   ]
-  },
   {
    "measure_id": "HAPI-02",
    "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
+   "event_dates": [
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "R6",
-   "is_real": true,
-   "citation": "NIST CSWP 29, The NIST Cybersecurity Framework (CSF) 2.0, 2024.",
-   "topic": "cybersecurity framework"
+   "ref_id": "F1",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 9, pp. 370-757, 2019, doi: 10.9999/synth.187547.",
+   "topic": "sepsis surveillance"
   },
   {
-   "ref_id": "F25",
+   "ref_id": "F59",
    "is_real": false,
-   "citation": "R. Deshmukh et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 21, pp. 260-846, 2022, doi: 10.9999/synth.235367.",
-   "topic": "clinical audit sampling"
+   "citation": "P. Novak et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 21, pp. 255-489, 2019, doi: 10.9999/synth.210393.",
+   "topic": "quality measure automation"
+  },
+  {
+   "ref_id": "F51",
+   "is_real": false,
+   "citation": "A. Marchetti et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 8, pp. 10-868, 2021, doi: 10.9999/synth.977685.",
+   "topic": "quality measure automation"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "The structured quality records identify hospital-acquired pressure injury and central line-associated bloodstream infection reporting for the specified periods.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period is 2026-Q1. The record reports a numerator of 43, a denominator of 194, and exclusions of 9. The reported rate is 23.24 percent. Event dates listed for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. These fields provide the documented measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event-date entries for HAPI-02.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q2. The record reports a numerator of 28, a denominator of 397, and exclusions of 21. The reported rate is 74.47 per 1,000 line-days. Event dates listed for this measure are 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. These fields provide the documented measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event-date entries for CLABSI-01.\n\nBased only on the supplied records, the compliance narrative is limited to the submitted measure data and does not include external benchmarks, performance thresholds, causal findings, or corrective-action outcomes. The reported rates, numerators, denominators, exclusions, units, periods, and event dates are presented as recorded in the source data. No additional calculation, comparison, or interpretation is applied beyond the structured values provided.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "987f5cc12d15054fbe940159155d1e25023b39988fa43237ac452dd440f222d9",
-  "latency_ms": 8997,
-  "tokens_in": 469,
-  "tokens_out": 900,
+  "prompt_sha256": "c0a294e2f29a10ead21d3bb70b96ca104c117556ca071acb950ce3cb40b869cb",
+  "latency_ms": 11685,
+  "tokens_in": 549,
+  "tokens_out": 906,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:36:41"
+  "ts": "2026-12-30T19:34:41"
  }
 }

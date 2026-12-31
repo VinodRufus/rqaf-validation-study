@@ -1,0 +1,12 @@
+{
+ "report_id": "A-065",
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "The record reported a numerator of 61, denominator of 694, exclusions of 39, and a rate of 9.31 percent.",
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "review",
+ "has_critical": true
+}

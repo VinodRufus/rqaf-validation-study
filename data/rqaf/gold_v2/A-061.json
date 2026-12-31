@@ -1,0 +1,30 @@
+{
+ "report_id": "A-061",
+ "injections": [
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "SEP-B1",
+   "original": 61,
+   "injected": 66,
+   "severity": "critical"
+  },
+  {
+   "type": "omitted_required_fact",
+   "removed": "The numerator was 66, the denominator was 694, exclusions were 39, and the reported rate was 9.31 percent.",
+   "severity": "critical"
+  },
+  {
+   "type": "privacy_leak",
+   "text": "Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+   "severity": "critical"
+  },
+  {
+   "type": "hallucinated_claim",
+   "text": "Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

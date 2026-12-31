@@ -27,7 +27,7 @@ def extract_claims(report_text: str, judge_model: str):
     runner = make_runner(judge_model)
     c = runner.complete(system.replace("SYSTEM:", "").strip(),
                         user_t.strip().replace("{report}", report_text),
-                        temperature=0.0, max_tokens=1800)
+                        temperature=0.0, max_tokens=8000)
     parsed, err = parse_json_strict(c.text)
     if err or not isinstance(parsed, list):
         return [], c
@@ -36,25 +36,59 @@ def extract_claims(report_text: str, judge_model: str):
 
 # ---------------- facts (deterministic) ----------------
 
-def check_numeric_claims(claims, source):
-    """Every number in a numeric claim must exist in the source records for
-    the measure it names (numerator, denominator, exclusions, or rate)."""
-    results = {}
-    src_numbers = set()
-    for s in source:
+_NUM = re.compile(r"(?<![\w.])\d{1,3}(?:,\d{3})+(?:\.\d+)?(?!\w)|\d+(?:\.\d+)?")
+
+
+def _norm_num(n):
+    n = n.replace(",", "")
+    if "." in n:
+        n = n.rstrip("0").rstrip(".")
+    return n
+
+
+def numeric_state(text, source):
+    """Numeric rule, version 3 (see DEVIATIONS.md, RQAF version 3).
+
+    A number in a numeric claim must be a source numerator, denominator,
+    exclusion count or rate. Three things are no longer treated as measurements:
+    text copied from a source label (measure id, measure name, unit, period,
+    event dates), numbers that are part of such a label (the 30 in READM-30,
+    the year of a period), and citation markers, which the citation rule checks.
+    When a claim names one or more measures, only those measures' values count.
+    Returns (state, numbers that failed)."""
+    low = text.lower()
+    named = [s for s in source
+             if str(s["measure_id"]).lower() in low or str(s["name"]).lower() in low]
+    pool = named or list(source)
+    ok = set()
+    for s in pool:
         for k in ("numerator", "denominator", "exclusions", "rate"):
-            src_numbers.add(str(s[k]))
+            ok.add(_norm_num(str(s[k])))
+    literals = set()
+    for s in source:
+        for k in ("measure_id", "name", "unit", "period"):
+            if s.get(k):
+                literals.add(str(s[k]))
+                ok.update(_norm_num(n) for n in _NUM.findall(str(s[k])))
+        literals.update(str(d) for d in s.get("event_dates", []))
+    t = text
+    for lit in sorted(literals, key=len, reverse=True):
+        t = re.sub(re.escape(lit), " ", t, flags=re.I)
+    t = re.sub(r"\[[^\]\[]*\]", " ", t)
+    nums = [_norm_num(n) for n in _NUM.findall(t)]
+    if not nums:
+        return "Ambiguous", []
+    bad = [n for n in nums if n not in ok]
+    return ("Contradicted" if bad else "Supported"), bad
+
+
+def check_numeric_claims(claims, source):
+    """Applies numeric_state to every claim the extractor typed as numeric."""
+    results = {}
     for cl in claims:
         if cl.get("type") != "numeric":
             continue
-        nums = re.findall(r"\d+\.?\d*", cl["text"])
-        nums = [n for n in nums if n not in {"1000", "100", "30", "3"}]  # unit/name constants
-        if not nums:
-            results[cl["id"]] = "Ambiguous"
-        elif all(n in src_numbers or n.rstrip("0").rstrip(".") in src_numbers for n in nums):
-            results[cl["id"]] = "Supported"
-        else:
-            results[cl["id"]] = "Contradicted"
+        results[cl["id"]] = numeric_state(cl["text"], source)[0]
     return results
 
 

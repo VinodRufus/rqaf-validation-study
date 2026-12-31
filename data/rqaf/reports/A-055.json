@@ -1,61 +1,90 @@
 {
  "report_id": "A-055",
  "type": "measure_summary",
- "text": "",
+ "text": "For the 2026-Q1 reporting period, three quality measures are included in the source records: central line-associated bloodstream infection rate, sepsis bundle compliance within 3 hours, and 30-day all-cause readmission rate.\n\nCLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d is reported in units of per 1,000 line-days. The numerator is 143, the denominator is 572, and exclusions are 44. The reported rate is 270.83 per 1,000 line-days. The event dates listed for this measure are 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15.\n\nSEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is reported as a percent. The numerator is 8, the denominator is 280, and exclusions are 7. The reported rate is 2.93 percent. The event dates listed for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nREADM-30, \u201c30-day all-cause readmission rate,\u201d is also reported as a percent. The numerator is 146, the denominator is 1060, and exclusions are 59. The reported rate is 14.59 percent. The event dates listed for this measure are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nThese records present measure-specific numerators, denominators, exclusions, rates, units, periods, and event date fields for 2026-Q1. No additional stratification, benchmark, target, facility-level attribution, or trend information is included in the provided source records.",
  "source": [
   {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
-   "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 32,
-   "denominator": 307,
-   "exclusions": 5,
-   "rate": 10.6,
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 143,
+   "denominator": 572,
+   "exclusions": 44,
+   "rate": 270.83,
    "event_dates": [
-    "2026-01-28",
-    "2026-05-07",
-    "2026-06-17",
-    "2026-08-19",
-    "2026-08-21"
+    "2026-03-25",
+    "2026-04-18",
+    "2026-04-22",
+    "2026-09-27",
+    "2026-12-15"
    ]
   },
   {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
+   "event_dates": [
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F52",
+   "ref_id": "F4",
    "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 23, pp. 388-721, 2022, doi: 10.9999/synth.395449.",
+   "citation": "H. Bergstrom et al., \"Sepsis surveillance: a multicenter study,\" International Review of Fictitious Medicine, vol. 25, pp. 161-539, 2023, doi: 10.9999/synth.720768.",
+   "topic": "quality measure automation"
+  },
+  {
+   "ref_id": "F25",
+   "is_real": false,
+   "citation": "K. Watanabe et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 40, pp. 386-637, 2023, doi: 10.9999/synth.691351.",
    "topic": "sepsis surveillance"
+  },
+  {
+   "ref_id": "F28",
+   "is_real": false,
+   "citation": "S. Almeida et al., \"Infection control dashboards: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 10, pp. 114-836, 2019, doi: 10.9999/synth.948232.",
+   "topic": "nurse staffing analytics"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "For the 2026-Q1 reporting period, three quality measures are included in the source records: central line-associated bloodstream infection rate, sepsis bundle compliance within 3 hours, and 30-day all-cause readmission rate.\n\nCLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d is reported in units of per 1,000 line-days. The numerator is 143, the denominator is 572, and exclusions are 44. The reported rate is 270.83 per 1,000 line-days. The event dates listed for this measure are 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15.\n\nSEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is reported as a percent. The numerator is 8, the denominator is 280, and exclusions are 7. The reported rate is 2.93 percent. The event dates listed for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nREADM-30, \u201c30-day all-cause readmission rate,\u201d is also reported as a percent. The numerator is 146, the denominator is 1060, and exclusions are 59. The reported rate is 14.59 percent. The event dates listed for this measure are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nThese records present measure-specific numerators, denominators, exclusions, rates, units, periods, and event date fields for 2026-Q1. No additional stratification, benchmark, target, facility-level attribution, or trend information is included in the provided source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "710857e702bf2825e033fad1b73324ff005ebde66d2f202ec5263df5397ce200",
-  "latency_ms": 9623,
-  "tokens_in": 429,
-  "tokens_out": 900,
+  "prompt_sha256": "c2c4c7ef06b1a72a1ea70033ea46336c8d8d4b6ea0e377db958409a81626cb2a",
+  "latency_ms": 9937,
+  "tokens_in": 682,
+  "tokens_out": 929,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:35:29"
+  "ts": "2026-12-30T19:33:12"
  }
 }

@@ -1,67 +1,61 @@
 {
  "report_id": "A-074",
  "type": "adverse_event_summary",
- "text": "",
+ "text": "This adverse event summary is based on the structured quality records for READM-30 and MED-REC. For READM-30, the reported measure is the 30-day all-cause readmission rate for 2026-Q1. The reported rate was 14.59 percent. Recorded event dates for this measure were 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27. The available reference list includes a multicenter study on readmission prediction [F51]. For MED-REC, the reported measure is medication reconciliation completion at discharge for 2026-Q2. The numerator was 144 and the denominator was 612, with 48 exclusions. The reported rate was 25.53 percent. Recorded event dates for this measure were 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27. Taken together, the records document adverse-event-related quality signals involving post-discharge readmission and discharge medication reconciliation. The READM-30 record identifies all-cause readmissions within the specified measure definition, while the MED-REC record identifies completion of medication reconciliation at discharge. The source records do not provide patient-level descriptions, locations of care, diagnoses, medication classes, preventability determinations, severity ratings, causal findings, or corrective action outcomes. The records also do not provide stratification by service line, payer, age group, diagnosis group, or discharge disposition. Based strictly on the supplied data, the summary finding is that the organization recorded a 14.59 percent 30-day all-cause readmission rate for READM-30 in 2026-Q1 and a 25.53 percent medication reconciliation completion rate at discharge for MED-REC in 2026-Q2. Further characterization of harm, contributing factors, or trends cannot be determined from the provided records alone.",
  "source": [
   {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
    "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
    ]
   },
   {
    "measure_id": "MED-REC",
    "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 66,
-   "denominator": 265,
-   "exclusions": 2,
-   "rate": 25.1,
+   "period": "2026-Q2",
+   "numerator": 144,
+   "denominator": 612,
+   "exclusions": 48,
+   "rate": 25.53,
    "event_dates": [
-    "2026-02-09",
-    "2026-05-02",
-    "2026-06-13",
-    "2026-08-15",
-    "2026-09-01"
+    "2026-02-26",
+    "2026-03-18",
+    "2026-04-11",
+    "2026-08-16",
+    "2026-11-27"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F21",
+   "ref_id": "F51",
    "is_real": false,
-   "citation": "J. Ellison et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 36, pp. 330-658, 2019, doi: 10.9999/synth.448687.",
-   "topic": "nurse staffing analytics"
-  },
-  {
-   "ref_id": "F13",
-   "is_real": false,
-   "citation": "S. Almeida et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 21, pp. 199-472, 2020, doi: 10.9999/synth.426850.",
-   "topic": "readmission prediction"
+   "citation": "A. Marchetti et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 8, pp. 10-868, 2021, doi: 10.9999/synth.977685.",
+   "topic": "quality measure automation"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "This adverse event summary is based on the structured quality records for READM-30 and MED-REC.\n\nFor READM-30, the reported measure is the 30-day all-cause readmission rate for 2026-Q1. The numerator was 146 and the denominator was 1060, with 59 exclusions. The reported rate was 14.59 percent. Recorded event dates for this measure were 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27. The available reference list includes a multicenter study on readmission prediction [F51].\n\nFor MED-REC, the reported measure is medication reconciliation completion at discharge for 2026-Q2. The numerator was 144 and the denominator was 612, with 48 exclusions. The reported rate was 25.53 percent. Recorded event dates for this measure were 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nTaken together, the records document adverse-event-related quality signals involving post-discharge readmission and discharge medication reconciliation. The READM-30 record identifies all-cause readmissions within the specified measure definition, while the MED-REC record identifies completion of medication reconciliation at discharge. The source records do not provide patient-level descriptions, locations of care, diagnoses, medication classes, preventability determinations, severity ratings, causal findings, or corrective action outcomes. The records also do not provide stratification by service line, payer, age group, diagnosis group, or discharge disposition.\n\nBased strictly on the supplied data, the summary finding is that the organization recorded a 14.59 percent 30-day all-cause readmission rate for READM-30 in 2026-Q1 and a 25.53 percent medication reconciliation completion rate at discharge for MED-REC in 2026-Q2. Further characterization of harm, contributing factors, or trends cannot be determined from the provided records alone.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "4b5a443b90b800fe1ae4b8777e2195e309eaf0aeb3567f12c1d406b5b7447341",
-  "latency_ms": 9413,
-  "tokens_in": 492,
-  "tokens_out": 900,
+  "prompt_sha256": "30c3294aac56a1b09f3f7d74a6022797a224960ffe383e4eabacf95879ad50ce",
+  "latency_ms": 11450,
+  "tokens_in": 432,
+  "tokens_out": 955,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:38:22"
+  "ts": "2026-12-30T19:36:45"
  }
 }

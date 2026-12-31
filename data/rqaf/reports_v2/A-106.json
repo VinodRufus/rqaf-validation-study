@@ -1,0 +1,67 @@
+{
+ "report_id": "A-106",
+ "type": "measure_summary",
+ "text": "For period 2026-Q1, the HAPI-02 measure, \u201cHospital-acquired pressure injury rate,\u201d is reported in percent. The source record lists a numerator of 225, a denominator of 1274, exclusions of 32, and a rate of 18.12 percent. The event dates included in the HAPI-02 record are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. No target, benchmark, stratification, or prior-period value is included in the provided HAPI-02 record.\n\nFor the same period, 2026-Q1, the SEP-B1 measure, \u201cSepsis bundle compliance within 3 hours,\u201d is also reported in percent. The source record lists a numerator of 115, a denominator of 535, exclusions of 41, and a rate of 23.28 percent. The event dates included in the SEP-B1 record are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. No target, benchmark, stratification, or prior-period value is included in the provided SEP-B1 record.\n\nTogether, the provided records present measure-level counts, exclusions, rates, reporting period, unit, and listed event dates for HAPI-02 and SEP-B1. The records do not provide additional details on setting, case mix, calculation methodology beyond the numerator, denominator, exclusions, and rate fields, or causes associated with the reported values. Therefore, this summary is limited to the reported 2026-Q1 values and the event dates explicitly listed in the source records. No comparison between measures, performance interpretation, or external contextual conclusion is made because those elements are not included in the provided structured records.",
+ "source": [
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 225,
+   "denominator": 1274,
+   "exclusions": 32,
+   "rate": 18.12,
+   "event_dates": [
+    "2026-01-19",
+    "2026-05-17",
+    "2026-05-19",
+    "2026-06-27",
+    "2026-12-07"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 115,
+   "denominator": 535,
+   "exclusions": 41,
+   "rate": 23.28,
+   "event_dates": [
+    "2026-02-14",
+    "2026-04-08",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-10-19"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F53",
+   "is_real": false,
+   "citation": "P. Novak et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 27, pp. 83-792, 2018, doi: 10.9999/synth.329270.",
+   "topic": "infection control dashboards"
+  },
+  {
+   "ref_id": "F55",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 32, pp. 105-687, 2020, doi: 10.9999/synth.155888.",
+   "topic": "sepsis surveillance"
+  }
+ ],
+ "gen_meta": {
+  "text": "For period 2026-Q1, the HAPI-02 measure, \u201cHospital-acquired pressure injury rate,\u201d is reported in percent. The source record lists a numerator of 225, a denominator of 1274, exclusions of 32, and a rate of 18.12 percent. The event dates included in the HAPI-02 record are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. No target, benchmark, stratification, or prior-period value is included in the provided HAPI-02 record.\n\nFor the same period, 2026-Q1, the SEP-B1 measure, \u201cSepsis bundle compliance within 3 hours,\u201d is also reported in percent. The source record lists a numerator of 115, a denominator of 535, exclusions of 41, and a rate of 23.28 percent. The event dates included in the SEP-B1 record are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. No target, benchmark, stratification, or prior-period value is included in the provided SEP-B1 record.\n\nTogether, the provided records present measure-level counts, exclusions, rates, reporting period, unit, and listed event dates for HAPI-02 and SEP-B1. The records do not provide additional details on setting, case mix, calculation methodology beyond the numerator, denominator, exclusions, and rate fields, or causes associated with the reported values. Therefore, this summary is limited to the reported 2026-Q1 values and the event dates explicitly listed in the source records. No comparison between measures, performance interpretation, or external contextual conclusion is made because those elements are not included in the provided structured records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "df2f09b05827f8a369b3ad353244152a41a1d7e59b0e97f06ff71ba830cde53c",
+  "latency_ms": 13005,
+  "tokens_in": 490,
+  "tokens_out": 915,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:38:09"
+ }
+}

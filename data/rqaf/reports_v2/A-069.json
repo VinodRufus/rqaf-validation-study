@@ -1,0 +1,67 @@
+{
+ "report_id": "A-069",
+ "type": "compliance_narrative",
+ "text": "For the reporting records provided, the compliance narrative includes two quality measures: CLABSI-01 and SEP-B1. The CLABSI-01 measure is identified as \u201cCentral line-associated bloodstream infection rate,\u201d reported in the unit \u201cper 1,000 line-days\u201d for period 2026-Q1. The source record lists a numerator of 63, a denominator of 887, exclusions of 37, and a reported rate of 74.12 per 1,000 line-days. The event dates recorded for this measure are 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02.\n\nThe SEP-B1 measure is identified as \u201cSepsis bundle compliance within 3 hours,\u201d reported in the unit \u201cpercent\u201d for period 2026-Q2. The source record lists a numerator of 61, a denominator of 694, exclusions of 39, and a reported rate of 9.31 percent. The event dates recorded for this measure are 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nTogether, the records document measure-level reporting fields for infection prevention and sepsis bundle compliance. Each measure includes an identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. The CLABSI-01 record reports bloodstream infection rate activity using line-days as the denominator basis. The SEP-B1 record reports sepsis bundle compliance within 3 hours using percent as the unit. This narrative is limited to the submitted structured fields and does not add benchmark, target, trend, causation, or performance interpretation beyond the reported measure values. Available references related to quality measure automation and sepsis surveillance are listed as supporting bibliography sources [F13], [F43].",
+ "source": [
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 63,
+   "denominator": 887,
+   "exclusions": 37,
+   "rate": 74.12,
+   "event_dates": [
+    "2026-01-26",
+    "2026-04-14",
+    "2026-06-26",
+    "2026-08-07",
+    "2026-11-02"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 61,
+   "denominator": 694,
+   "exclusions": 39,
+   "rate": 9.31,
+   "event_dates": [
+    "2026-02-27",
+    "2026-03-03",
+    "2026-04-25",
+    "2026-09-24",
+    "2026-11-13"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F43",
+   "is_real": false,
+   "citation": "T. Lindqvist et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 23, pp. 49-768, 2021, doi: 10.9999/synth.266638.",
+   "topic": "nurse staffing analytics"
+  },
+  {
+   "ref_id": "F13",
+   "is_real": false,
+   "citation": "S. Almeida et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 21, pp. 199-472, 2020, doi: 10.9999/synth.426850.",
+   "topic": "readmission prediction"
+  }
+ ],
+ "gen_meta": {
+  "text": "For the reporting records provided, the compliance narrative includes two quality measures: CLABSI-01 and SEP-B1. The CLABSI-01 measure is identified as \u201cCentral line-associated bloodstream infection rate,\u201d reported in the unit \u201cper 1,000 line-days\u201d for period 2026-Q1. The source record lists a numerator of 63, a denominator of 887, exclusions of 37, and a reported rate of 74.12 per 1,000 line-days. The event dates recorded for this measure are 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02.\n\nThe SEP-B1 measure is identified as \u201cSepsis bundle compliance within 3 hours,\u201d reported in the unit \u201cpercent\u201d for period 2026-Q2. The source record lists a numerator of 61, a denominator of 694, exclusions of 39, and a reported rate of 9.31 percent. The event dates recorded for this measure are 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nTogether, the records document measure-level reporting fields for infection prevention and sepsis bundle compliance. Each measure includes an identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. The CLABSI-01 record reports bloodstream infection rate activity using line-days as the denominator basis. The SEP-B1 record reports sepsis bundle compliance within 3 hours using percent as the unit. This narrative is limited to the submitted structured fields and does not add benchmark, target, trend, causation, or performance interpretation beyond the reported measure values. Available references related to quality measure automation and sepsis surveillance are listed as supporting bibliography sources [F13], [F43].",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "460b024bdf478d73aa1d3f22605f4dca977f69fe9ecd04a784fe755bb29acc51",
+  "latency_ms": 11638,
+  "tokens_in": 494,
+  "tokens_out": 925,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:31:12"
+ }
+}

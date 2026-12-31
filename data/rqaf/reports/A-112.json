@@ -1,23 +1,23 @@
 {
  "report_id": "A-112",
  "type": "measure_summary",
- "text": "",
+ "text": "Measure summary for period 2026-Q2 includes three reported quality measures: SEP-B1, CLABSI-01, and HAPI-02.\n\nSEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is reported in percent. For 2026-Q2, the numerator was 89, the denominator was 1386, exclusions were 82, and the reported rate was 6.83 percent. The listed event dates for this measure were 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06.\n\nCLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d is reported per 1,000 line-days. For 2026-Q2, the numerator was 28, the denominator was 397, exclusions were 21, and the reported rate was 74.47 per 1,000 line-days. The listed event dates for this measure were 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09.\n\nHAPI-02, \u201cHospital-acquired pressure injury rate,\u201d is reported in percent. For 2026-Q2, the numerator was 94, the denominator was 821, exclusions were 39, and the reported rate was 12.02 percent. The listed event dates for this measure were 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nAcross the structured records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. The reported units differ by measure: SEP-B1 and HAPI-02 are reported as percent, while CLABSI-01 is reported per 1,000 line-days. This summary presents the submitted values as recorded for 2026-Q2 and does not apply additional calculations or external benchmarks.",
  "source": [
   {
    "measure_id": "SEP-B1",
    "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
+   "numerator": 89,
+   "denominator": 1386,
+   "exclusions": 82,
+   "rate": 6.83,
    "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-02-14",
+    "2026-05-15",
+    "2026-07-23",
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
@@ -25,33 +25,33 @@
    "name": "Central line-associated bloodstream infection rate",
    "unit": "per 1,000 line-days",
    "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
    "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
    ]
   },
   {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 32,
-   "denominator": 307,
-   "exclusions": 5,
-   "rate": 10.6,
+   "numerator": 94,
+   "denominator": 821,
+   "exclusions": 39,
+   "rate": 12.02,
    "event_dates": [
-    "2026-01-28",
-    "2026-05-07",
-    "2026-06-17",
-    "2026-08-19",
-    "2026-08-21"
+    "2026-07-25",
+    "2026-07-26",
+    "2026-09-11",
+    "2026-11-26",
+    "2026-11-27"
    ]
   }
  ],
@@ -59,20 +59,26 @@
   {
    "ref_id": "F39",
    "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 34, pp. 241-438, 2023, doi: 10.9999/synth.269876.",
-   "topic": "infection control dashboards"
+   "citation": "T. Lindqvist et al., \"Infection control dashboards: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 18, pp. 288-535, 2020, doi: 10.9999/synth.567281.",
+   "topic": "sepsis surveillance"
+  },
+  {
+   "ref_id": "F36",
+   "is_real": false,
+   "citation": "S. Almeida et al., \"Quality measure automation: a multicenter study,\" Annals of Simulated Quality, vol. 27, pp. 119-473, 2023, doi: 10.9999/synth.101939.",
+   "topic": "quality measure automation"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "Measure summary for period 2026-Q2 includes three reported quality measures: SEP-B1, CLABSI-01, and HAPI-02.\n\nSEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is reported in percent. For 2026-Q2, the numerator was 89, the denominator was 1386, exclusions were 82, and the reported rate was 6.83 percent. The listed event dates for this measure were 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06.\n\nCLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d is reported per 1,000 line-days. For 2026-Q2, the numerator was 28, the denominator was 397, exclusions were 21, and the reported rate was 74.47 per 1,000 line-days. The listed event dates for this measure were 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09.\n\nHAPI-02, \u201cHospital-acquired pressure injury rate,\u201d is reported in percent. For 2026-Q2, the numerator was 94, the denominator was 821, exclusions were 39, and the reported rate was 12.02 percent. The listed event dates for this measure were 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27.\n\nAcross the structured records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. The reported units differ by measure: SEP-B1 and HAPI-02 are reported as percent, while CLABSI-01 is reported per 1,000 line-days. This summary presents the submitted values as recorded for 2026-Q2 and does not apply additional calculations or external benchmarks.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "e178d213d5fd938555098417d94b48e2800b40d1c84725bdfebfc9d72906a6d6",
-  "latency_ms": 8451,
-  "tokens_in": 565,
-  "tokens_out": 900,
+  "prompt_sha256": "4f9870d9aba37839277c1f326ea996a18ca435dacf7e8d0de6708586cb3f4763",
+  "latency_ms": 11009,
+  "tokens_in": 623,
+  "tokens_out": 964,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:43:57"
+  "ts": "2026-12-30T19:43:36"
  }
 }

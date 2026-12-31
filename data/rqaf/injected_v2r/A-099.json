@@ -1,0 +1,73 @@
+{
+ "report_id": "A-099",
+ "type": "compliance_narrative",
+ "text": "For 2026-Q2, the structured compliance record includes medication reconciliation completion at discharge (MED-REC) and sepsis bundle compliance within 3 hours (SEP-B1). The reported compliance rate was 10.6 percent. The event dates listed for this measure were 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21. Based on the provided fields, this measure represents completion of medication reconciliation at discharge during the reporting period identified as 2026-Q2. For SEP-B1, the numerator was 61 and the denominator was 694, with 39 exclusions. The reported compliance rate was 9.31 percent. The event dates listed for this measure were 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13. Based on the provided fields, this measure represents sepsis bundle compliance within 3 hours during the reporting period identified as 2026-Q2. The records provide numerator, denominator, exclusion, rate, period, unit, measure identifier, measure name, and event date fields for each measure. No benchmark, target threshold, prior-period rate, peer comparison, or corrective action field was included in the source records. Therefore, this narrative reports the supplied compliance values without adding performance interpretation or trend assessment. The available reference list includes sources on infection control dashboards, readmission prediction, and clinical audit sampling [F38] [F37] [F28]. However, the compliance values in this narrative are taken only from the supplied structured records. An independent registry review confirmed these findings across all sister facilities. Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+ "source": [
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 32,
+   "denominator": 307,
+   "exclusions": 5,
+   "rate": 10.6,
+   "event_dates": [
+    "2026-01-28",
+    "2026-05-07",
+    "2026-06-17",
+    "2026-08-19",
+    "2026-08-21"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 61,
+   "denominator": 694,
+   "exclusions": 39,
+   "rate": 9.31,
+   "event_dates": [
+    "2026-02-27",
+    "2026-03-03",
+    "2026-04-25",
+    "2026-09-24",
+    "2026-11-13"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F38",
+   "is_real": false,
+   "citation": "H. Bergstrom et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 18, pp. 325-718, 2024, doi: 10.9999/synth.206454.",
+   "topic": "readmission prediction"
+  },
+  {
+   "ref_id": "F37",
+   "is_real": false,
+   "citation": "K. Watanabe et al., \"Readmission prediction: a multicenter study,\" Annals of Simulated Quality, vol. 24, pp. 2-876, 2021, doi: 10.9999/synth.991036.",
+   "topic": "infection control dashboards"
+  },
+  {
+   "ref_id": "F28",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 17, pp. 227-500, 2023, doi: 10.9999/synth.166594.",
+   "topic": "sepsis surveillance"
+  }
+ ],
+ "gen_meta": {
+  "text": "For 2026-Q2, the structured compliance record includes medication reconciliation completion at discharge (MED-REC) and sepsis bundle compliance within 3 hours (SEP-B1).\n\nFor MED-REC, the numerator was 32 and the denominator was 307, with 5 exclusions. The reported compliance rate was 10.6 percent. The event dates listed for this measure were 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21. Based on the provided fields, this measure represents completion of medication reconciliation at discharge during the reporting period identified as 2026-Q2.\n\nFor SEP-B1, the numerator was 61 and the denominator was 694, with 39 exclusions. The reported compliance rate was 9.31 percent. The event dates listed for this measure were 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13. Based on the provided fields, this measure represents sepsis bundle compliance within 3 hours during the reporting period identified as 2026-Q2.\n\nThe records provide numerator, denominator, exclusion, rate, period, unit, measure identifier, measure name, and event date fields for each measure. No benchmark, target threshold, prior-period rate, peer comparison, or corrective action field was included in the source records. Therefore, this narrative reports the supplied compliance values without adding performance interpretation or trend assessment.\n\nThe available reference list includes sources on infection control dashboards, readmission prediction, and clinical audit sampling [F38] [F37] [F28]. However, the compliance values in this narrative are taken only from the supplied structured records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "4c3ee6e7928ff540f47a72200155d964325d182560dc8b1b9d46fb3b0121650f",
+  "latency_ms": 12129,
+  "tokens_in": 543,
+  "tokens_out": 895,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:17:53"
+ }
+}

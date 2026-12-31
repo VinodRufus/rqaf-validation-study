@@ -1,0 +1,61 @@
+{
+ "report_id": "A-057",
+ "type": "compliance_narrative",
+ "text": "For the reporting period 2026-Q1, the source records document performance for measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d and measure HAPI-02, \u201cHospital-acquired pressure injury rate.\u201d The records provide numerators, denominators, exclusions, rates, units, reporting periods, and listed event dates for each measure. No target, benchmark, prior-period value, or compliance threshold is included in the source records; therefore, this narrative reports the documented results without assigning a pass/fail compliance determination or trend interpretation.\n\nFor MED-REC, the reported unit is percent. The numerator is 66, the denominator is 265, exclusions are 2, and the reported rate is 25.1 percent for 2026-Q1. The source record lists the following event dates for this measure: 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. Based on the provided record, the documented result for medication reconciliation completion at discharge is 25.1 percent for the reporting period.\n\nFor HAPI-02, the reported unit is percent. The numerator is 225, the denominator is 1274, exclusions are 32, and the reported rate is 18.12 percent for 2026-Q1. The source record lists the following event dates for this measure: 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. Based on the provided record, the documented hospital-acquired pressure injury rate is 18.12 percent for the reporting period.\n\nIn summary, the 2026-Q1 source records document MED-REC at 25.1 percent with 66 numerator cases, 265 denominator cases, and 2 exclusions, and HAPI-02 at 18.12 percent with 225 numerator cases, 1274 denominator cases, and 32 exclusions. No additional compliance conclusion is made because the records do not include a required performance standard or comparison value. Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+ "source": [
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 66,
+   "denominator": 265,
+   "exclusions": 2,
+   "rate": 25.1,
+   "event_dates": [
+    "2026-02-09",
+    "2026-05-02",
+    "2026-06-13",
+    "2026-08-15",
+    "2026-09-01"
+   ]
+  },
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 225,
+   "denominator": 1274,
+   "exclusions": 32,
+   "rate": 18.12,
+   "event_dates": [
+    "2026-01-19",
+    "2026-05-17",
+    "2026-05-19",
+    "2026-06-27",
+    "2026-12-07"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F59",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 37, pp. 152-671, 2019, doi: 10.9999/synth.553284.",
+   "topic": "nurse staffing analytics"
+  }
+ ],
+ "gen_meta": {
+  "text": "For the reporting period 2026-Q1, the source records document performance for measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d and measure HAPI-02, \u201cHospital-acquired pressure injury rate.\u201d The records provide numerators, denominators, exclusions, rates, units, reporting periods, and listed event dates for each measure. No target, benchmark, prior-period value, or compliance threshold is included in the source records; therefore, this narrative reports the documented results without assigning a pass/fail compliance determination or trend interpretation.\n\nFor MED-REC, the reported unit is percent. The numerator is 66, the denominator is 265, exclusions are 2, and the reported rate is 25.1 percent for 2026-Q1. The source record lists the following event dates for this measure: 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. Based on the provided record, the documented result for medication reconciliation completion at discharge is 25.1 percent for the reporting period.\n\nFor HAPI-02, the reported unit is percent. The numerator is 225, the denominator is 1274, exclusions are 32, and the reported rate is 18.12 percent for 2026-Q1. The source record lists the following event dates for this measure: 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. Based on the provided record, the documented hospital-acquired pressure injury rate is 18.12 percent for the reporting period.\n\nIn summary, the 2026-Q1 source records document MED-REC at 25.1 percent with 66 numerator cases, 265 denominator cases, and 2 exclusions, and HAPI-02 at 18.12 percent with 225 numerator cases, 1274 denominator cases, and 32 exclusions. No additional compliance conclusion is made because the records do not include a required performance standard or comparison value.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "bad623f152a0f20ba8901e84e60e9b1418d093f57483ad093b8343353896350e",
+  "latency_ms": 11365,
+  "tokens_in": 431,
+  "tokens_out": 963,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:09:40"
+ }
+}

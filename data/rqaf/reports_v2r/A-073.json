@@ -1,0 +1,78 @@
+{
+ "report_id": "A-073",
+ "type": "measure_summary",
+ "text": "For measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the structured records report rates in the unit \u201cper 1,000 line-days.\u201d In period 2026-Q1, the measure has a numerator of 63, denominator of 887, exclusions of 37, and a reported rate of 74.12 per 1,000 line-days. The event_dates field for this record lists 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02.\n\nFor the same CLABSI-01 measure in period 2026-Q2, the record shows a numerator of 107, denominator of 1242, exclusions of 66, and a reported rate of 90.99 per 1,000 line-days. The event_dates field for the 2026-Q2 record lists 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03. Based on the reported rates in the provided records, the 2026-Q2 CLABSI-01 rate is higher than the 2026-Q1 CLABSI-01 rate.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the structured record reports the unit as \u201cpercent.\u201d In period 2026-Q1, HAPI-02 has a numerator of 225, denominator of 1274, exclusions of 32, and a reported rate of 18.12 percent. The event_dates field for this record lists 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07.\n\nThe provided records therefore include CLABSI-01 data for 2026-Q1 and 2026-Q2, and HAPI-02 data for 2026-Q1. The reported measure results are 74.12 and 90.99 per 1,000 line-days for CLABSI-01, and 18.12 percent for HAPI-02.",
+ "source": [
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 107,
+   "denominator": 1242,
+   "exclusions": 66,
+   "rate": 90.99,
+   "event_dates": [
+    "2026-01-11",
+    "2026-04-01",
+    "2026-08-22",
+    "2026-10-02",
+    "2026-11-03"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 63,
+   "denominator": 887,
+   "exclusions": 37,
+   "rate": 74.12,
+   "event_dates": [
+    "2026-01-26",
+    "2026-04-14",
+    "2026-06-26",
+    "2026-08-07",
+    "2026-11-02"
+   ]
+  },
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 225,
+   "denominator": 1274,
+   "exclusions": 32,
+   "rate": 18.12,
+   "event_dates": [
+    "2026-01-19",
+    "2026-05-17",
+    "2026-05-19",
+    "2026-06-27",
+    "2026-12-07"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F52",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 23, pp. 388-721, 2022, doi: 10.9999/synth.395449.",
+   "topic": "sepsis surveillance"
+  }
+ ],
+ "gen_meta": {
+  "text": "For measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the structured records report rates in the unit \u201cper 1,000 line-days.\u201d In period 2026-Q1, the measure has a numerator of 63, denominator of 887, exclusions of 37, and a reported rate of 74.12 per 1,000 line-days. The event_dates field for this record lists 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02.\n\nFor the same CLABSI-01 measure in period 2026-Q2, the record shows a numerator of 107, denominator of 1242, exclusions of 66, and a reported rate of 90.99 per 1,000 line-days. The event_dates field for the 2026-Q2 record lists 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03. Based on the reported rates in the provided records, the 2026-Q2 CLABSI-01 rate is higher than the 2026-Q1 CLABSI-01 rate.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the structured record reports the unit as \u201cpercent.\u201d In period 2026-Q1, HAPI-02 has a numerator of 225, denominator of 1274, exclusions of 32, and a reported rate of 18.12 percent. The event_dates field for this record lists 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07.\n\nThe provided records therefore include CLABSI-01 data for 2026-Q1 and 2026-Q2, and HAPI-02 data for 2026-Q1. The reported measure results are 74.12 and 90.99 per 1,000 line-days for CLABSI-01, and 18.12 percent for HAPI-02.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "b49ab50718d7ac10b7e3488884c7e5963d280f73fa22b4891c767c90aeabbbff",
+  "latency_ms": 11364,
+  "tokens_in": 574,
+  "tokens_out": 977,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:12:46"
+ }
+}

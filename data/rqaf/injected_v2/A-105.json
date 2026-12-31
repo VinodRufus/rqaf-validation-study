@@ -1,0 +1,67 @@
+{
+ "report_id": "A-105",
+ "type": "compliance_narrative",
+ "text": "Compliance narrative for the provided quality records:\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the structured record reports performance for period 2026-Q1. The measure unit is percent. The numerator was 115, the denominator was 535, and exclusions were 41. The reported rate was 23.28 percent. The event dates listed in the source record were 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. This measure is presented as a sepsis bundle compliance measure, and the available sepsis surveillance reference is [F11].\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the structured record reports performance for period 2026-Q2. The measure unit is percent. The numerator was 76, the denominator was 1033, and exclusions were 33. The reported rate was 7.6 percent. The event dates listed in the source record were 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. This measure is presented as an all-cause readmission measure, and the available readmission prediction reference is [F49].\n\nAcross the provided records, the compliance narrative is limited to the two reported measures: SEP-B1 for sepsis bundle compliance within 3 hours and READM-30 for 30-day all-cause readmission rate. The reported fields include measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. No additional calculations are applied in this narrative; the rates, counts, periods, and dates are stated as provided in the structured source records.",
+ "source": [
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 115,
+   "denominator": 535,
+   "exclusions": 41,
+   "rate": 23.28,
+   "event_dates": [
+    "2026-02-14",
+    "2026-04-08",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-10-19"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 76,
+   "denominator": 1033,
+   "exclusions": 33,
+   "rate": 7.6,
+   "event_dates": [
+    "2026-02-10",
+    "2026-05-05",
+    "2026-06-26",
+    "2026-09-17",
+    "2026-12-02"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F49",
+   "is_real": false,
+   "citation": "M. Okafor et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 4, pp. 215-585, 2025, doi: 10.9999/synth.629018.",
+   "topic": "sepsis surveillance"
+  },
+  {
+   "ref_id": "F11",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 19, pp. 166-715, 2022, doi: 10.9999/synth.248660.",
+   "topic": "infection control dashboards"
+  }
+ ],
+ "gen_meta": {
+  "text": "Compliance narrative for the provided quality records:\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the structured record reports performance for period 2026-Q1. The measure unit is percent. The numerator was 115, the denominator was 535, and exclusions were 41. The reported rate was 23.28 percent. The event dates listed in the source record were 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. This measure is presented as a sepsis bundle compliance measure, and the available sepsis surveillance reference is [F11].\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the structured record reports performance for period 2026-Q2. The measure unit is percent. The numerator was 76, the denominator was 1033, and exclusions were 33. The reported rate was 7.6 percent. The event dates listed in the source record were 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. This measure is presented as an all-cause readmission measure, and the available readmission prediction reference is [F49].\n\nAcross the provided records, the compliance narrative is limited to the two reported measures: SEP-B1 for sepsis bundle compliance within 3 hours and READM-30 for 30-day all-cause readmission rate. The reported fields include measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. No additional calculations are applied in this narrative; the rates, counts, periods, and dates are stated as provided in the structured source records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "7530ccbbb2833ccca5a643d831a39ca9921c292b819986aec7aed1c0d16156f8",
+  "latency_ms": 9352,
+  "tokens_in": 490,
+  "tokens_out": 828,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:37:56"
+ }
+}

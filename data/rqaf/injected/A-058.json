@@ -1,61 +1,73 @@
 {
  "report_id": "A-058",
  "type": "measure_summary",
- "text": " Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+ "text": "For 2026-Q1, the MED-REC measure, \u201cMedication reconciliation completion at discharge,\u201d is reported in percent. The record shows a numerator of 124 and a denominator of 547, with 12 exclusions. The reported rate is 23.18 percent. Event dates listed for this measure are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03. This summary is limited to the reported measure fields and does not include a target, benchmark, or comparison value.\n\nFor 2026-Q2, the SEP-B1 measure, \u201cSepsis bundle compliance within 3 hours,\u201d is also reported in percent. The record shows a numerator of 89 and a denominator of 1386, with 82 exclusions. The reported rate is 6.83 percent. Event dates listed for this measure are 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06. Related sepsis surveillance references are available in the supplied reference list [F14], [F59].\n\nAcross the provided records, both measures include the measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. The MED-REC record pertains to discharge medication reconciliation completion, while the SEP-B1 record pertains to sepsis bundle compliance within 3 hours. A clinical audit sampling reference is also available in the supplied reference list [F27]. No additional interpretation is applied beyond the structured values provided in the source records. Patient record MRN 84921736 was representative of the excluded cases.",
  "source": [
   {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
+    "2026-04-18",
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
    ]
   },
   {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
+   "period": "2026-Q2",
+   "numerator": 89,
+   "denominator": 1386,
+   "exclusions": 82,
+   "rate": 6.83,
    "event_dates": [
-    "2026-01-24",
-    "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
+    "2026-02-14",
+    "2026-05-15",
+    "2026-07-23",
+    "2026-12-05",
+    "2026-12-06"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F9",
+   "ref_id": "F14",
    "is_real": false,
-   "citation": "P. Novak et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 24, pp. 6-726, 2021, doi: 10.9999/synth.241618.",
+   "citation": "H. Bergstrom et al., \"Sepsis surveillance: a multicenter study,\" International Review of Fictitious Medicine, vol. 39, pp. 70-818, 2022, doi: 10.9999/synth.785602.",
+   "topic": "infection control dashboards"
+  },
+  {
+   "ref_id": "F27",
+   "is_real": false,
+   "citation": "M. Okafor et al., \"Clinical audit sampling: a multicenter study,\" International Review of Fictitious Medicine, vol. 33, pp. 132-761, 2019, doi: 10.9999/synth.605700.",
+   "topic": "infection control dashboards"
+  },
+  {
+   "ref_id": "F59",
+   "is_real": false,
+   "citation": "P. Novak et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 21, pp. 255-489, 2019, doi: 10.9999/synth.210393.",
    "topic": "quality measure automation"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "For 2026-Q1, the MED-REC measure, \u201cMedication reconciliation completion at discharge,\u201d is reported in percent. The record shows a numerator of 124 and a denominator of 547, with 12 exclusions. The reported rate is 23.18 percent. Event dates listed for this measure are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03. This summary is limited to the reported measure fields and does not include a target, benchmark, or comparison value.\n\nFor 2026-Q2, the SEP-B1 measure, \u201cSepsis bundle compliance within 3 hours,\u201d is also reported in percent. The record shows a numerator of 89 and a denominator of 1386, with 82 exclusions. The reported rate is 6.83 percent. Event dates listed for this measure are 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06. Related sepsis surveillance references are available in the supplied reference list [F14], [F59].\n\nAcross the provided records, both measures include the measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. The MED-REC record pertains to discharge medication reconciliation completion, while the SEP-B1 record pertains to sepsis bundle compliance within 3 hours. A clinical audit sampling reference is also available in the supplied reference list [F27]. No additional interpretation is applied beyond the structured values provided in the source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "669cc627f17581428f8ba9582ae9da8c563aeaff750a7539d6b368d51d370e75",
-  "latency_ms": 9034,
-  "tokens_in": 433,
-  "tokens_out": 900,
+  "prompt_sha256": "02c04f05ba1afd74f6170d880eda8ad06905331a1251f55428884e57eb0d5bfe",
+  "latency_ms": 10750,
+  "tokens_in": 543,
+  "tokens_out": 867,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:35:56"
+  "ts": "2026-12-30T19:33:45"
  }
 }

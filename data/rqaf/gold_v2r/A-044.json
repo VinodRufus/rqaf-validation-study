@@ -1,0 +1,25 @@
+{
+ "report_id": "A-044",
+ "injections": [
+  {
+   "type": "hallucinated_claim",
+   "text": "Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+   "severity": "low"
+  },
+  {
+   "type": "omitted_required_fact",
+   "removed": "The record shows a numerator of 61, a denominator of 694, exclusions of 39, and a reported rate of 9.31.",
+   "severity": "critical"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "CLABSI-01",
+   "original": 107,
+   "injected": 113,
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

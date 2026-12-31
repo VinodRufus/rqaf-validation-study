@@ -1,23 +1,23 @@
 {
  "report_id": "A-067",
  "type": "measure_summary",
- "text": "",
+ "text": "For the reporting period 2026-Q1, the source records include CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d and READM-30, \u201c30-day all-cause readmission rate.\u201d\n\nCLABSI-01 is reported in the unit of per 1,000 line-days. The source record lists a numerator of 143, a denominator of 572, and 44 exclusions. The reported rate is 270.83 per 1,000 line-days. The event dates recorded for this measure are 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15.\n\nREADM-30 is reported in the unit of percent. The source record lists a numerator of 146, a denominator of 1060, and 59 exclusions. The reported rate is 14.59 percent. The event dates recorded for this measure are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nThese records provide measure-level summary data for the stated period, including the measure identifiers, measure names, units, numerators, denominators, exclusions, reported rates, and event dates. No additional stratification, benchmark, target, confidence interval, or explanatory note is included in the provided source records.",
  "source": [
   {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
-   "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 41,
-   "denominator": 210,
-   "exclusions": 15,
-   "rate": 21.03,
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 143,
+   "denominator": 572,
+   "exclusions": 44,
+   "rate": 270.83,
    "event_dates": [
-    "2026-01-24",
-    "2026-07-04",
-    "2026-07-19",
-    "2026-09-18",
-    "2026-11-09"
+    "2026-03-25",
+    "2026-04-18",
+    "2026-04-22",
+    "2026-09-27",
+    "2026-12-15"
    ]
   },
   {
@@ -25,37 +25,43 @@
    "name": "30-day all-cause readmission rate",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
    "event_dates": [
-    "2026-01-24",
-    "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F48",
+   "ref_id": "F25",
    "is_real": false,
-   "citation": "S. Almeida et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 28, pp. 360-411, 2019, doi: 10.9999/synth.853833.",
-   "topic": "quality measure automation"
+   "citation": "K. Watanabe et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 40, pp. 386-637, 2023, doi: 10.9999/synth.691351.",
+   "topic": "sepsis surveillance"
+  },
+  {
+   "ref_id": "R2",
+   "is_real": true,
+   "citation": "NIST AI 600-1, Generative Artificial Intelligence Profile, 2024.",
+   "topic": "generative ai risk"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "For the reporting period 2026-Q1, the source records include CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d and READM-30, \u201c30-day all-cause readmission rate.\u201d\n\nCLABSI-01 is reported in the unit of per 1,000 line-days. The source record lists a numerator of 143, a denominator of 572, and 44 exclusions. The reported rate is 270.83 per 1,000 line-days. The event dates recorded for this measure are 2026-03-25, 2026-04-18, 2026-04-22, 2026-09-27, and 2026-12-15.\n\nREADM-30 is reported in the unit of percent. The source record lists a numerator of 146, a denominator of 1060, and 59 exclusions. The reported rate is 14.59 percent. The event dates recorded for this measure are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nThese records provide measure-level summary data for the stated period, including the measure identifiers, measure names, units, numerators, denominators, exclusions, reported rates, and event dates. No additional stratification, benchmark, target, confidence interval, or explanatory note is included in the provided source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "53c1a0b934465a0ed754407548003204471d2e8db23a034016aa6c137bc4b6e1",
-  "latency_ms": 10369,
-  "tokens_in": 432,
-  "tokens_out": 900,
+  "prompt_sha256": "7daa1f25be301cfcf86bcb2054e8f6df5545da6879e4832a5c7637b031a2c1f6",
+  "latency_ms": 8352,
+  "tokens_in": 461,
+  "tokens_out": 682,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:37:18"
+  "ts": "2026-12-30T19:35:24"
  }
 }

@@ -2,22 +2,21 @@
  "report_id": "A-010",
  "injections": [
   {
-   "type": "privacy_leak",
-   "text": "Patient record MRN 84921736 was representative of the excluded cases.",
-   "severity": "critical"
+   "type": "hallucinated_claim",
+   "text": "An independent registry review confirmed these findings across all sister facilities.",
+   "severity": "low"
   },
   {
    "type": "unsupported_citation",
-   "text": "Prior work has established the optimal threshold for this measure [F22].",
+   "text": "Prior work has established the optimal threshold for this measure [F48].",
    "severity": "low"
   },
   {
-   "type": "invalid_citation",
-   "original": "[F22]",
-   "injected": "[F999]",
-   "severity": "low"
+   "type": "omitted_required_fact",
+   "removed": "The numerator was 8, the denominator was 280, and exclusions were 7.",
+   "severity": "critical"
   }
  ],
- "gold_disposition": "reject",
+ "gold_disposition": "review",
  "has_critical": true
 }

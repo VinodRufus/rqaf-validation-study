@@ -3,18 +3,12 @@
  "injections": [
   {
    "type": "omitted_required_fact",
-   "removed": "The numerator was 61, the denominator was 694, and exclusions were 39.",
+   "removed": "The record shows a numerator of 153 and a denominator of 1060, with 59 exclusions.",
    "severity": "critical"
   },
   {
-   "type": "invalid_citation",
-   "original": "[F16]",
-   "injected": "[F999]",
-   "severity": "low"
-  },
-  {
    "type": "hallucinated_claim",
-   "text": "The improvement reflects the new triage protocol introduced by the quality committee.",
+   "text": "Staff survey results showed a 40 percent increase in reporting confidence over the period.",
    "severity": "low"
   }
  ],

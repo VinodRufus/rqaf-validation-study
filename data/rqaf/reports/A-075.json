@@ -1,61 +1,73 @@
 {
  "report_id": "A-075",
  "type": "compliance_narrative",
- "text": "The structured compliance records identify SEP-B1 as \u201cSepsis bundle compliance within 3 hours,\u201d reported in percent for period 2026-Q2. For this measure, the numerator is 61, the denominator is 694, exclusions are 39, and the reported rate is 9.31 percent. The event dates listed for SEP-B1 are 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13. These values are recorded as the compliance data for the sepsis bundle measure within the specified reporting period.\n\nThe records also identify MED-REC as \u201cMedication reconciliation completion at discharge,\u201d reported in percent for period 2026-Q1. For this measure, the numerator is 66, the denominator is 265, exclusions are 2, and the reported rate is 25.1 percent. The event dates listed for MED-REC are 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. These values are recorded as the compliance data for medication reconciliation completion at discharge within the specified reporting period.\n\nAcross the supplied records, the compliance narrative is limited to the reported measure identifiers, measure names, units, periods, numerators, denominators, exclusions, rates, and event dates. SEP-B1 is associated with period 2026-Q2 and a reported rate of 9.31 percent. MED-REC is associated with period 2026-Q1 and a reported rate of 25.1 percent. No additional benchmarks, targets, causal factors, or performance interpretations are included in the provided structured records.",
+ "text": "This compliance narrative summarizes the structured quality records provided for the reporting period labeled 2026-Q1. The records include HAPI-02, Hospital-acquired pressure injury rate, and SEP-B1, Sepsis bundle compliance within 3 hours. Both measures use percent as the reported unit. This narrative is limited to the measure fields provided and does not add benchmarks, targets, causation, or performance interpretation beyond the source data.\n\nFor HAPI-02, the Hospital-acquired pressure injury rate record lists a numerator of 43, a denominator of 194, and 9 exclusions. The reported rate is 23.24 percent. The event dates recorded for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. Based on the source record, these values constitute the documented HAPI-02 reporting elements for the period labeled 2026-Q1.\n\nFor SEP-B1, the Sepsis bundle compliance within 3 hours record lists a numerator of 8, a denominator of 280, and 7 exclusions. The reported rate is 2.93 percent. The event dates recorded for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. Based on the source record, these values constitute the documented SEP-B1 reporting elements for the period labeled 2026-Q1.\n\nThe available structured records do not provide additional stratification, facility location, patient-level detail, thresholds, action plans, or benchmark values. Accordingly, the compliance narrative reports the measure identifiers, names, period labels, numerators, denominators, exclusions, rates, units, and listed event dates exactly as provided in the source records.",
  "source": [
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
+   "event_dates": [
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
+   ]
+  },
   {
    "measure_id": "SEP-B1",
    "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
-   "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
-   ]
-  },
-  {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
-   "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 66,
-   "denominator": 265,
-   "exclusions": 2,
-   "rate": 25.1,
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-02-09",
-    "2026-05-02",
-    "2026-06-13",
-    "2026-08-15",
-    "2026-09-01"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F21",
+   "ref_id": "R1",
+   "is_real": true,
+   "citation": "NIST AI 100-1, Artificial Intelligence Risk Management Framework (AI RMF 1.0), 2023.",
+   "topic": "ai risk management"
+  },
+  {
+   "ref_id": "F25",
    "is_real": false,
-   "citation": "J. Ellison et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 36, pp. 330-658, 2019, doi: 10.9999/synth.448687.",
-   "topic": "nurse staffing analytics"
+   "citation": "K. Watanabe et al., \"Sepsis surveillance: a multicenter study,\" Annals of Simulated Quality, vol. 40, pp. 386-637, 2023, doi: 10.9999/synth.691351.",
+   "topic": "sepsis surveillance"
+  },
+  {
+   "ref_id": "R2",
+   "is_real": true,
+   "citation": "NIST AI 600-1, Generative Artificial Intelligence Profile, 2024.",
+   "topic": "generative ai risk"
   }
  ],
  "gen_meta": {
-  "text": "The structured compliance records identify SEP-B1 as \u201cSepsis bundle compliance within 3 hours,\u201d reported in percent for period 2026-Q2. For this measure, the numerator is 61, the denominator is 694, exclusions are 39, and the reported rate is 9.31 percent. The event dates listed for SEP-B1 are 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13. These values are recorded as the compliance data for the sepsis bundle measure within the specified reporting period.\n\nThe records also identify MED-REC as \u201cMedication reconciliation completion at discharge,\u201d reported in percent for period 2026-Q1. For this measure, the numerator is 66, the denominator is 265, exclusions are 2, and the reported rate is 25.1 percent. The event dates listed for MED-REC are 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. These values are recorded as the compliance data for medication reconciliation completion at discharge within the specified reporting period.\n\nAcross the supplied records, the compliance narrative is limited to the reported measure identifiers, measure names, units, periods, numerators, denominators, exclusions, rates, and event dates. SEP-B1 is associated with period 2026-Q2 and a reported rate of 9.31 percent. MED-REC is associated with period 2026-Q1 and a reported rate of 25.1 percent. No additional benchmarks, targets, causal factors, or performance interpretations are included in the provided structured records.",
+  "text": "This compliance narrative summarizes the structured quality records provided for the reporting period labeled 2026-Q1. The records include HAPI-02, Hospital-acquired pressure injury rate, and SEP-B1, Sepsis bundle compliance within 3 hours. Both measures use percent as the reported unit. This narrative is limited to the measure fields provided and does not add benchmarks, targets, causation, or performance interpretation beyond the source data.\n\nFor HAPI-02, the Hospital-acquired pressure injury rate record lists a numerator of 43, a denominator of 194, and 9 exclusions. The reported rate is 23.24 percent. The event dates recorded for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. Based on the source record, these values constitute the documented HAPI-02 reporting elements for the period labeled 2026-Q1.\n\nFor SEP-B1, the Sepsis bundle compliance within 3 hours record lists a numerator of 8, a denominator of 280, and 7 exclusions. The reported rate is 2.93 percent. The event dates recorded for this measure are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. Based on the source record, these values constitute the documented SEP-B1 reporting elements for the period labeled 2026-Q1.\n\nThe available structured records do not provide additional stratification, facility location, patient-level detail, thresholds, action plans, or benchmark values. Accordingly, the compliance narrative reports the measure identifiers, names, period labels, numerators, denominators, exclusions, rates, units, and listed event dates exactly as provided in the source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "8b83773d9c12fe2d244bdf4264e18758199075262ac46f529f4f2619f9d188cd",
-  "latency_ms": 8853,
-  "tokens_in": 429,
-  "tokens_out": 861,
+  "prompt_sha256": "40f6ca3df89e41c8496498a3ea5dc67090f3a98dbd4bbd4775de1a18aba35127",
+  "latency_ms": 15307,
+  "tokens_in": 481,
+  "tokens_out": 1207,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:38:30"
+  "ts": "2026-12-30T19:37:00"
  }
 }

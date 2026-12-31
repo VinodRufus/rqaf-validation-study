@@ -5,6 +5,14 @@
    "type": "privacy_leak",
    "text": "Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
    "severity": "critical"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "READM-30",
+   "original": 104,
+   "injected": 112,
+   "severity": "critical"
   }
  ],
  "gold_disposition": "reject",

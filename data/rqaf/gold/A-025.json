@@ -1,6 +1,15 @@
 {
  "report_id": "A-025",
- "injections": [],
- "gold_disposition": "approve",
- "has_critical": false
+ "injections": [
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "HAPI-02",
+   "original": 43,
+   "injected": 52,
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
 }

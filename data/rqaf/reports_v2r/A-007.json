@@ -1,0 +1,78 @@
+{
+ "report_id": "A-007",
+ "type": "measure_summary",
+ "text": "The provided source records include three quality measures reported for 2026 periods: medication reconciliation completion at discharge, central line-associated bloodstream infection rate, and hospital-acquired pressure injury rate.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period is 2026-Q1. The measure unit is percent. The numerator is 66, the denominator is 265, and exclusions are 2. The reported rate is 25.1 percent. Associated event dates in the record are 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q2. The measure unit is per 1,000 line-days. The numerator is 107, the denominator is 1242, and exclusions are 66. The reported rate is 90.99 per 1,000 line-days. Associated event dates in the record are 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period is 2026-Q1. The measure unit is percent. The numerator is 225, the denominator is 1274, and exclusions are 32. The reported rate is 18.12 percent. Associated event dates in the record are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07.\n\nAcross the source records, the measures use different units and reporting periods. MED-REC and HAPI-02 are reported as percentages for 2026-Q1, while CLABSI-01 is reported per 1,000 line-days for 2026-Q2. The records provide measure identifiers, measure names, numerators, denominators, exclusions, rates, units, reporting periods, and event dates. No benchmark, target, trend, or causal information is included in the provided source records.",
+ "source": [
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 66,
+   "denominator": 265,
+   "exclusions": 2,
+   "rate": 25.1,
+   "event_dates": [
+    "2026-02-09",
+    "2026-05-02",
+    "2026-06-13",
+    "2026-08-15",
+    "2026-09-01"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 107,
+   "denominator": 1242,
+   "exclusions": 66,
+   "rate": 90.99,
+   "event_dates": [
+    "2026-01-11",
+    "2026-04-01",
+    "2026-08-22",
+    "2026-10-02",
+    "2026-11-03"
+   ]
+  },
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 225,
+   "denominator": 1274,
+   "exclusions": 32,
+   "rate": 18.12,
+   "event_dates": [
+    "2026-01-19",
+    "2026-05-17",
+    "2026-05-19",
+    "2026-06-27",
+    "2026-12-07"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F26",
+   "is_real": false,
+   "citation": "M. Okafor et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 38, pp. 138-789, 2021, doi: 10.9999/synth.404576.",
+   "topic": "clinical audit sampling"
+  }
+ ],
+ "gen_meta": {
+  "text": "The provided source records include three quality measures reported for 2026 periods: medication reconciliation completion at discharge, central line-associated bloodstream infection rate, and hospital-acquired pressure injury rate.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period is 2026-Q1. The measure unit is percent. The numerator is 66, the denominator is 265, and exclusions are 2. The reported rate is 25.1 percent. Associated event dates in the record are 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q2. The measure unit is per 1,000 line-days. The numerator is 107, the denominator is 1242, and exclusions are 66. The reported rate is 90.99 per 1,000 line-days. Associated event dates in the record are 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reporting period is 2026-Q1. The measure unit is percent. The numerator is 225, the denominator is 1274, and exclusions are 32. The reported rate is 18.12 percent. Associated event dates in the record are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07.\n\nAcross the source records, the measures use different units and reporting periods. MED-REC and HAPI-02 are reported as percentages for 2026-Q1, while CLABSI-01 is reported per 1,000 line-days for 2026-Q2. The records provide measure identifiers, measure names, numerators, denominators, exclusions, rates, units, reporting periods, and event dates. No benchmark, target, trend, or causal information is included in the provided source records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "2f786e5d526fa2a74231de9cbefce27a42ce7908c286c8b5f6d60f2ee35c609a",
+  "latency_ms": 9856,
+  "tokens_in": 566,
+  "tokens_out": 868,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:00:19"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "report_id": "A-026",
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "The numerator was 115, the denominator was 535, and exclusions were 41.",
+   "severity": "critical"
+  },
+  {
+   "type": "hallucinated_claim",
+   "text": "Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+   "severity": "low"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "READM-30",
+   "original": 188,
+   "injected": 192,
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

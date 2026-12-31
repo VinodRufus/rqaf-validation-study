@@ -2,16 +2,16 @@
  "report_id": "A-064",
  "injections": [
   {
-   "type": "omitted_required_fact",
-   "removed": "The record lists a numerator of 115 and a denominator of 535, with 41 exclusions.",
-   "severity": "critical"
+   "type": "hallucinated_claim",
+   "text": "Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+   "severity": "low"
   },
   {
-   "type": "hallucinated_claim",
-   "text": "An independent registry review confirmed these findings across all sister facilities.",
+   "type": "unsupported_citation",
+   "text": "Prior work has established the optimal threshold for this measure [F37].",
    "severity": "low"
   }
  ],
  "gold_disposition": "review",
- "has_critical": true
+ "has_critical": false
 }

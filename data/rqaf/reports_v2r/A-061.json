@@ -1,0 +1,78 @@
+{
+ "report_id": "A-061",
+ "type": "measure_summary",
+ "text": "For period 2026-Q2, the source records report results for SEP-B1, CLABSI-01, and READM-30.\n\nSEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is reported in percent. The numerator is 61, the denominator is 694, exclusions are 39, and the reported rate is 9.31 percent. The event dates listed for this measure are 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nCLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d is reported per 1,000 line-days. The numerator is 107, the denominator is 1242, exclusions are 66, and the reported rate is 90.99 per 1,000 line-days. The event dates listed for this measure are 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03. The available reference list includes an infection-control dashboard study [F16].\n\nREADM-30, \u201c30-day all-cause readmission rate,\u201d is reported in percent. The numerator is 76, the denominator is 1033, exclusions are 33, and the reported rate is 7.6 percent. The event dates listed for this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02.\n\nAcross the reported records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, reported rate, and listed event dates. The figures above are presented as reported in the 2026-Q2 source records, without recalculation or additional adjustment.",
+ "source": [
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 61,
+   "denominator": 694,
+   "exclusions": 39,
+   "rate": 9.31,
+   "event_dates": [
+    "2026-02-27",
+    "2026-03-03",
+    "2026-04-25",
+    "2026-09-24",
+    "2026-11-13"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 107,
+   "denominator": 1242,
+   "exclusions": 66,
+   "rate": 90.99,
+   "event_dates": [
+    "2026-01-11",
+    "2026-04-01",
+    "2026-08-22",
+    "2026-10-02",
+    "2026-11-03"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 76,
+   "denominator": 1033,
+   "exclusions": 33,
+   "rate": 7.6,
+   "event_dates": [
+    "2026-02-10",
+    "2026-05-05",
+    "2026-06-26",
+    "2026-09-17",
+    "2026-12-02"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F16",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 27, pp. 170-793, 2022, doi: 10.9999/synth.317730.",
+   "topic": "nurse staffing analytics"
+  }
+ ],
+ "gen_meta": {
+  "text": "For period 2026-Q2, the source records report results for SEP-B1, CLABSI-01, and READM-30.\n\nSEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is reported in percent. The numerator is 61, the denominator is 694, exclusions are 39, and the reported rate is 9.31 percent. The event dates listed for this measure are 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nCLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d is reported per 1,000 line-days. The numerator is 107, the denominator is 1242, exclusions are 66, and the reported rate is 90.99 per 1,000 line-days. The event dates listed for this measure are 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03. The available reference list includes an infection-control dashboard study [F16].\n\nREADM-30, \u201c30-day all-cause readmission rate,\u201d is reported in percent. The numerator is 76, the denominator is 1033, exclusions are 33, and the reported rate is 7.6 percent. The event dates listed for this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02.\n\nAcross the reported records, each measure includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, reported rate, and listed event dates. The figures above are presented as reported in the 2026-Q2 source records, without recalculation or additional adjustment.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "838a734bf76e4dc592db0e1dc5d68eb70907c4a39418500bce55d5cc943da042",
+  "latency_ms": 9601,
+  "tokens_in": 570,
+  "tokens_out": 891,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:10:30"
+ }
+}

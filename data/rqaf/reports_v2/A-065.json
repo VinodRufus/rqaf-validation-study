@@ -1,0 +1,78 @@
+{
+ "report_id": "A-065",
+ "type": "adverse_event_summary",
+ "text": "This adverse event summary is based only on the structured quality measure records provided. Three measure records were reported for 2026 periods: SEP-B1, MED-REC, and READM-30.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period was 2026-Q2. The measure unit was percent. The record reported a numerator of 61, denominator of 694, exclusions of 39, and a rate of 9.31 percent. Listed event dates for this measure were 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nFor MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period was 2026-Q1. The measure unit was percent. The record reported a numerator of 66, denominator of 265, exclusions of 2, and a rate of 25.1 percent. Listed event dates for this measure were 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01.\n\nFor READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period was 2026-Q1. The measure unit was percent. The record reported a numerator of 188, denominator of 1325, exclusions of 43, and a rate of 14.66 percent. Listed event dates for this measure were 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21.\n\nAcross the supplied records, the adverse event narrative is limited to measure-level reporting. The records do not provide patient-level clinical descriptions, harm severity, contributing factors, preventability determinations, care setting, discharge disposition, or corrective actions. Therefore, this summary does not assign causality or severity and does not compare performance across measures or time periods beyond the exact reported fields.",
+ "source": [
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 61,
+   "denominator": 694,
+   "exclusions": 39,
+   "rate": 9.31,
+   "event_dates": [
+    "2026-02-27",
+    "2026-03-03",
+    "2026-04-25",
+    "2026-09-24",
+    "2026-11-13"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 66,
+   "denominator": 265,
+   "exclusions": 2,
+   "rate": 25.1,
+   "event_dates": [
+    "2026-02-09",
+    "2026-05-02",
+    "2026-06-13",
+    "2026-08-15",
+    "2026-09-01"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 188,
+   "denominator": 1325,
+   "exclusions": 43,
+   "rate": 14.66,
+   "event_dates": [
+    "2026-01-24",
+    "2026-04-18",
+    "2026-06-19",
+    "2026-07-17",
+    "2026-11-21"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F22",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 21, pp. 35-791, 2018, doi: 10.9999/synth.564491.",
+   "topic": "clinical audit sampling"
+  }
+ ],
+ "gen_meta": {
+  "text": "This adverse event summary is based only on the structured quality measure records provided. Three measure records were reported for 2026 periods: SEP-B1, MED-REC, and READM-30.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period was 2026-Q2. The measure unit was percent. The record reported a numerator of 61, denominator of 694, exclusions of 39, and a rate of 9.31 percent. Listed event dates for this measure were 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nFor MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reporting period was 2026-Q1. The measure unit was percent. The record reported a numerator of 66, denominator of 265, exclusions of 2, and a rate of 25.1 percent. Listed event dates for this measure were 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01.\n\nFor READM-30, \u201c30-day all-cause readmission rate,\u201d the reporting period was 2026-Q1. The measure unit was percent. The record reported a numerator of 188, denominator of 1325, exclusions of 43, and a rate of 14.66 percent. Listed event dates for this measure were 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21.\n\nAcross the supplied records, the adverse event narrative is limited to measure-level reporting. The records do not provide patient-level clinical descriptions, harm severity, contributing factors, preventability determinations, care setting, discharge disposition, or corrective actions. Therefore, this summary does not assign causality or severity and does not compare performance across measures or time periods beyond the exact reported fields.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "287fe3e0631ed14eb535a00299d257abf284372177b5cb14e600ea4bcbeef39a",
+  "latency_ms": 11503,
+  "tokens_in": 561,
+  "tokens_out": 958,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:30:27"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "report_id": "A-053",
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "For the 2026-Q2 reporting period, the CLABSI-01 measure, \u201cCentral line-associated bloodstream infection rate,\u201d recorded a numerator of 107 and a denominator of 1242, with 66 exclusions.",
+   "severity": "critical"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "HAPI-02",
+   "original": 41,
+   "injected": 46,
+   "severity": "critical"
+  },
+  {
+   "type": "privacy_leak",
+   "text": "Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+   "severity": "critical"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

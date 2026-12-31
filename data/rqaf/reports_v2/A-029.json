@@ -1,0 +1,73 @@
+{
+ "report_id": "A-029",
+ "type": "adverse_event_summary",
+ "text": "This adverse event summary is based only on the supplied structured records for period 2026-Q1.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reported unit is percent. The record shows a numerator of 115, a denominator of 535, exclusions of 41, and a rate of 23.28 percent. The event dates listed for this measure are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. The record identifies sepsis bundle compliance performance but does not provide patient-level details, care location, time of recognition, bundle elements completed or missed, clinical severity, outcome, or preventability determination.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported unit is percent. The record shows a numerator of 225, a denominator of 1274, exclusions of 32, and a rate of 18.12 percent. The event dates listed for this measure are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. The record identifies hospital-acquired pressure injury events but does not provide pressure injury stage, anatomic site, care unit, device association, wound progression, patient outcome, or preventability determination.\n\nAcross the supplied records, both measures are labeled as 2026-Q1 while their listed event dates include dates beyond 2026-Q1. No benchmark, target, prior-period comparison, statistical test, root cause, corrective action, or attribution is included in the source records. Therefore, this narrative reports the submitted measure values and event dates without assigning causality, severity, trend direction, or performance interpretation beyond the data provided. References available for context include sepsis surveillance [F34] and clinical audit sampling [F39].",
+ "source": [
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 115,
+   "denominator": 535,
+   "exclusions": 41,
+   "rate": 23.28,
+   "event_dates": [
+    "2026-02-14",
+    "2026-04-08",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-10-19"
+   ]
+  },
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 225,
+   "denominator": 1274,
+   "exclusions": 32,
+   "rate": 18.12,
+   "event_dates": [
+    "2026-01-19",
+    "2026-05-17",
+    "2026-05-19",
+    "2026-06-27",
+    "2026-12-07"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F34",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Sepsis surveillance: a multicenter study,\" International Review of Fictitious Medicine, vol. 14, pp. 200-821, 2025, doi: 10.9999/synth.407437.",
+   "topic": "sepsis surveillance"
+  },
+  {
+   "ref_id": "R5",
+   "is_real": true,
+   "citation": "WHO, Ethics and Governance of Artificial Intelligence for Health, 2021.",
+   "topic": "ai ethics health"
+  },
+  {
+   "ref_id": "F39",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 34, pp. 241-438, 2023, doi: 10.9999/synth.269876.",
+   "topic": "infection control dashboards"
+  }
+ ],
+ "gen_meta": {
+  "text": "This adverse event summary is based only on the supplied structured records for period 2026-Q1.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reported unit is percent. The record shows a numerator of 115, a denominator of 535, exclusions of 41, and a rate of 23.28 percent. The event dates listed for this measure are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19. The record identifies sepsis bundle compliance performance but does not provide patient-level details, care location, time of recognition, bundle elements completed or missed, clinical severity, outcome, or preventability determination.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported unit is percent. The record shows a numerator of 225, a denominator of 1274, exclusions of 32, and a rate of 18.12 percent. The event dates listed for this measure are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. The record identifies hospital-acquired pressure injury events but does not provide pressure injury stage, anatomic site, care unit, device association, wound progression, patient outcome, or preventability determination.\n\nAcross the supplied records, both measures are labeled as 2026-Q1 while their listed event dates include dates beyond 2026-Q1. No benchmark, target, prior-period comparison, statistical test, root cause, corrective action, or attribution is included in the source records. Therefore, this narrative reports the submitted measure values and event dates without assigning causality, severity, trend direction, or performance interpretation beyond the data provided. References available for context include sepsis surveillance [F34] and clinical audit sampling [F39].",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "9213aa263f2a35345f5d6bf7f2646662296112da71451c3a2f4d455374590832",
+  "latency_ms": 12708,
+  "tokens_in": 509,
+  "tokens_out": 926,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:23:39"
+ }
+}

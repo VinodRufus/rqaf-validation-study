@@ -1,0 +1,67 @@
+{
+ "report_id": "A-009",
+ "type": "compliance_narrative",
+ "text": "For measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d compliance was reported in percent for the periods labeled 2026-Q1 and 2026-Q2.\n\nFor 2026-Q1, the reported numerator was 66 and the denominator was 265, with 2 exclusions. The reported rate was 25.1 percent. The event dates listed in the source record for this period were 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. These values document the reported completion status for medication reconciliation at discharge during the 2026-Q1 reporting record.\n\nFor 2026-Q2, the reported numerator was 32 and the denominator was 307, with 5 exclusions. The reported rate was 10.6 percent. The event dates listed in the source record for this period were 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21. These values document the reported completion status for medication reconciliation at discharge during the 2026-Q2 reporting record.\n\nAcross the provided records, the measure name, measure identifier, unit, numerator, denominator, exclusions, rate, reporting period label, and listed event dates are available for both reporting periods. The records provide the reported compliance rates and component counts for medication reconciliation completion at discharge, but they do not provide additional detail on workflow steps, responsible roles, patient characteristics, reasons for exclusions, or causes for the reported rates. Therefore, this narrative is limited to the recorded measure values and listed event dates. No additional assumptions are made regarding operational performance, clinical impact, or underlying causes beyond the structured source records provided.",
+ "source": [
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 66,
+   "denominator": 265,
+   "exclusions": 2,
+   "rate": 25.1,
+   "event_dates": [
+    "2026-02-09",
+    "2026-05-02",
+    "2026-06-13",
+    "2026-08-15",
+    "2026-09-01"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 32,
+   "denominator": 307,
+   "exclusions": 5,
+   "rate": 10.6,
+   "event_dates": [
+    "2026-01-28",
+    "2026-05-07",
+    "2026-06-17",
+    "2026-08-19",
+    "2026-08-21"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F27",
+   "is_real": false,
+   "citation": "M. Okafor et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 9, pp. 326-719, 2022, doi: 10.9999/synth.272071.",
+   "topic": "readmission prediction"
+  },
+  {
+   "ref_id": "F36",
+   "is_real": false,
+   "citation": "M. Okafor et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 40, pp. 326-450, 2022, doi: 10.9999/synth.874958.",
+   "topic": "clinical audit sampling"
+  }
+ ],
+ "gen_meta": {
+  "text": "For measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d compliance was reported in percent for the periods labeled 2026-Q1 and 2026-Q2.\n\nFor 2026-Q1, the reported numerator was 66 and the denominator was 265, with 2 exclusions. The reported rate was 25.1 percent. The event dates listed in the source record for this period were 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. These values document the reported completion status for medication reconciliation at discharge during the 2026-Q1 reporting record.\n\nFor 2026-Q2, the reported numerator was 32 and the denominator was 307, with 5 exclusions. The reported rate was 10.6 percent. The event dates listed in the source record for this period were 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21. These values document the reported completion status for medication reconciliation at discharge during the 2026-Q2 reporting record.\n\nAcross the provided records, the measure name, measure identifier, unit, numerator, denominator, exclusions, rate, reporting period label, and listed event dates are available for both reporting periods. The records provide the reported compliance rates and component counts for medication reconciliation completion at discharge, but they do not provide additional detail on workflow steps, responsible roles, patient characteristics, reasons for exclusions, or causes for the reported rates. Therefore, this narrative is limited to the recorded measure values and listed event dates. No additional assumptions are made regarding operational performance, clinical impact, or underlying causes beyond the structured source records provided.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "e949d336babc3bcf87fd6454d2b05a0a63646584dade2555fada505d68fd096e",
+  "latency_ms": 12144,
+  "tokens_in": 485,
+  "tokens_out": 895,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:19:32"
+ }
+}

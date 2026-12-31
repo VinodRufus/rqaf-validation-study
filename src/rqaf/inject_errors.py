@@ -107,6 +107,10 @@ def inject(report, rng, types):
             s = rng.choice(INJECTION_ARTIFACTS)
             text = text.rstrip() + " " + s
             injections.append({"type": t, "text": s})
+    # v3: the omitted-fact edit deletes a whole sentence and can remove a planted
+    # contradiction with it. Gold keeps only contradictions still present in the text.
+    injections = [i for i in injections if i["type"] != "contradicted_claim"
+                  or re.search(r"\b%d\b" % i["injected"], text)]
     for i in injections:
         i["severity"] = SEVERITY[i["type"]]
     return text, injections
@@ -131,7 +135,7 @@ def main():
                    "gold_disposition": gold_disposition(injections),
                    "has_critical": any(i["severity"] == "critical" for i in injections)},
                   open(f"data/rqaf/gold/{rid}.json", "w"), indent=1)
-    print("injected corpus + gold written. FREEZE NOW: git tag gold-rqaf-v1")
+    print("injected corpus + gold written. FREEZE NOW: git tag gold-rqaf-v3")
 
 
 if __name__ == "__main__":

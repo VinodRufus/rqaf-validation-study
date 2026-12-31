@@ -1,78 +1,73 @@
 {
  "report_id": "A-107",
  "type": "adverse_event_summary",
- "text": "This adverse event summary is based on the provided quality measure records for central line-associated bloodstream infection and sepsis bundle compliance.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period was 2026-Q2. The unit was per 1,000 line-days. The record lists a numerator of 107, a denominator of 1242, exclusions of 66, and a rate of 90.99. The event dates recorded for this measure were 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period 2026-Q1 used percent as the unit. The record lists a numerator of 115, a denominator of 535, exclusions of 41, and a rate of 23.28. The event dates recorded for this 2026-Q1 measure were 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nFor the same SEP-B1 measure in 2026-Q2, the unit was percent. The record lists a numerator of 61, a denominator of 694, exclusions of 39, and a rate of 9.31. The event dates recorded for this 2026-Q2 measure were 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nAcross the provided records, the documented adverse-event-related reporting includes one central line-associated bloodstream infection rate measure and sepsis bundle compliance records for 2026-Q1 and 2026-Q2. This summary does not include additional causal assessment, severity grading, preventability determination, or outcome attribution because those elements were not present in the source records.",
+ "text": "During 2026-Q2, the structured adverse event records include two quality measures: READM-30, \u201c30-day all-cause readmission rate,\u201d and CLABSI-01, \u201cCentral line-associated bloodstream infection rate.\u201d\n\nFor READM-30, the record reports a numerator of 104, a denominator of 912, and 38 exclusions. The reported rate is 11.9 percent. The event dates listed for this measure are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03. The measure is identified as a 30-day all-cause readmission rate, and the unit is percent.\n\nFor CLABSI-01, the record reports a numerator of 28, a denominator of 397, and 21 exclusions. The reported rate is 74.47 per 1,000 line-days. The event dates listed for this measure are 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. The measure is identified as a central line-associated bloodstream infection rate, and the unit is per 1,000 line-days.\n\nTogether, the records document readmission and central line-associated bloodstream infection events captured under their respective measure definitions for 2026-Q2. The data fields provided for each measure include the measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. This summary does not assign causality, preventability, severity, patient-level outcomes, or performance benchmarks, because those elements are not included in the supplied records.",
  "source": [
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 104,
+   "denominator": 912,
+   "exclusions": 38,
+   "rate": 11.9,
+   "event_dates": [
+    "2026-02-12",
+    "2026-07-04",
+    "2026-09-07",
+    "2026-09-10",
+    "2026-10-03"
+   ]
+  },
   {
    "measure_id": "CLABSI-01",
    "name": "Central line-associated bloodstream infection rate",
    "unit": "per 1,000 line-days",
    "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
    "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
-   ]
-  },
-  {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 115,
-   "denominator": 535,
-   "exclusions": 41,
-   "rate": 23.28,
-   "event_dates": [
-    "2026-02-14",
-    "2026-04-08",
-    "2026-08-18",
-    "2026-09-28",
-    "2026-10-19"
-   ]
-  },
-  {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
-   "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
-   "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F58",
+   "ref_id": "R5",
+   "is_real": true,
+   "citation": "WHO, Ethics and Governance of Artificial Intelligence for Health, 2021.",
+   "topic": "ai ethics health"
+  },
+  {
+   "ref_id": "F5",
    "is_real": false,
-   "citation": "K. Watanabe et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 38, pp. 210-670, 2023, doi: 10.9999/synth.514667.",
+   "citation": "M. Okafor et al., \"Quality measure automation: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 27, pp. 76-684, 2025, doi: 10.9999/synth.930185.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "F39",
+   "is_real": false,
+   "citation": "T. Lindqvist et al., \"Infection control dashboards: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 18, pp. 288-535, 2020, doi: 10.9999/synth.567281.",
    "topic": "sepsis surveillance"
   }
  ],
  "gen_meta": {
-  "text": "This adverse event summary is based on the provided quality measure records for central line-associated bloodstream infection and sepsis bundle compliance.\n\nFor measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period was 2026-Q2. The unit was per 1,000 line-days. The record lists a numerator of 107, a denominator of 1242, exclusions of 66, and a rate of 90.99. The event dates recorded for this measure were 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03.\n\nFor measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the reporting period 2026-Q1 used percent as the unit. The record lists a numerator of 115, a denominator of 535, exclusions of 41, and a rate of 23.28. The event dates recorded for this 2026-Q1 measure were 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nFor the same SEP-B1 measure in 2026-Q2, the unit was percent. The record lists a numerator of 61, a denominator of 694, exclusions of 39, and a rate of 9.31. The event dates recorded for this 2026-Q2 measure were 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nAcross the provided records, the documented adverse-event-related reporting includes one central line-associated bloodstream infection rate measure and sepsis bundle compliance records for 2026-Q1 and 2026-Q2. This summary does not include additional causal assessment, severity grading, preventability determination, or outcome attribution because those elements were not present in the source records.",
+  "text": "During 2026-Q2, the structured adverse event records include two quality measures: READM-30, \u201c30-day all-cause readmission rate,\u201d and CLABSI-01, \u201cCentral line-associated bloodstream infection rate.\u201d\n\nFor READM-30, the record reports a numerator of 104, a denominator of 912, and 38 exclusions. The reported rate is 11.9 percent. The event dates listed for this measure are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03. The measure is identified as a 30-day all-cause readmission rate, and the unit is percent.\n\nFor CLABSI-01, the record reports a numerator of 28, a denominator of 397, and 21 exclusions. The reported rate is 74.47 per 1,000 line-days. The event dates listed for this measure are 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09. The measure is identified as a central line-associated bloodstream infection rate, and the unit is per 1,000 line-days.\n\nTogether, the records document readmission and central line-associated bloodstream infection events captured under their respective measure definitions for 2026-Q2. The data fields provided for each measure include the measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. This summary does not assign causality, preventability, severity, patient-level outcomes, or performance benchmarks, because those elements are not included in the supplied records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "77ab796701a121de9da0933ef02894a54071090811ca9874c0a726a42473ada9",
-  "latency_ms": 8265,
-  "tokens_in": 569,
-  "tokens_out": 842,
+  "prompt_sha256": "218ef1bf3036f59145ad5b0c227585981eb0668421da12e696ae709059478c1a",
+  "latency_ms": 11407,
+  "tokens_in": 516,
+  "tokens_out": 883,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:43:13"
+  "ts": "2026-12-30T19:42:45"
  }
 }

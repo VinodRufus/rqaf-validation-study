@@ -1,40 +1,23 @@
 {
  "report_id": "A-025",
  "type": "measure_summary",
- "text": "",
+ "text": "For the 2026 reporting records provided, three quality measures are summarized: HAPI-02, MED-REC, and READM-30. The summaries below use the recorded numerator, denominator, exclusions, rate, period, and event dates as provided.\n\nHAPI-02, Hospital-acquired pressure injury rate, is reported for 2026-Q1. The measure has a numerator of 52, a denominator of 194, and 9 exclusions. The reported rate is 23.24 percent. The recorded event dates for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nMED-REC, Medication reconciliation completion at discharge, is reported for 2026-Q2. The measure has a numerator of 144, a denominator of 612, and 48 exclusions. The reported rate is 25.53 percent. The recorded event dates for this measure are 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nREADM-30, 30-day all-cause readmission rate, is also reported for 2026-Q2. The measure has a numerator of 104, a denominator of 912, and 38 exclusions. The reported rate is 11.9 percent. The recorded event dates for this measure are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nAcross the provided records, each measure is expressed in percent and includes exclusions in addition to numerator and denominator values. The two measures reported for 2026-Q2 are MED-REC and READM-30, while HAPI-02 is reported for 2026-Q1. No additional benchmarks, targets, stratifications, or comparative performance values are included in the supplied records.",
  "source": [
   {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
-   "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
-   "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
-   ]
-  },
-  {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 115,
-   "denominator": 535,
-   "exclusions": 41,
-   "rate": 23.28,
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
    "event_dates": [
-    "2026-02-14",
-    "2026-04-08",
-    "2026-08-18",
-    "2026-09-28",
-    "2026-10-19"
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
    ]
   },
   {
@@ -42,43 +25,60 @@
    "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 32,
-   "denominator": 307,
-   "exclusions": 5,
-   "rate": 10.6,
+   "numerator": 144,
+   "denominator": 612,
+   "exclusions": 48,
+   "rate": 25.53,
    "event_dates": [
-    "2026-01-28",
-    "2026-05-07",
-    "2026-06-17",
-    "2026-08-19",
-    "2026-08-21"
+    "2026-02-26",
+    "2026-03-18",
+    "2026-04-11",
+    "2026-08-16",
+    "2026-11-27"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 104,
+   "denominator": 912,
+   "exclusions": 38,
+   "rate": 11.9,
+   "event_dates": [
+    "2026-02-12",
+    "2026-07-04",
+    "2026-09-07",
+    "2026-09-10",
+    "2026-10-03"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F38",
+   "ref_id": "F4",
    "is_real": false,
-   "citation": "H. Bergstrom et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 18, pp. 325-718, 2024, doi: 10.9999/synth.206454.",
-   "topic": "readmission prediction"
+   "citation": "H. Bergstrom et al., \"Sepsis surveillance: a multicenter study,\" International Review of Fictitious Medicine, vol. 25, pp. 161-539, 2023, doi: 10.9999/synth.720768.",
+   "topic": "quality measure automation"
   },
   {
-   "ref_id": "F58",
+   "ref_id": "F46",
    "is_real": false,
-   "citation": "K. Watanabe et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 38, pp. 210-670, 2023, doi: 10.9999/synth.514667.",
-   "topic": "sepsis surveillance"
+   "citation": "P. Novak et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 40, pp. 28-660, 2025, doi: 10.9999/synth.199223.",
+   "topic": "clinical audit sampling"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "For the 2026 reporting records provided, three quality measures are summarized: HAPI-02, MED-REC, and READM-30. The summaries below use the recorded numerator, denominator, exclusions, rate, period, and event dates as provided.\n\nHAPI-02, Hospital-acquired pressure injury rate, is reported for 2026-Q1. The measure has a numerator of 43, a denominator of 194, and 9 exclusions. The reported rate is 23.24 percent. The recorded event dates for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nMED-REC, Medication reconciliation completion at discharge, is reported for 2026-Q2. The measure has a numerator of 144, a denominator of 612, and 48 exclusions. The reported rate is 25.53 percent. The recorded event dates for this measure are 2026-02-26, 2026-03-18, 2026-04-11, 2026-08-16, and 2026-11-27.\n\nREADM-30, 30-day all-cause readmission rate, is also reported for 2026-Q2. The measure has a numerator of 104, a denominator of 912, and 38 exclusions. The reported rate is 11.9 percent. The recorded event dates for this measure are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nAcross the provided records, each measure is expressed in percent and includes exclusions in addition to numerator and denominator values. The two measures reported for 2026-Q2 are MED-REC and READM-30, while HAPI-02 is reported for 2026-Q1. No additional benchmarks, targets, stratifications, or comparative performance values are included in the supplied records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "3e6eb9c40195237415b1f3a5a6fc3a3b1fa7974959f43e8d5a5017486bbbd163",
-  "latency_ms": 8809,
-  "tokens_in": 623,
-  "tokens_out": 900,
+  "prompt_sha256": "09bda3024855c18d11845b45ed3844f6211bce1d8dca417cea7c92f5e7bf2f9e",
+  "latency_ms": 11125,
+  "tokens_in": 613,
+  "tokens_out": 951,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:31:00"
+  "ts": "2026-12-30T19:27:37"
  }
 }

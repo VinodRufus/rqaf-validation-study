@@ -1,0 +1,25 @@
+{
+ "report_id": "A-073",
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "For measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the structured records report rates in the unit \u201cper 1,000 line-days.\u201d In period 2026-Q1, the measure has a numerator of 63, denominator of 887, exclusions of 37, and a reported rate of 74.12 per 1,000 line-days.",
+   "severity": "critical"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "CLABSI-01",
+   "original": 107,
+   "injected": 115,
+   "severity": "critical"
+  },
+  {
+   "type": "hallucinated_claim",
+   "text": "An independent registry review confirmed these findings across all sister facilities.",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

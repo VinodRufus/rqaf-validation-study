@@ -1,0 +1,78 @@
+{
+ "report_id": "A-112",
+ "type": "measure_summary",
+ "text": "For 2026-Q2, the quality reporting records include SEP-B1, CLABSI-01, and MED-REC.\n\nSEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is reported as a percent. The record lists a numerator of 61, a denominator of 694, and 39 exclusions. The reported rate is 9.31 percent. The event dates listed for this measure are 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nCLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d is reported per 1,000 line-days. The record lists a numerator of 107, a denominator of 1242, and 66 exclusions. The reported rate is 90.99 per 1,000 line-days. The event dates listed for this measure are 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03.\n\nMED-REC, \u201cMedication reconciliation completion at discharge,\u201d is reported as a percent. The record lists a numerator of 32, a denominator of 307, and 5 exclusions. The reported rate is 10.6 percent. The event dates listed for this measure are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21.\n\nAcross the 2026-Q2 records, each measure includes a numerator, denominator, exclusion count, reported rate, unit of measurement, and listed event dates. The measures cover sepsis bundle compliance within 3 hours, central line-associated bloodstream infection rate, and medication reconciliation completion at discharge. No additional stratification, benchmark, target, comparison group, or performance threshold is included in the provided source records.",
+ "source": [
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 61,
+   "denominator": 694,
+   "exclusions": 39,
+   "rate": 9.31,
+   "event_dates": [
+    "2026-02-27",
+    "2026-03-03",
+    "2026-04-25",
+    "2026-09-24",
+    "2026-11-13"
+   ]
+  },
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 107,
+   "denominator": 1242,
+   "exclusions": 66,
+   "rate": 90.99,
+   "event_dates": [
+    "2026-01-11",
+    "2026-04-01",
+    "2026-08-22",
+    "2026-10-02",
+    "2026-11-03"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 32,
+   "denominator": 307,
+   "exclusions": 5,
+   "rate": 10.6,
+   "event_dates": [
+    "2026-01-28",
+    "2026-05-07",
+    "2026-06-17",
+    "2026-08-19",
+    "2026-08-21"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F39",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 34, pp. 241-438, 2023, doi: 10.9999/synth.269876.",
+   "topic": "infection control dashboards"
+  }
+ ],
+ "gen_meta": {
+  "text": "For 2026-Q2, the quality reporting records include SEP-B1, CLABSI-01, and MED-REC.\n\nSEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is reported as a percent. The record lists a numerator of 61, a denominator of 694, and 39 exclusions. The reported rate is 9.31 percent. The event dates listed for this measure are 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nCLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d is reported per 1,000 line-days. The record lists a numerator of 107, a denominator of 1242, and 66 exclusions. The reported rate is 90.99 per 1,000 line-days. The event dates listed for this measure are 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03.\n\nMED-REC, \u201cMedication reconciliation completion at discharge,\u201d is reported as a percent. The record lists a numerator of 32, a denominator of 307, and 5 exclusions. The reported rate is 10.6 percent. The event dates listed for this measure are 2026-01-28, 2026-05-07, 2026-06-17, 2026-08-19, and 2026-08-21.\n\nAcross the 2026-Q2 records, each measure includes a numerator, denominator, exclusion count, reported rate, unit of measurement, and listed event dates. The measures cover sepsis bundle compliance within 3 hours, central line-associated bloodstream infection rate, and medication reconciliation completion at discharge. No additional stratification, benchmark, target, comparison group, or performance threshold is included in the provided source records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "e178d213d5fd938555098417d94b48e2800b40d1c84725bdfebfc9d72906a6d6",
+  "latency_ms": 10696,
+  "tokens_in": 565,
+  "tokens_out": 934,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:20:22"
+ }
+}

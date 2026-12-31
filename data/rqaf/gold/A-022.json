@@ -2,20 +2,11 @@
  "report_id": "A-022",
  "injections": [
   {
-   "type": "contradicted_claim",
-   "field": "numerator",
-   "measure_id": "SEP-B1",
-   "original": 115,
-   "injected": 121,
+   "type": "omitted_required_fact",
+   "removed": "The numerator is 45, the denominator is 194, and exclusions are 9.",
    "severity": "critical"
-  },
-  {
-   "type": "invalid_citation",
-   "original": "[F43]",
-   "injected": "[F999]",
-   "severity": "low"
   }
  ],
- "gold_disposition": "reject",
+ "gold_disposition": "review",
  "has_critical": true
 }

@@ -1,67 +1,84 @@
 {
  "report_id": "A-032",
  "type": "adverse_event_summary",
- "text": " Prior work has established the optimal threshold for this measure [F999]. Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+ "text": "This adverse event summary is based on the structured quality measure records provided.\n\nFor measure CLABSI-01, the record identifies the measure as \u201cCentral line-associated bloodstream infection rate,\u201d reported in the unit of per 1,000 line-days for period 2026-Q2. The numerator was 28, the denominator was 397, and exclusions were 21. The reported rate was 74.47 per 1,000 line-days. The event dates listed for this measure were 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09.\n\nFor measure MED-REC, the record identifies the measure as \u201cMedication reconciliation completion at discharge,\u201d reported as a percent for period 2026-Q1. The numerator was 124, the denominator was 547, and exclusions were 12. The reported rate was 23.18 percent. The event dates listed for this measure were 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nFor measure SEP-B1, the record identifies the measure as \u201cSepsis bundle compliance within 3 hours,\u201d reported as a percent for period 2026-Q1. The numerator was 8, the denominator was 280, and exclusions were 7. The reported rate was 2.93 percent. The event dates listed for this measure were 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nAcross the submitted records, the measures include one infection rate measure and two percent-based process completion or compliance measures. The records provide measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, calculated rates, and listed event dates. No additional facility details, patient-level details, severity classifications, preventability determinations, corrective actions, or outcome descriptions were included in the structured source records.",
  "source": [
   {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
-   "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 28,
+   "denominator": 397,
+   "exclusions": 21,
+   "rate": 74.47,
    "event_dates": [
-    "2026-01-24",
-    "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
+    "2026-06-23",
+    "2026-06-24",
+    "2026-09-27",
+    "2026-10-15",
+    "2026-11-09"
    ]
   },
   {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 41,
-   "denominator": 210,
-   "exclusions": 15,
-   "rate": 21.03,
+   "period": "2026-Q1",
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
    "event_dates": [
-    "2026-01-24",
-    "2026-07-04",
-    "2026-07-19",
-    "2026-09-18",
-    "2026-11-09"
+    "2026-04-18",
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
+   "event_dates": [
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F42",
+   "ref_id": "F46",
    "is_real": false,
-   "citation": "J. Ellison et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 39, pp. 364-818, 2019, doi: 10.9999/synth.694685.",
+   "citation": "P. Novak et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 40, pp. 28-660, 2025, doi: 10.9999/synth.199223.",
    "topic": "clinical audit sampling"
   },
   {
-   "ref_id": "F16",
+   "ref_id": "F34",
    "is_real": false,
-   "citation": "J. Ellison et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 27, pp. 170-793, 2022, doi: 10.9999/synth.317730.",
-   "topic": "nurse staffing analytics"
+   "citation": "K. Watanabe et al., \"Quality measure automation: a multicenter study,\" Annals of Simulated Quality, vol. 17, pp. 335-418, 2024, doi: 10.9999/synth.872578.",
+   "topic": "quality measure automation"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "This adverse event summary is based on the structured quality measure records provided.\n\nFor measure CLABSI-01, the record identifies the measure as \u201cCentral line-associated bloodstream infection rate,\u201d reported in the unit of per 1,000 line-days for period 2026-Q2. The numerator was 28, the denominator was 397, and exclusions were 21. The reported rate was 74.47 per 1,000 line-days. The event dates listed for this measure were 2026-06-23, 2026-06-24, 2026-09-27, 2026-10-15, and 2026-11-09.\n\nFor measure MED-REC, the record identifies the measure as \u201cMedication reconciliation completion at discharge,\u201d reported as a percent for period 2026-Q1. The numerator was 124, the denominator was 547, and exclusions were 12. The reported rate was 23.18 percent. The event dates listed for this measure were 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nFor measure SEP-B1, the record identifies the measure as \u201cSepsis bundle compliance within 3 hours,\u201d reported as a percent for period 2026-Q1. The numerator was 8, the denominator was 280, and exclusions were 7. The reported rate was 2.93 percent. The event dates listed for this measure were 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15.\n\nAcross the submitted records, the measures include one infection rate measure and two percent-based process completion or compliance measures. The records provide measure identifiers, measure names, units, reporting periods, numerators, denominators, exclusions, calculated rates, and listed event dates. No additional facility details, patient-level details, severity classifications, preventability determinations, corrective actions, or outcome descriptions were included in the structured source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "f3d5aae4951c6a83c1ade51c42351a6606d680d45c58e5c132030b7b4a204b23",
-  "latency_ms": 9520,
-  "tokens_in": 491,
-  "tokens_out": 900,
+  "prompt_sha256": "87f62b48d6198b71d0bb5df8fc41238dc9d64638471104bf2b8d35df79953797",
+  "latency_ms": 10967,
+  "tokens_in": 620,
+  "tokens_out": 866,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:32:04"
+  "ts": "2026-12-30T19:28:52"
  }
 }

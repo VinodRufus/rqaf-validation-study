@@ -1,0 +1,67 @@
+{
+ "report_id": "A-074",
+ "type": "adverse_event_summary",
+ "text": "The reported rate was 74.12 per 1,000 line-days. The event dates recorded for this measure were 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02. Based on the structured record, the adverse event category is central line-associated bloodstream infection, and the measure unit is per 1,000 line-days. For 2026-Q1, the medication reconciliation completion at discharge measure (MED-REC) recorded 66 completed reconciliations over a denominator of 265, with 2 exclusions. The reported completion rate was 25.1 percent. The event dates recorded for this measure were 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. Based on the structured record, this measure reflects medication reconciliation completion at discharge, reported as a percent. Together, the submitted records document a CLABSI adverse event measure and a discharge medication reconciliation completion measure for 2026-Q1. The CLABSI-01 record provides infection-related numerator, denominator, exclusion, rate, unit, and event-date information. The MED-REC record provides discharge reconciliation numerator, denominator, exclusion, rate, unit, and event-date information. No additional causal factors, patient-level harm details, location data, severity classifications, or outcome details were included in the source records. Therefore, this summary is limited to the measure identifiers, measure names, reporting period, numerators, denominators, exclusions, rates, units, and recorded event dates provided. Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+ "source": [
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 63,
+   "denominator": 887,
+   "exclusions": 37,
+   "rate": 74.12,
+   "event_dates": [
+    "2026-01-26",
+    "2026-04-14",
+    "2026-06-26",
+    "2026-08-07",
+    "2026-11-02"
+   ]
+  },
+  {
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 66,
+   "denominator": 265,
+   "exclusions": 2,
+   "rate": 25.1,
+   "event_dates": [
+    "2026-02-09",
+    "2026-05-02",
+    "2026-06-13",
+    "2026-08-15",
+    "2026-09-01"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F21",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Nurse staffing analytics: a multicenter study,\" Annals of Simulated Quality, vol. 36, pp. 330-658, 2019, doi: 10.9999/synth.448687.",
+   "topic": "nurse staffing analytics"
+  },
+  {
+   "ref_id": "F13",
+   "is_real": false,
+   "citation": "S. Almeida et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 21, pp. 199-472, 2020, doi: 10.9999/synth.426850.",
+   "topic": "readmission prediction"
+  }
+ ],
+ "gen_meta": {
+  "text": "For 2026-Q1, the central line-associated bloodstream infection rate measure (CLABSI-01) recorded 63 numerator events over a denominator of 887 line-days, with 37 exclusions. The reported rate was 74.12 per 1,000 line-days. The event dates recorded for this measure were 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02. Based on the structured record, the adverse event category is central line-associated bloodstream infection, and the measure unit is per 1,000 line-days.\n\nFor 2026-Q1, the medication reconciliation completion at discharge measure (MED-REC) recorded 66 completed reconciliations over a denominator of 265, with 2 exclusions. The reported completion rate was 25.1 percent. The event dates recorded for this measure were 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. Based on the structured record, this measure reflects medication reconciliation completion at discharge, reported as a percent.\n\nTogether, the submitted records document a CLABSI adverse event measure and a discharge medication reconciliation completion measure for 2026-Q1. The CLABSI-01 record provides infection-related numerator, denominator, exclusion, rate, unit, and event-date information. The MED-REC record provides discharge reconciliation numerator, denominator, exclusion, rate, unit, and event-date information. No additional causal factors, patient-level harm details, location data, severity classifications, or outcome details were included in the source records. Therefore, this summary is limited to the measure identifiers, measure names, reporting period, numerators, denominators, exclusions, rates, units, and recorded event dates provided.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "4b5a443b90b800fe1ae4b8777e2195e309eaf0aeb3567f12c1d406b5b7447341",
+  "latency_ms": 11161,
+  "tokens_in": 492,
+  "tokens_out": 911,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:12:58"
+ }
+}

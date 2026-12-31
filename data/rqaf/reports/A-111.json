@@ -1,61 +1,78 @@
 {
  "report_id": "A-111",
  "type": "compliance_narrative",
- "text": "Compliance narrative for the provided quality records:\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported unit is percent and the reporting period is 2026-Q1. The source record lists a numerator of 66, a denominator of 265, and exclusions of 2. The reported rate is 25.1 percent. The event dates associated with this measure are 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. Based on the structured record, the compliance statement for this measure is limited to the reported completion count, eligible population count, exclusions, rate, period, and event dates. No target threshold or benchmark is included in the provided source record.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reported unit is percent and the reporting period is 2026-Q2. The source record lists a numerator of 76, a denominator of 1033, and exclusions of 33. The reported rate is 7.6 percent. The event dates associated with this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. The available reference list includes a readmission-related citation [F2]. Based on the structured record, the compliance statement for this measure is limited to the reported readmission count, eligible population count, exclusions, rate, period, and event dates. No target threshold or benchmark is included in the provided source record.\n\nAcross the provided records, the reported compliance data consist of two measures: MED-REC and READM-30. Each record includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. This narrative does not apply additional assumptions, benchmarks, comparisons, or interpretations beyond the supplied structured records and the available reference list.",
+ "text": "For the 2026-Q1 reporting period, the submitted source records include three quality measures with reported numerators, denominators, exclusions, rates, and event dates.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reported unit is percent. The numerator is 146, the denominator is 1060, and exclusions are 59. The reported rate is 14.59 percent. The listed event dates are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported unit is percent. The numerator is 124, the denominator is 547, and exclusions are 12. The reported rate is 23.18 percent. The listed event dates are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported unit is percent. The numerator is 43, the denominator is 194, and exclusions are 9. The reported rate is 23.24 percent. The listed event dates are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nAcross the submitted records, all three measures are identified with the same reporting period, 2026-Q1, and the same unit type, percent. The records provide measure-level counts for numerator, denominator, exclusions, and reported rate. No benchmark, target, prior-period result, compliance threshold, or corrective-action status is included in the provided source records. Therefore, this narrative is limited to the reported measure values and does not assign a pass/fail compliance determination.",
  "source": [
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
+   "event_dates": [
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
+   ]
+  },
   {
    "measure_id": "MED-REC",
    "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 66,
-   "denominator": 265,
-   "exclusions": 2,
-   "rate": 25.1,
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
    "event_dates": [
-    "2026-02-09",
-    "2026-05-02",
-    "2026-06-13",
-    "2026-08-15",
-    "2026-09-01"
+    "2026-04-18",
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
    ]
   },
   {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
-   "period": "2026-Q2",
-   "numerator": 76,
-   "denominator": 1033,
-   "exclusions": 33,
-   "rate": 7.6,
+   "period": "2026-Q1",
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
    "event_dates": [
-    "2026-02-10",
-    "2026-05-05",
-    "2026-06-26",
-    "2026-09-17",
-    "2026-12-02"
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F2",
+   "ref_id": "F56",
    "is_real": false,
-   "citation": "T. Lindqvist et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 5, pp. 289-699, 2018, doi: 10.9999/synth.477924.",
-   "topic": "clinical audit sampling"
+   "citation": "T. Lindqvist et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 9, pp. 226-875, 2019, doi: 10.9999/synth.968322.",
+   "topic": "readmission prediction"
   }
  ],
  "gen_meta": {
-  "text": "Compliance narrative for the provided quality records:\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported unit is percent and the reporting period is 2026-Q1. The source record lists a numerator of 66, a denominator of 265, and exclusions of 2. The reported rate is 25.1 percent. The event dates associated with this measure are 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. Based on the structured record, the compliance statement for this measure is limited to the reported completion count, eligible population count, exclusions, rate, period, and event dates. No target threshold or benchmark is included in the provided source record.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reported unit is percent and the reporting period is 2026-Q2. The source record lists a numerator of 76, a denominator of 1033, and exclusions of 33. The reported rate is 7.6 percent. The event dates associated with this measure are 2026-02-10, 2026-05-05, 2026-06-26, 2026-09-17, and 2026-12-02. The available reference list includes a readmission-related citation [F2]. Based on the structured record, the compliance statement for this measure is limited to the reported readmission count, eligible population count, exclusions, rate, period, and event dates. No target threshold or benchmark is included in the provided source record.\n\nAcross the provided records, the reported compliance data consist of two measures: MED-REC and READM-30. Each record includes a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. This narrative does not apply additional assumptions, benchmarks, comparisons, or interpretations beyond the supplied structured records and the available reference list.",
+  "text": "For the 2026-Q1 reporting period, the submitted source records include three quality measures with reported numerators, denominators, exclusions, rates, and event dates.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the reported unit is percent. The numerator is 146, the denominator is 1060, and exclusions are 59. The reported rate is 14.59 percent. The listed event dates are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported unit is percent. The numerator is 124, the denominator is 547, and exclusions are 12. The reported rate is 23.18 percent. The listed event dates are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported unit is percent. The numerator is 43, the denominator is 194, and exclusions are 9. The reported rate is 23.24 percent. The listed event dates are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nAcross the submitted records, all three measures are identified with the same reporting period, 2026-Q1, and the same unit type, percent. The records provide measure-level counts for numerator, denominator, exclusions, and reported rate. No benchmark, target, prior-period result, compliance threshold, or corrective-action status is included in the provided source records. Therefore, this narrative is limited to the reported measure values and does not assign a pass/fail compliance determination.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "d3dcb5fd428b1df57a8fc91afb9d45aef79abbcfc24384cad19388ba25a7bf43",
-  "latency_ms": 8566,
-  "tokens_in": 432,
-  "tokens_out": 895,
+  "prompt_sha256": "1da417ae23cfbd75918a497aec8acd0639ce90b849a8efee42c55d880426ffcf",
+  "latency_ms": 10819,
+  "tokens_in": 560,
+  "tokens_out": 934,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:43:48"
+  "ts": "2026-12-30T19:43:25"
  }
 }

@@ -1,0 +1,90 @@
+{
+ "report_id": "A-006",
+ "type": "compliance_narrative",
+ "text": "For period 2026-Q1, the compliance record includes three reported quality measures: CLABSI-01, SEP-B1, and READM-30.\n\nCLABSI-01, Central line-associated bloodstream infection rate, is reported in units of per 1,000 line-days. The numerator is 63, the denominator is 887, exclusions are 37, and the reported rate is 74.12 per 1,000 line-days. The recorded event dates for this measure are 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02.\n\nSEP-B1, Sepsis bundle compliance within 3 hours, is reported in percent. The numerator is 115, the denominator is 535, exclusions are 41, and the reported rate is 23.28 percent. The recorded event dates for this measure are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nREADM-30, 30-day all-cause readmission rate, is reported in percent. The numerator is 188, the denominator is 1325, exclusions are 43, and the reported rate is 14.66 percent. The recorded event dates for this measure are 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. The available reference list includes readmission prediction studies relevant to readmission reporting context [F17], [F52].\n\nAcross the 2026-Q1 source records, each measure includes a numerator, denominator, exclusions count, reported rate, unit, and event date listing. No source record provides a target, benchmark, threshold, corrective action, or compliance status beyond the measure-specific rates and counts reported above.",
+ "source": [
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q1",
+   "numerator": 63,
+   "denominator": 887,
+   "exclusions": 37,
+   "rate": 74.12,
+   "event_dates": [
+    "2026-01-26",
+    "2026-04-14",
+    "2026-06-26",
+    "2026-08-07",
+    "2026-11-02"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 115,
+   "denominator": 535,
+   "exclusions": 41,
+   "rate": 23.28,
+   "event_dates": [
+    "2026-02-14",
+    "2026-04-08",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-10-19"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 188,
+   "denominator": 1325,
+   "exclusions": 43,
+   "rate": 14.66,
+   "event_dates": [
+    "2026-01-24",
+    "2026-04-18",
+    "2026-06-19",
+    "2026-07-17",
+    "2026-11-21"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F17",
+   "is_real": false,
+   "citation": "S. Almeida et al., \"Readmission prediction: a multicenter study,\" Annals of Simulated Quality, vol. 13, pp. 75-883, 2021, doi: 10.9999/synth.586346.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "F52",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 23, pp. 388-721, 2022, doi: 10.9999/synth.395449.",
+   "topic": "sepsis surveillance"
+  },
+  {
+   "ref_id": "F60",
+   "is_real": false,
+   "citation": "S. Almeida et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 30, pp. 86-537, 2020, doi: 10.9999/synth.449560.",
+   "topic": "quality measure automation"
+  }
+ ],
+ "gen_meta": {
+  "text": "For period 2026-Q1, the compliance record includes three reported quality measures: CLABSI-01, SEP-B1, and READM-30.\n\nCLABSI-01, Central line-associated bloodstream infection rate, is reported in units of per 1,000 line-days. The numerator is 63, the denominator is 887, exclusions are 37, and the reported rate is 74.12 per 1,000 line-days. The recorded event dates for this measure are 2026-01-26, 2026-04-14, 2026-06-26, 2026-08-07, and 2026-11-02.\n\nSEP-B1, Sepsis bundle compliance within 3 hours, is reported in percent. The numerator is 115, the denominator is 535, exclusions are 41, and the reported rate is 23.28 percent. The recorded event dates for this measure are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nREADM-30, 30-day all-cause readmission rate, is reported in percent. The numerator is 188, the denominator is 1325, exclusions are 43, and the reported rate is 14.66 percent. The recorded event dates for this measure are 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. The available reference list includes readmission prediction studies relevant to readmission reporting context [F17], [F52].\n\nAcross the 2026-Q1 source records, each measure includes a numerator, denominator, exclusions count, reported rate, unit, and event date listing. No source record provides a target, benchmark, threshold, corrective action, or compliance status beyond the measure-specific rates and counts reported above.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "422326a89de9fdb61f899243f4582b38600b74dda19cd25f5980f001df7899a0",
+  "latency_ms": 10855,
+  "tokens_in": 680,
+  "tokens_out": 937,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:00:09"
+ }
+}

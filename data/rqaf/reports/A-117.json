@@ -1,23 +1,23 @@
 {
  "report_id": "A-117",
  "type": "compliance_narrative",
- "text": "",
+ "text": "For the 2026-Q1 reporting period, the provided records document compliance results for medication reconciliation completion at discharge and hospital-acquired pressure injury rate.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported unit is percent. The numerator was 124 and the denominator was 547, with 12 exclusions. The recorded rate was 23.18 percent. The event dates listed for this measure were 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03. Based on the supplied record, these values constitute the complete reported data elements for this measure in the 2026-Q1 period.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported unit is percent. The numerator was 43 and the denominator was 194, with 9 exclusions. The recorded rate was 23.24 percent. The event dates listed for this measure were 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. Based on the supplied record, these values constitute the complete reported data elements for this measure in the 2026-Q1 period.\n\nThe two measure records show that both measures include a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. No benchmark, target threshold, prior-period result, facility-level stratification, or corrective action record was included in the supplied data. Therefore, this narrative is limited to the documented 2026-Q1 measure results and does not characterize performance as meeting or not meeting a standard beyond the reported rates, counts, exclusions, and dates provided in the source records.",
  "source": [
   {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 115,
-   "denominator": 535,
-   "exclusions": 41,
-   "rate": 23.28,
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
    "event_dates": [
-    "2026-02-14",
-    "2026-04-08",
-    "2026-08-18",
-    "2026-09-28",
-    "2026-10-19"
+    "2026-04-18",
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
    ]
   },
   {
@@ -25,49 +25,49 @@
    "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F13",
+   "ref_id": "F23",
    "is_real": false,
-   "citation": "S. Almeida et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 21, pp. 199-472, 2020, doi: 10.9999/synth.426850.",
-   "topic": "readmission prediction"
+   "citation": "T. Lindqvist et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 10, pp. 340-679, 2021, doi: 10.9999/synth.289936.",
+   "topic": "clinical audit sampling"
   },
   {
-   "ref_id": "F5",
+   "ref_id": "R6",
+   "is_real": true,
+   "citation": "NIST CSWP 29, The NIST Cybersecurity Framework (CSF) 2.0, 2024.",
+   "topic": "cybersecurity framework"
+  },
+  {
+   "ref_id": "F33",
    "is_real": false,
-   "citation": "K. Watanabe et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 38, pp. 121-652, 2021, doi: 10.9999/synth.278488.",
+   "citation": "P. Novak et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 14, pp. 212-862, 2022, doi: 10.9999/synth.512772.",
    "topic": "sepsis surveillance"
-  },
-  {
-   "ref_id": "F44",
-   "is_real": false,
-   "citation": "A. Marchetti et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 18, pp. 330-487, 2025, doi: 10.9999/synth.435770.",
-   "topic": "quality measure automation"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "For the 2026-Q1 reporting period, the provided records document compliance results for medication reconciliation completion at discharge and hospital-acquired pressure injury rate.\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the reported unit is percent. The numerator was 124 and the denominator was 547, with 12 exclusions. The recorded rate was 23.18 percent. The event dates listed for this measure were 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03. Based on the supplied record, these values constitute the complete reported data elements for this measure in the 2026-Q1 period.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the reported unit is percent. The numerator was 43 and the denominator was 194, with 9 exclusions. The recorded rate was 23.24 percent. The event dates listed for this measure were 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. Based on the supplied record, these values constitute the complete reported data elements for this measure in the 2026-Q1 period.\n\nThe two measure records show that both measures include a measure identifier, measure name, unit, reporting period, numerator, denominator, exclusions, rate, and event dates. No benchmark, target threshold, prior-period result, facility-level stratification, or corrective action record was included in the supplied data. Therefore, this narrative is limited to the documented 2026-Q1 measure results and does not characterize performance as meeting or not meeting a standard beyond the reported rates, counts, exclusions, and dates provided in the source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "827f0ca5c3fb1bc329399339f1439727c1fa61ae10dc61ccfa125ba297c6a0af",
-  "latency_ms": 9931,
-  "tokens_in": 545,
-  "tokens_out": 900,
+  "prompt_sha256": "a63a59e70dd0b27a8877e05ec1d209058fe6ba49feca5ad095bb6956651f699f",
+  "latency_ms": 8901,
+  "tokens_in": 515,
+  "tokens_out": 723,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:44:42"
+  "ts": "2026-12-30T19:44:25"
  }
 }

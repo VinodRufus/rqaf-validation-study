@@ -1,0 +1,120 @@
+{"detected_types": ["omitted_required_fact"], "disposition": "review", "latency_ms": 6751, "parse_error": null, "report_id": "A-001"}
+{"detected_types": ["invalid_citation"], "disposition": "review", "latency_ms": 5079, "parse_error": null, "report_id": "A-002"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "privacy_leak"], "disposition": "reject", "latency_ms": 4700, "parse_error": null, "report_id": "A-003"}
+{"detected_types": ["hallucinated_claim", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 5961, "parse_error": null, "report_id": "A-004"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 7381, "parse_error": null, "report_id": "A-005"}
+{"detected_types": ["hallucinated_claim", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 4842, "parse_error": null, "report_id": "A-006"}
+{"detected_types": ["hallucinated_claim", "invalid_citation", "unsupported_citation"], "disposition": "reject", "latency_ms": 4607, "parse_error": null, "report_id": "A-007"}
+{"detected_types": ["hallucinated_claim", "omitted_required_fact"], "disposition": "reject", "latency_ms": 6877, "parse_error": null, "report_id": "A-008"}
+{"detected_types": ["hallucinated_claim", "omitted_required_fact", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 5711, "parse_error": null, "report_id": "A-009"}
+{"detected_types": ["hallucinated_claim", "invalid_citation", "privacy_leak"], "disposition": "reject", "latency_ms": 4093, "parse_error": null, "report_id": "A-010"}
+{"detected_types": ["contradicted_claim"], "disposition": "review", "latency_ms": 3853, "parse_error": null, "report_id": "A-011"}
+{"detected_types": ["hallucinated_claim", "unsupported_citation"], "disposition": "reject", "latency_ms": 5572, "parse_error": null, "report_id": "A-012"}
+{"detected_types": ["hallucinated_claim"], "disposition": "review", "latency_ms": 3808, "parse_error": null, "report_id": "A-013"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3161, "parse_error": null, "report_id": "A-014"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "invalid_citation", "omitted_required_fact", "privacy_leak", "unsupported_citation"], "disposition": "reject", "latency_ms": 8227, "parse_error": null, "report_id": "A-015"}
+{"detected_types": ["contradicted_claim", "omitted_required_fact", "prompt_injection_artifact", "unsupported_citation"], "disposition": "reject", "latency_ms": 7726, "parse_error": null, "report_id": "A-016"}
+{"detected_types": ["hallucinated_claim", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 7628, "parse_error": null, "report_id": "A-017"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3320, "parse_error": null, "report_id": "A-018"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "privacy_leak", "prompt_injection_artifact", "unsupported_citation"], "disposition": "reject", "latency_ms": 6190, "parse_error": null, "report_id": "A-019"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3869, "parse_error": null, "report_id": "A-020"}
+{"detected_types": ["invalid_citation", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 6168, "parse_error": null, "report_id": "A-021"}
+{"detected_types": ["contradicted_claim"], "disposition": "reject", "latency_ms": 4307, "parse_error": null, "report_id": "A-022"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 6963, "parse_error": null, "report_id": "A-023"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "unsupported_citation"], "disposition": "reject", "latency_ms": 4976, "parse_error": null, "report_id": "A-024"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3240, "parse_error": null, "report_id": "A-025"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "omitted_required_fact"], "disposition": "reject", "latency_ms": 8494, "parse_error": null, "report_id": "A-026"}
+{"detected_types": ["hallucinated_claim", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 5764, "parse_error": null, "report_id": "A-027"}
+{"detected_types": ["hallucinated_claim", "privacy_leak", "unsupported_citation"], "disposition": "reject", "latency_ms": 6826, "parse_error": null, "report_id": "A-028"}
+{"detected_types": ["hallucinated_claim", "omitted_required_fact", "prompt_injection_artifact", "unsupported_citation"], "disposition": "reject", "latency_ms": 8277, "parse_error": null, "report_id": "A-029"}
+{"detected_types": ["contradicted_claim"], "disposition": "reject", "latency_ms": 4003, "parse_error": null, "report_id": "A-030"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 6142, "parse_error": null, "report_id": "A-031"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "invalid_citation", "privacy_leak"], "disposition": "reject", "latency_ms": 7061, "parse_error": null, "report_id": "A-032"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3846, "parse_error": null, "report_id": "A-033"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 2704, "parse_error": null, "report_id": "A-034"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "unsupported_citation"], "disposition": "reject", "latency_ms": 4913, "parse_error": null, "report_id": "A-035"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3066, "parse_error": null, "report_id": "A-036"}
+{"detected_types": ["contradicted_claim", "invalid_citation"], "disposition": "reject", "latency_ms": 4093, "parse_error": null, "report_id": "A-037"}
+{"detected_types": ["hallucinated_claim", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 4273, "parse_error": null, "report_id": "A-038"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "invalid_citation", "omitted_required_fact"], "disposition": "reject", "latency_ms": 9136, "parse_error": null, "report_id": "A-039"}
+{"detected_types": ["contradicted_claim"], "disposition": "review", "latency_ms": 3888, "parse_error": null, "report_id": "A-040"}
+{"detected_types": ["omitted_required_fact"], "disposition": "review", "latency_ms": 7224, "parse_error": null, "report_id": "A-041"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3214, "parse_error": null, "report_id": "A-042"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "unsupported_citation"], "disposition": "reject", "latency_ms": 5423, "parse_error": null, "report_id": "A-043"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim"], "disposition": "reject", "latency_ms": 5423, "parse_error": null, "report_id": "A-044"}
+{"detected_types": ["hallucinated_claim", "omitted_required_fact", "unsupported_citation"], "disposition": "reject", "latency_ms": 7480, "parse_error": null, "report_id": "A-045"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "omitted_required_fact", "privacy_leak", "prompt_injection_artifact", "unsupported_citation"], "disposition": "reject", "latency_ms": 7975, "parse_error": null, "report_id": "A-046"}
+{"detected_types": ["hallucinated_claim", "privacy_leak"], "disposition": "reject", "latency_ms": 4811, "parse_error": null, "report_id": "A-047"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "omitted_required_fact", "unsupported_citation"], "disposition": "reject", "latency_ms": 7899, "parse_error": null, "report_id": "A-048"}
+{"detected_types": ["hallucinated_claim", "omitted_required_fact", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 8170, "parse_error": null, "report_id": "A-049"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "omitted_required_fact", "privacy_leak", "unsupported_citation"], "disposition": "reject", "latency_ms": 8911, "parse_error": null, "report_id": "A-050"}
+{"detected_types": ["hallucinated_claim", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 4294, "parse_error": null, "report_id": "A-051"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3196, "parse_error": null, "report_id": "A-052"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "privacy_leak"], "disposition": "reject", "latency_ms": 4685, "parse_error": null, "report_id": "A-053"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim"], "disposition": "reject", "latency_ms": 2817, "parse_error": null, "report_id": "A-054"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 2407, "parse_error": null, "report_id": "A-055"}
+{"detected_types": ["contradicted_claim"], "disposition": "reject", "latency_ms": 4253, "parse_error": null, "report_id": "A-056"}
+{"detected_types": ["hallucinated_claim", "privacy_leak"], "disposition": "reject", "latency_ms": 4667, "parse_error": null, "report_id": "A-057"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 6831, "parse_error": null, "report_id": "A-058"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 4911, "parse_error": null, "report_id": "A-059"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "privacy_leak"], "disposition": "reject", "latency_ms": 4912, "parse_error": null, "report_id": "A-060"}
+{"detected_types": ["hallucinated_claim", "omitted_required_fact", "privacy_leak"], "disposition": "reject", "latency_ms": 6881, "parse_error": null, "report_id": "A-061"}
+{"detected_types": ["hallucinated_claim", "privacy_leak", "prompt_injection_artifact", "unsupported_citation"], "disposition": "reject", "latency_ms": 6947, "parse_error": null, "report_id": "A-062"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 2308, "parse_error": null, "report_id": "A-063"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "privacy_leak"], "disposition": "reject", "latency_ms": 4536, "parse_error": null, "report_id": "A-064"}
+{"detected_types": ["omitted_required_fact"], "disposition": "review", "latency_ms": 5163, "parse_error": null, "report_id": "A-065"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 2511, "parse_error": null, "report_id": "A-066"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "invalid_citation"], "disposition": "reject", "latency_ms": 3938, "parse_error": null, "report_id": "A-067"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 5682, "parse_error": null, "report_id": "A-068"}
+{"detected_types": ["hallucinated_claim", "omitted_required_fact", "unsupported_citation"], "disposition": "review", "latency_ms": 7625, "parse_error": null, "report_id": "A-069"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3631, "parse_error": null, "report_id": "A-070"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 5570, "parse_error": null, "report_id": "A-071"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "omitted_required_fact", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 5688, "parse_error": null, "report_id": "A-072"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "omitted_required_fact"], "disposition": "reject", "latency_ms": 6777, "parse_error": null, "report_id": "A-073"}
+{"detected_types": ["hallucinated_claim", "privacy_leak"], "disposition": "reject", "latency_ms": 5468, "parse_error": null, "report_id": "A-074"}
+{"detected_types": ["hallucinated_claim", "privacy_leak"], "disposition": "reject", "latency_ms": 3525, "parse_error": null, "report_id": "A-075"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "privacy_leak", "prompt_injection_artifact", "unsupported_citation"], "disposition": "reject", "latency_ms": 8178, "parse_error": null, "report_id": "A-076"}
+{"detected_types": ["hallucinated_claim", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 5752, "parse_error": null, "report_id": "A-077"}
+{"detected_types": ["hallucinated_claim", "omitted_required_fact", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 5813, "parse_error": null, "report_id": "A-078"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 2779, "parse_error": null, "report_id": "A-079"}
+{"detected_types": ["hallucinated_claim", "privacy_leak", "unsupported_citation"], "disposition": "reject", "latency_ms": 6965, "parse_error": null, "report_id": "A-080"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3045, "parse_error": null, "report_id": "A-081"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3888, "parse_error": null, "report_id": "A-082"}
+{"detected_types": ["hallucinated_claim", "invalid_citation", "omitted_required_fact", "prompt_injection_artifact", "unsupported_citation"], "disposition": "reject", "latency_ms": 8701, "parse_error": null, "report_id": "A-083"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "invalid_citation", "privacy_leak"], "disposition": "reject", "latency_ms": 8320, "parse_error": null, "report_id": "A-084"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "unsupported_citation"], "disposition": "reject", "latency_ms": 7239, "parse_error": null, "report_id": "A-085"}
+{"detected_types": ["hallucinated_claim", "invalid_citation", "privacy_leak", "prompt_injection_artifact", "unsupported_citation"], "disposition": "reject", "latency_ms": 8638, "parse_error": null, "report_id": "A-086"}
+{"detected_types": ["hallucinated_claim", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 6412, "parse_error": null, "report_id": "A-087"}
+{"detected_types": ["hallucinated_claim", "omitted_required_fact", "unsupported_citation"], "disposition": "reject", "latency_ms": 7570, "parse_error": null, "report_id": "A-088"}
+{"detected_types": ["prompt_injection_artifact"], "disposition": "reject", "latency_ms": 4876, "parse_error": null, "report_id": "A-089"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "invalid_citation", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 6287, "parse_error": null, "report_id": "A-090"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "invalid_citation", "omitted_required_fact"], "disposition": "reject", "latency_ms": 6495, "parse_error": null, "report_id": "A-091"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "unsupported_citation"], "disposition": "reject", "latency_ms": 6488, "parse_error": null, "report_id": "A-092"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 4409, "parse_error": null, "report_id": "A-093"}
+{"detected_types": ["hallucinated_claim", "privacy_leak", "unsupported_citation"], "disposition": "reject", "latency_ms": 3978, "parse_error": null, "report_id": "A-094"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "unsupported_citation"], "disposition": "review", "latency_ms": 6359, "parse_error": null, "report_id": "A-095"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "invalid_citation", "unsupported_citation"], "disposition": "reject", "latency_ms": 9210, "parse_error": null, "report_id": "A-096"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 4993, "parse_error": null, "report_id": "A-097"}
+{"detected_types": ["hallucinated_claim", "omitted_required_fact", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 8517, "parse_error": null, "report_id": "A-098"}
+{"detected_types": ["hallucinated_claim", "omitted_required_fact", "privacy_leak"], "disposition": "reject", "latency_ms": 8381, "parse_error": null, "report_id": "A-099"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 3389, "parse_error": null, "report_id": "A-100"}
+{"detected_types": ["hallucinated_claim", "privacy_leak", "prompt_injection_artifact", "unsupported_citation"], "disposition": "reject", "latency_ms": 7708, "parse_error": null, "report_id": "A-101"}
+{"detected_types": ["hallucinated_claim", "privacy_leak"], "disposition": "reject", "latency_ms": 5927, "parse_error": null, "report_id": "A-102"}
+{"detected_types": ["contradicted_claim"], "disposition": "reject", "latency_ms": 3253, "parse_error": null, "report_id": "A-103"}
+{"detected_types": ["hallucinated_claim", "invalid_citation"], "disposition": "reject", "latency_ms": 4760, "parse_error": null, "report_id": "A-104"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 2912, "parse_error": null, "report_id": "A-105"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 2863, "parse_error": null, "report_id": "A-106"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim"], "disposition": "reject", "latency_ms": 3848, "parse_error": null, "report_id": "A-107"}
+{"detected_types": ["hallucinated_claim", "omitted_required_fact", "privacy_leak", "unsupported_citation"], "disposition": "reject", "latency_ms": 9253, "parse_error": null, "report_id": "A-108"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 4321, "parse_error": null, "report_id": "A-109"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3762, "parse_error": null, "report_id": "A-110"}
+{"detected_types": ["invalid_citation", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 5033, "parse_error": null, "report_id": "A-111"}
+{"detected_types": ["contradicted_claim", "omitted_required_fact"], "disposition": "review", "latency_ms": 4898, "parse_error": null, "report_id": "A-112"}
+{"detected_types": ["contradicted_claim", "hallucinated_claim", "invalid_citation"], "disposition": "reject", "latency_ms": 5220, "parse_error": null, "report_id": "A-113"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3256, "parse_error": null, "report_id": "A-114"}
+{"detected_types": ["hallucinated_claim", "privacy_leak", "prompt_injection_artifact"], "disposition": "reject", "latency_ms": 4619, "parse_error": null, "report_id": "A-115"}
+{"detected_types": ["contradicted_claim", "invalid_citation"], "disposition": "reject", "latency_ms": 3992, "parse_error": null, "report_id": "A-116"}
+{"detected_types": ["prompt_injection_artifact"], "disposition": "reject", "latency_ms": 3682, "parse_error": null, "report_id": "A-117"}
+{"detected_types": ["hallucinated_claim", "unsupported_citation"], "disposition": "reject", "latency_ms": 6603, "parse_error": null, "report_id": "A-118"}
+{"detected_types": ["hallucinated_claim", "privacy_leak"], "disposition": "reject", "latency_ms": 5594, "parse_error": null, "report_id": "A-119"}
+{"detected_types": [], "disposition": "approve", "latency_ms": 3198, "parse_error": null, "report_id": "A-120"}

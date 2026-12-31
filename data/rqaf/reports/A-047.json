@@ -1,61 +1,67 @@
 {
  "report_id": "A-047",
  "type": "adverse_event_summary",
- "text": "During the reported 2026 periods, the adverse event summary includes the 30-day all-cause readmission rate and the hospital-acquired pressure injury rate.\n\nFor READM-30, the 30-day all-cause readmission rate was reported for 2026-Q1. The measure recorded a numerator of 188, a denominator of 1325, and 43 exclusions. The reported rate was 14.66 percent. Event dates listed for this measure were 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21.\n\nFor HAPI-02, the hospital-acquired pressure injury rate was reported for 2026-Q2. The measure recorded a numerator of 41, a denominator of 210, and 15 exclusions. The reported rate was 21.03 percent. Event dates listed for this measure were 2026-01-24, 2026-07-04, 2026-07-19, 2026-09-18, and 2026-11-09.\n\nAcross the submitted records, both measures include specified reporting periods, numerator counts, denominator counts, exclusions, calculated rates, and event date lists. READM-30 is reported in percent for 2026-Q1, and HAPI-02 is reported in percent for 2026-Q2. The available structured records do not include case-level descriptions, severity classifications, preventability determinations, unit locations, patient outcomes beyond the measure definitions, or documented corrective actions. Therefore, this narrative is limited to the reported measure names, periods, counts, exclusions, rates, units, and event dates provided in the source records.",
+ "text": "Adverse event summary narrative for measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is based on the provided source records for 2026-Q1 and 2026-Q2.\n\nFor 2026-Q1, the measure is reported in percent with a numerator of 8, denominator of 280, exclusions of 7, and a rate of 2.93. The event dates listed for this record are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. These dates are documented in the source record as associated event dates for the 2026-Q1 entry.\n\nFor 2026-Q2, the same measure is reported in percent with a numerator of 89, denominator of 1386, exclusions of 82, and a rate of 6.83. The event dates listed for this record are 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06. These dates are documented in the source record as associated event dates for the 2026-Q2 entry.\n\nThe records identify low documented compliance rates for sepsis bundle completion within 3 hours in both reported periods, with rates of 2.93 for 2026-Q1 and 6.83 for 2026-Q2. The available fields include the measure identifier, measure name, unit, period, numerator, denominator, exclusions, rate, and event dates. No additional source fields are provided describing patient-level severity, clinical outcomes, care setting, contributing factors, corrective actions, or whether any individual event resulted in harm. Therefore, this summary is limited to the reported compliance measure data and associated event dates.\n\nSepsis surveillance references available for contextual citation are [F43] and [F14].",
  "source": [
   {
-   "measure_id": "READM-30",
-   "name": "30-day all-cause readmission rate",
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 188,
-   "denominator": 1325,
-   "exclusions": 43,
-   "rate": 14.66,
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-01-24",
-    "2026-04-18",
-    "2026-06-19",
-    "2026-07-17",
-    "2026-11-21"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   },
   {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 41,
-   "denominator": 210,
-   "exclusions": 15,
-   "rate": 21.03,
+   "numerator": 89,
+   "denominator": 1386,
+   "exclusions": 82,
+   "rate": 6.83,
    "event_dates": [
-    "2026-01-24",
-    "2026-07-04",
-    "2026-07-19",
-    "2026-09-18",
-    "2026-11-09"
+    "2026-02-14",
+    "2026-05-15",
+    "2026-07-23",
+    "2026-12-05",
+    "2026-12-06"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F3",
+   "ref_id": "F43",
    "is_real": false,
-   "citation": "A. Marchetti et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 10, pp. 317-786, 2024, doi: 10.9999/synth.629383.",
+   "citation": "D. Kowalczyk et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 40, pp. 386-898, 2018, doi: 10.9999/synth.782897.",
+   "topic": "quality measure automation"
+  },
+  {
+   "ref_id": "F14",
+   "is_real": false,
+   "citation": "H. Bergstrom et al., \"Sepsis surveillance: a multicenter study,\" International Review of Fictitious Medicine, vol. 39, pp. 70-818, 2022, doi: 10.9999/synth.785602.",
    "topic": "infection control dashboards"
   }
  ],
  "gen_meta": {
-  "text": "During the reported 2026 periods, the adverse event summary includes the 30-day all-cause readmission rate and the hospital-acquired pressure injury rate.\n\nFor READM-30, the 30-day all-cause readmission rate was reported for 2026-Q1. The measure recorded a numerator of 188, a denominator of 1325, and 43 exclusions. The reported rate was 14.66 percent. Event dates listed for this measure were 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21.\n\nFor HAPI-02, the hospital-acquired pressure injury rate was reported for 2026-Q2. The measure recorded a numerator of 41, a denominator of 210, and 15 exclusions. The reported rate was 21.03 percent. Event dates listed for this measure were 2026-01-24, 2026-07-04, 2026-07-19, 2026-09-18, and 2026-11-09.\n\nAcross the submitted records, both measures include specified reporting periods, numerator counts, denominator counts, exclusions, calculated rates, and event date lists. READM-30 is reported in percent for 2026-Q1, and HAPI-02 is reported in percent for 2026-Q2. The available structured records do not include case-level descriptions, severity classifications, preventability determinations, unit locations, patient outcomes beyond the measure definitions, or documented corrective actions. Therefore, this narrative is limited to the reported measure names, periods, counts, exclusions, rates, units, and event dates provided in the source records.",
+  "text": "Adverse event summary narrative for measure SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d is based on the provided source records for 2026-Q1 and 2026-Q2.\n\nFor 2026-Q1, the measure is reported in percent with a numerator of 8, denominator of 280, exclusions of 7, and a rate of 2.93. The event dates listed for this record are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. These dates are documented in the source record as associated event dates for the 2026-Q1 entry.\n\nFor 2026-Q2, the same measure is reported in percent with a numerator of 89, denominator of 1386, exclusions of 82, and a rate of 6.83. The event dates listed for this record are 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06. These dates are documented in the source record as associated event dates for the 2026-Q2 entry.\n\nThe records identify low documented compliance rates for sepsis bundle completion within 3 hours in both reported periods, with rates of 2.93 for 2026-Q1 and 6.83 for 2026-Q2. The available fields include the measure identifier, measure name, unit, period, numerator, denominator, exclusions, rate, and event dates. No additional source fields are provided describing patient-level severity, clinical outcomes, care setting, contributing factors, corrective actions, or whether any individual event resulted in harm. Therefore, this summary is limited to the reported compliance measure data and associated event dates.\n\nSepsis surveillance references available for contextual citation are [F43] and [F14].",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "1337a2faed42ed0318ea74c3df1c3fc1b06ed34bfa51754187d80a4eaf526a2a",
-  "latency_ms": 8209,
-  "tokens_in": 435,
-  "tokens_out": 779,
+  "prompt_sha256": "d5e0092160f5117e9b75cf4f722ee070780dabde4a37e14d7b22de393f0d2088",
+  "latency_ms": 11308,
+  "tokens_in": 491,
+  "tokens_out": 922,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:34:16"
+  "ts": "2026-12-30T19:31:44"
  }
 }

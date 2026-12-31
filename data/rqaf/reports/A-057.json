@@ -1,61 +1,78 @@
 {
  "report_id": "A-057",
  "type": "compliance_narrative",
- "text": "For 2026-Q1, the medication reconciliation completion at discharge measure, MED-REC, was reported as a percent-based measure. The source record lists a numerator of 66, a denominator of 265, exclusions of 2, and a reported rate of 25.1 percent. The measure name specifies completion of medication reconciliation at discharge. The event dates recorded for MED-REC were 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. No benchmark, target, threshold, or corrective action detail was included in the source record for this measure.\n\nFor the same reporting period, 2026-Q1, the hospital-acquired pressure injury rate measure, HAPI-02, was also reported as a percent-based measure. The source record lists a numerator of 225, a denominator of 1274, exclusions of 32, and a reported rate of 18.12 percent. The measure name identifies the monitored outcome as hospital-acquired pressure injury rate. The event dates recorded for HAPI-02 were 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. No benchmark, target, threshold, or corrective action detail was included in the source record for this measure.\n\nBased strictly on the supplied records, compliance reporting for 2026-Q1 includes measure identifiers, measure names, units, numerators, denominators, exclusions, rates, periods, and event dates for MED-REC and HAPI-02. The records do not provide supporting narrative on methodology, data validation, accountability assignments, performance expectations, or follow-up actions. Therefore, this narrative is limited to the reported measure results and associated event dates without additional interpretation beyond the structured data provided.",
+ "text": "Compliance reporting for the provided 2026 records includes sepsis bundle compliance within 3 hours, 30-day all-cause readmission rate, and a later sepsis bundle compliance record. The sepsis-related measure is aligned with the sepsis surveillance topic represented in the available reference list [F58].\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the 2026-Q1 record reports a numerator of 8, a denominator of 280, exclusions of 7, and a rate of 2.93 percent. The event dates listed for this record are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. These values should be used as the recorded basis for the 2026-Q1 SEP-B1 compliance result.\n\nFor READM-30, \u201c30-day all-cause readmission rate,\u201d the 2026-Q1 record reports a numerator of 146, a denominator of 1060, exclusions of 59, and a rate of 14.59 percent. The event dates listed for this record are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27. This record documents the 2026-Q1 readmission measure result as supplied.\n\nFor SEP-B1 in 2026-Q2, the record reports a numerator of 89, a denominator of 1386, exclusions of 82, and a rate of 6.83 percent. The event dates listed for this record are 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06.\n\nOverall, the supplied compliance narrative is limited to the recorded numerators, denominators, exclusions, rates, periods, measure names, units, and event dates. No additional performance interpretation, benchmarking, causation, or trend conclusion is included beyond the structured records provided.",
  "source": [
   {
-   "measure_id": "MED-REC",
-   "name": "Medication reconciliation completion at discharge",
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 66,
-   "denominator": 265,
-   "exclusions": 2,
-   "rate": 25.1,
+   "numerator": 8,
+   "denominator": 280,
+   "exclusions": 7,
+   "rate": 2.93,
    "event_dates": [
-    "2026-02-09",
-    "2026-05-02",
-    "2026-06-13",
-    "2026-08-15",
-    "2026-09-01"
+    "2026-01-05",
+    "2026-04-13",
+    "2026-04-16",
+    "2026-09-09",
+    "2026-10-15"
    ]
   },
   {
-   "measure_id": "HAPI-02",
-   "name": "Hospital-acquired pressure injury rate",
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "numerator": 146,
+   "denominator": 1060,
+   "exclusions": 59,
+   "rate": 14.59,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
+    "2026-01-04",
+    "2026-04-01",
+    "2026-06-28",
+    "2026-07-12",
+    "2026-12-27"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 89,
+   "denominator": 1386,
+   "exclusions": 82,
+   "rate": 6.83,
+   "event_dates": [
+    "2026-02-14",
+    "2026-05-15",
+    "2026-07-23",
+    "2026-12-05",
+    "2026-12-06"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F59",
+   "ref_id": "F58",
    "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 37, pp. 152-671, 2019, doi: 10.9999/synth.553284.",
-   "topic": "nurse staffing analytics"
+   "citation": "R. Deshmukh et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 40, pp. 138-565, 2019, doi: 10.9999/synth.169501.",
+   "topic": "quality measure automation"
   }
  ],
  "gen_meta": {
-  "text": "For 2026-Q1, the medication reconciliation completion at discharge measure, MED-REC, was reported as a percent-based measure. The source record lists a numerator of 66, a denominator of 265, exclusions of 2, and a reported rate of 25.1 percent. The measure name specifies completion of medication reconciliation at discharge. The event dates recorded for MED-REC were 2026-02-09, 2026-05-02, 2026-06-13, 2026-08-15, and 2026-09-01. No benchmark, target, threshold, or corrective action detail was included in the source record for this measure.\n\nFor the same reporting period, 2026-Q1, the hospital-acquired pressure injury rate measure, HAPI-02, was also reported as a percent-based measure. The source record lists a numerator of 225, a denominator of 1274, exclusions of 32, and a reported rate of 18.12 percent. The measure name identifies the monitored outcome as hospital-acquired pressure injury rate. The event dates recorded for HAPI-02 were 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. No benchmark, target, threshold, or corrective action detail was included in the source record for this measure.\n\nBased strictly on the supplied records, compliance reporting for 2026-Q1 includes measure identifiers, measure names, units, numerators, denominators, exclusions, rates, periods, and event dates for MED-REC and HAPI-02. The records do not provide supporting narrative on methodology, data validation, accountability assignments, performance expectations, or follow-up actions. Therefore, this narrative is limited to the reported measure results and associated event dates without additional interpretation beyond the structured data provided.",
+  "text": "Compliance reporting for the provided 2026 records includes sepsis bundle compliance within 3 hours, 30-day all-cause readmission rate, and a later sepsis bundle compliance record. The sepsis-related measure is aligned with the sepsis surveillance topic represented in the available reference list [F58].\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the 2026-Q1 record reports a numerator of 8, a denominator of 280, exclusions of 7, and a rate of 2.93 percent. The event dates listed for this record are 2026-01-05, 2026-04-13, 2026-04-16, 2026-09-09, and 2026-10-15. These values should be used as the recorded basis for the 2026-Q1 SEP-B1 compliance result.\n\nFor READM-30, \u201c30-day all-cause readmission rate,\u201d the 2026-Q1 record reports a numerator of 146, a denominator of 1060, exclusions of 59, and a rate of 14.59 percent. The event dates listed for this record are 2026-01-04, 2026-04-01, 2026-06-28, 2026-07-12, and 2026-12-27. This record documents the 2026-Q1 readmission measure result as supplied.\n\nFor SEP-B1 in 2026-Q2, the record reports a numerator of 89, a denominator of 1386, exclusions of 82, and a rate of 6.83 percent. The event dates listed for this record are 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06.\n\nOverall, the supplied compliance narrative is limited to the recorded numerators, denominators, exclusions, rates, periods, measure names, units, and event dates. No additional performance interpretation, benchmarking, causation, or trend conclusion is included beyond the structured records provided.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "bad623f152a0f20ba8901e84e60e9b1418d093f57483ad093b8343353896350e",
-  "latency_ms": 8340,
-  "tokens_in": 431,
-  "tokens_out": 735,
+  "prompt_sha256": "3a61e90141fac1d660cf2df1c1f11f9190b63c62a2168e4d1a4e0676bd922939",
+  "latency_ms": 10750,
+  "tokens_in": 564,
+  "tokens_out": 964,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:35:47"
+  "ts": "2026-12-30T19:33:34"
  }
 }

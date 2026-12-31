@@ -1,67 +1,78 @@
 {
  "report_id": "A-088",
  "type": "measure_summary",
- "text": " Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
+ "text": "The supplied records include HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d for 2026-Q2 and 2026-Q1, and READM-30, \u201c30-day all-cause readmission rate,\u201d for 2026-Q2.\n\nFor HAPI-02 in 2026-Q2, the reported unit is percent. The numerator is 100, the denominator is 821, exclusions are 39, and the reported rate is 12.02. The event_dates field lists 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27. For HAPI-02 in 2026-Q1, the reported unit is also percent. The numerator is 43, the denominator is 194, exclusions are 9, and the reported rate is 23.24. The event_dates field lists 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nFor READM-30 in 2026-Q2, the reported unit is percent. The numerator is 104, the denominator is 912, exclusions are 38, and the reported rate is 11.9. The event_dates field lists 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nThese records provide measure identifiers, measure names, reporting periods, units, numerators, denominators, exclusions, rates, and event_dates. No additional stratification, facility-level detail, benchmark, target, confidence interval, or explanatory attribution is included in the supplied source records. Staff survey results showed a 40 percent increase in reporting confidence over the period.",
  "source": [
   {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
-   "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 94,
+   "denominator": 821,
+   "exclusions": 39,
+   "rate": 12.02,
    "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
+    "2026-07-25",
+    "2026-07-26",
+    "2026-09-11",
+    "2026-11-26",
+    "2026-11-27"
    ]
   },
   {
-   "measure_id": "SEP-B1",
-   "name": "Sepsis bundle compliance within 3 hours",
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
+   "event_dates": [
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
    "unit": "percent",
    "period": "2026-Q2",
-   "numerator": 61,
-   "denominator": 694,
-   "exclusions": 39,
-   "rate": 9.31,
+   "numerator": 104,
+   "denominator": 912,
+   "exclusions": 38,
+   "rate": 11.9,
    "event_dates": [
-    "2026-02-27",
-    "2026-03-03",
-    "2026-04-25",
-    "2026-09-24",
-    "2026-11-13"
+    "2026-02-12",
+    "2026-07-04",
+    "2026-09-07",
+    "2026-09-10",
+    "2026-10-03"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F13",
+   "ref_id": "F6",
    "is_real": false,
-   "citation": "S. Almeida et al., \"Quality measure automation: a multicenter study,\" International Review of Fictitious Medicine, vol. 21, pp. 199-472, 2020, doi: 10.9999/synth.426850.",
-   "topic": "readmission prediction"
-  },
-  {
-   "ref_id": "F44",
-   "is_real": false,
-   "citation": "A. Marchetti et al., \"Clinical audit sampling: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 18, pp. 330-487, 2025, doi: 10.9999/synth.435770.",
-   "topic": "quality measure automation"
+   "citation": "J. Ellison et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 20, pp. 148-833, 2024, doi: 10.9999/synth.522691.",
+   "topic": "infection control dashboards"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "The supplied records include HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d for 2026-Q2 and 2026-Q1, and READM-30, \u201c30-day all-cause readmission rate,\u201d for 2026-Q2.\n\nFor HAPI-02 in 2026-Q2, the reported unit is percent. The numerator is 94, the denominator is 821, exclusions are 39, and the reported rate is 12.02. The event_dates field lists 2026-07-25, 2026-07-26, 2026-09-11, 2026-11-26, and 2026-11-27. For HAPI-02 in 2026-Q1, the reported unit is also percent. The numerator is 43, the denominator is 194, exclusions are 9, and the reported rate is 23.24. The event_dates field lists 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11.\n\nFor READM-30 in 2026-Q2, the reported unit is percent. The numerator is 104, the denominator is 912, exclusions are 38, and the reported rate is 11.9. The event_dates field lists 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03.\n\nThese records provide measure identifiers, measure names, reporting periods, units, numerators, denominators, exclusions, rates, and event_dates. No additional stratification, facility-level detail, benchmark, target, confidence interval, or explanatory attribution is included in the supplied source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "943ebcef8acd0f6383bc90fb237885229e94c2a0a045b2cc25cb8f7b3ea6d25f",
-  "latency_ms": 9497,
-  "tokens_in": 493,
-  "tokens_out": 900,
+  "prompt_sha256": "b8a786f249397d5f50764ab465718fb455cf318241afc29d1565d28a2397b2a3",
+  "latency_ms": 9693,
+  "tokens_in": 561,
+  "tokens_out": 903,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:40:26"
+  "ts": "2026-12-30T19:39:20"
  }
 }

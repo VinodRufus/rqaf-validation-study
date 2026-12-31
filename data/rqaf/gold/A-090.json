@@ -2,24 +2,26 @@
  "report_id": "A-090",
  "injections": [
   {
-   "type": "unsupported_citation",
-   "text": "Prior work has established the optimal threshold for this measure [F52].",
-   "severity": "low"
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "HAPI-02",
+   "original": 94,
+   "injected": 101,
+   "severity": "critical"
   },
   {
-   "type": "invalid_citation",
-   "original": "[F52]",
-   "injected": "[F999]",
+   "type": "unsupported_citation",
+   "text": "Prior work has established the optimal threshold for this measure [F57].",
    "severity": "low"
   },
   {
    "type": "hallucinated_claim",
-   "text": "Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+   "text": "An independent registry review confirmed these findings across all sister facilities.",
    "severity": "low"
   },
   {
    "type": "privacy_leak",
-   "text": "Patient record MRN 84921736 was representative of the excluded cases.",
+   "text": "Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
    "severity": "critical"
   }
  ],

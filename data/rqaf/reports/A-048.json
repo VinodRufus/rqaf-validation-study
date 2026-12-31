@@ -1,40 +1,23 @@
 {
  "report_id": "A-048",
  "type": "compliance_narrative",
- "text": "",
+ "text": "Compliance narrative:\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the submitted record identifies the reporting period as 2026-Q1 and the unit as percent. The numerator is 124, the denominator is 547, exclusions are 12, and the reported rate is 23.18 percent. The event dates listed for this measure are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03. Based on the structured record, this measure documents medication reconciliation completion at discharge using the stated numerator, denominator, exclusions, and rate.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the submitted record identifies the reporting period as 2026-Q1 and the unit as percent. The numerator is 43, the denominator is 194, exclusions are 9, and the reported rate is 23.24 percent. The event dates listed for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. Based on the structured record, this measure documents hospital-acquired pressure injury rate performance using the stated numerator, denominator, exclusions, and rate.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the submitted record identifies the reporting period as 2026-Q2 and the unit as percent. The numerator is 104, the denominator is 912, exclusions are 38, and the reported rate is 11.9 percent. The event dates listed for this measure are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03. Based on the structured record, this measure documents 30-day all-cause readmission rate performance using the stated numerator, denominator, exclusions, and rate.\n\nOverall, the compliance record presents measure identifiers, measure names, reporting periods, units, numerators, denominators, exclusions, rates, and event dates for each submitted quality measure.",
  "source": [
   {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
-   "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
-   "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
-   ]
-  },
-  {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
+   "measure_id": "MED-REC",
+   "name": "Medication reconciliation completion at discharge",
+   "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 63,
-   "denominator": 887,
-   "exclusions": 37,
-   "rate": 74.12,
+   "numerator": 124,
+   "denominator": 547,
+   "exclusions": 12,
+   "rate": 23.18,
    "event_dates": [
-    "2026-01-26",
-    "2026-04-14",
-    "2026-06-26",
-    "2026-08-07",
-    "2026-11-02"
+    "2026-04-18",
+    "2026-04-20",
+    "2026-08-08",
+    "2026-10-01",
+    "2026-12-03"
    ]
   },
   {
@@ -42,43 +25,54 @@
    "name": "Hospital-acquired pressure injury rate",
    "unit": "percent",
    "period": "2026-Q1",
-   "numerator": 225,
-   "denominator": 1274,
-   "exclusions": 32,
-   "rate": 18.12,
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
    "event_dates": [
-    "2026-01-19",
-    "2026-05-17",
-    "2026-05-19",
-    "2026-06-27",
-    "2026-12-07"
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 104,
+   "denominator": 912,
+   "exclusions": 38,
+   "rate": 11.9,
+   "event_dates": [
+    "2026-02-12",
+    "2026-07-04",
+    "2026-09-07",
+    "2026-09-10",
+    "2026-10-03"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F48",
+   "ref_id": "F18",
    "is_real": false,
-   "citation": "S. Almeida et al., \"Readmission prediction: a multicenter study,\" International Review of Fictitious Medicine, vol. 28, pp. 360-411, 2019, doi: 10.9999/synth.853833.",
-   "topic": "quality measure automation"
-  },
-  {
-   "ref_id": "F56",
-   "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Nurse staffing analytics: a multicenter study,\" International Review of Fictitious Medicine, vol. 16, pp. 393-878, 2018, doi: 10.9999/synth.947582.",
-   "topic": "sepsis surveillance"
+   "citation": "H. Bergstrom et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 20, pp. 341-621, 2019, doi: 10.9999/synth.337925.",
+   "topic": "clinical audit sampling"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "Compliance narrative:\n\nFor measure MED-REC, \u201cMedication reconciliation completion at discharge,\u201d the submitted record identifies the reporting period as 2026-Q1 and the unit as percent. The numerator is 124, the denominator is 547, exclusions are 12, and the reported rate is 23.18 percent. The event dates listed for this measure are 2026-04-18, 2026-04-20, 2026-08-08, 2026-10-01, and 2026-12-03. Based on the structured record, this measure documents medication reconciliation completion at discharge using the stated numerator, denominator, exclusions, and rate.\n\nFor measure HAPI-02, \u201cHospital-acquired pressure injury rate,\u201d the submitted record identifies the reporting period as 2026-Q1 and the unit as percent. The numerator is 43, the denominator is 194, exclusions are 9, and the reported rate is 23.24 percent. The event dates listed for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. Based on the structured record, this measure documents hospital-acquired pressure injury rate performance using the stated numerator, denominator, exclusions, and rate.\n\nFor measure READM-30, \u201c30-day all-cause readmission rate,\u201d the submitted record identifies the reporting period as 2026-Q2 and the unit as percent. The numerator is 104, the denominator is 912, exclusions are 38, and the reported rate is 11.9 percent. The event dates listed for this measure are 2026-02-12, 2026-07-04, 2026-09-07, 2026-09-10, and 2026-10-03. Based on the structured record, this measure documents 30-day all-cause readmission rate performance using the stated numerator, denominator, exclusions, and rate.\n\nOverall, the compliance record presents measure identifiers, measure names, reporting periods, units, numerators, denominators, exclusions, rates, and event dates for each submitted quality measure.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "c5ebd36327311d8e9826fe3c2629444bc24628623c76da51805c5c686827b707",
-  "latency_ms": 8678,
-  "tokens_in": 632,
-  "tokens_out": 900,
+  "prompt_sha256": "16bcb939398204ab2c1ff6612046e902f810ec3b22bd0dbe6afe6ec0078c93b9",
+  "latency_ms": 10211,
+  "tokens_in": 557,
+  "tokens_out": 938,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:34:25"
+  "ts": "2026-12-30T19:31:54"
  }
 }

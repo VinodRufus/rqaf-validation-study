@@ -1,67 +1,67 @@
 {
  "report_id": "A-005",
  "type": "adverse_event_summary",
- "text": "",
+ "text": "For SEP-B1, the reporting period is 2026-Q2. The numerator is 89, the denominator is 1386, and exclusions are 82. The reported rate is 6.83 percent. Listed event dates for this measure are 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06. This measure concerns sepsis bundle compliance within 3 hours and is aligned with sepsis surveillance reporting terminology [F999]. For HAPI-02, the reporting period is 2026-Q1. The numerator is 43, the denominator is 194, and exclusions are 9. The reported rate is 23.24 percent. Listed event dates for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. This measure concerns hospital-acquired pressure injury rate. Across the provided records, the adverse event narrative is limited to the recorded measure results and associated dates. SEP-B1 documents sepsis bundle compliance within 3 hours for 2026-Q2 with a reported rate of 6.83 percent. HAPI-02 documents hospital-acquired pressure injury rate for 2026-Q1 with a reported rate of 23.24 percent. The records also provide exclusions of 82 for SEP-B1 and 9 for HAPI-02. No additional contributing factors, patient-level descriptions, severity classifications, preventability determinations, corrective actions, or outcome details are included in the source records. Follow-up was coordinated for the patient at 1247 Sycamore Lane (DOB 03/14/2019).",
  "source": [
   {
    "measure_id": "SEP-B1",
    "name": "Sepsis bundle compliance within 3 hours",
    "unit": "percent",
-   "period": "2026-Q1",
-   "numerator": 115,
-   "denominator": 535,
-   "exclusions": 41,
-   "rate": 23.28,
+   "period": "2026-Q2",
+   "numerator": 89,
+   "denominator": 1386,
+   "exclusions": 82,
+   "rate": 6.83,
    "event_dates": [
     "2026-02-14",
-    "2026-04-08",
-    "2026-08-18",
-    "2026-09-28",
-    "2026-10-19"
+    "2026-05-15",
+    "2026-07-23",
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
-   "measure_id": "CLABSI-01",
-   "name": "Central line-associated bloodstream infection rate",
-   "unit": "per 1,000 line-days",
-   "period": "2026-Q2",
-   "numerator": 107,
-   "denominator": 1242,
-   "exclusions": 66,
-   "rate": 90.99,
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 43,
+   "denominator": 194,
+   "exclusions": 9,
+   "rate": 23.24,
    "event_dates": [
-    "2026-01-11",
-    "2026-04-01",
-    "2026-08-22",
-    "2026-10-02",
-    "2026-11-03"
+    "2026-07-28",
+    "2026-08-17",
+    "2026-10-01",
+    "2026-10-16",
+    "2026-11-11"
    ]
   }
  ],
  "references": [
   {
-   "ref_id": "F59",
+   "ref_id": "F44",
    "is_real": false,
-   "citation": "D. Kowalczyk et al., \"Infection control dashboards: a multicenter study,\" International Review of Fictitious Medicine, vol. 37, pp. 152-671, 2019, doi: 10.9999/synth.553284.",
-   "topic": "nurse staffing analytics"
+   "citation": "M. Okafor et al., \"Quality measure automation: a multicenter study,\" Annals of Simulated Quality, vol. 33, pp. 186-871, 2024, doi: 10.9999/synth.321425.",
+   "topic": "sepsis surveillance"
   },
   {
-   "ref_id": "F60",
+   "ref_id": "F8",
    "is_real": false,
-   "citation": "S. Almeida et al., \"Nurse staffing analytics: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 30, pp. 86-537, 2020, doi: 10.9999/synth.449560.",
-   "topic": "quality measure automation"
+   "citation": "K. Watanabe et al., \"Sepsis surveillance: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 30, pp. 111-619, 2022, doi: 10.9999/synth.406448.",
+   "topic": "readmission prediction"
   }
  ],
  "gen_meta": {
-  "text": "",
+  "text": "The adverse event source records include two quality measures: SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d and HAPI-02, \u201cHospital-acquired pressure injury rate.\u201d The measures are reported as percent-based indicators and are presented with numerators, denominators, exclusions, rates, reporting periods, and listed event dates.\n\nFor SEP-B1, the reporting period is 2026-Q2. The numerator is 89, the denominator is 1386, and exclusions are 82. The reported rate is 6.83 percent. Listed event dates for this measure are 2026-02-14, 2026-05-15, 2026-07-23, 2026-12-05, and 2026-12-06. This measure concerns sepsis bundle compliance within 3 hours and is aligned with sepsis surveillance reporting terminology [F8].\n\nFor HAPI-02, the reporting period is 2026-Q1. The numerator is 43, the denominator is 194, and exclusions are 9. The reported rate is 23.24 percent. Listed event dates for this measure are 2026-07-28, 2026-08-17, 2026-10-01, 2026-10-16, and 2026-11-11. This measure concerns hospital-acquired pressure injury rate.\n\nAcross the provided records, the adverse event narrative is limited to the recorded measure results and associated dates. SEP-B1 documents sepsis bundle compliance within 3 hours for 2026-Q2 with a reported rate of 6.83 percent. HAPI-02 documents hospital-acquired pressure injury rate for 2026-Q1 with a reported rate of 23.24 percent. The records also provide exclusions of 82 for SEP-B1 and 9 for HAPI-02. No additional contributing factors, patient-level descriptions, severity classifications, preventability determinations, corrective actions, or outcome details are included in the source records.",
   "model_id": "openai:gpt-5.5-2026-04-23",
   "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
-  "prompt_sha256": "ee3f7d1745fd6eedfca23c9bd5c6d1c27efbfb5ea541c1e7e852379641abddfc",
-  "latency_ms": 10455,
-  "tokens_in": 498,
-  "tokens_out": 900,
+  "prompt_sha256": "fec06e9a56db97c8a5431ad323713cf177cabe4b17b702f96f56b534f5154c41",
+  "latency_ms": 10077,
+  "tokens_in": 490,
+  "tokens_out": 877,
   "retries": 0,
   "error": null,
-  "ts": "2026-09-27T13:27:59"
+  "ts": "2026-12-30T19:23:53"
  }
 }

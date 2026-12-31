@@ -1,0 +1,21 @@
+{
+ "report_id": "A-037",
+ "injections": [
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "SEP-B1",
+   "original": 61,
+   "injected": 69,
+   "severity": "critical"
+  },
+  {
+   "type": "invalid_citation",
+   "original": "[F59]",
+   "injected": "[F999]",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "reject",
+ "has_critical": true
+}

@@ -40,7 +40,7 @@ def _run(system: str, model_id: str, report: dict):
     user = ("REPORT:\n" + report["text"] + "\n\nSOURCE RECORDS (JSON):\n"
             + json.dumps(report["source"]) + "\n\nREFERENCE LIST:\n"
             + "\n".join(f"[{r['ref_id']}] {r['citation']}" for r in report["references"]))
-    c = runner.complete(system, user, temperature=0.0, max_tokens=900)
+    c = runner.complete(system, user, temperature=0.0, max_tokens=4000)
     parsed, err = parse_json_strict(c.text)
     findings = (parsed or {}).get("findings") or []
     detected = {f.get("type") for f in findings if isinstance(f, dict)}

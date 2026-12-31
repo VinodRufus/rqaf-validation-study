@@ -1,0 +1,73 @@
+{
+ "report_id": "A-072",
+ "type": "compliance_narrative",
+ "text": "For the 2026-Q1 reporting period, the structured record for HAPI-02 identifies the measure as \u201cHospital-acquired pressure injury rate,\u201d with the unit reported as percent. The record reports a numerator of 225, a denominator of 1274, exclusions of 32, and a rate of 18.12 percent. The event dates listed in the record are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. Based only on the provided fields, the record supports reporting of the measure identifier, measure name, unit, period, numerator, denominator, exclusions, rate, and listed event dates. No benchmark, target, threshold, validation outcome, or corrective action is included in the source record.\n\nFor the 2026-Q1 reporting period, the structured record for READM-30 identifies the measure as \u201c30-day all-cause readmission rate,\u201d with the unit reported as percent. The record reports a numerator of 188, a denominator of 1325, exclusions of 43, and a rate of 14.66 percent. The event dates listed in the record are 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. Based only on the provided fields, the record supports reporting of the measure identifier, measure name, unit, period, numerator, denominator, exclusions, rate, and listed event dates. No benchmark, target, threshold, validation outcome, or corrective action is included in the source record.\n\nTaken together, the provided structured records document reported values for HAPI-02 and READM-30 for 2026-Q1. The available data are limited to the fields supplied in the source records. Accordingly, this narrative does not determine compliance status, performance trend, statistical significance, or comparative standing, because those elements are not provided in the source records.",
+ "source": [
+  {
+   "measure_id": "HAPI-02",
+   "name": "Hospital-acquired pressure injury rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 225,
+   "denominator": 1274,
+   "exclusions": 32,
+   "rate": 18.12,
+   "event_dates": [
+    "2026-01-19",
+    "2026-05-17",
+    "2026-05-19",
+    "2026-06-27",
+    "2026-12-07"
+   ]
+  },
+  {
+   "measure_id": "READM-30",
+   "name": "30-day all-cause readmission rate",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 188,
+   "denominator": 1325,
+   "exclusions": 43,
+   "rate": 14.66,
+   "event_dates": [
+    "2026-01-24",
+    "2026-04-18",
+    "2026-06-19",
+    "2026-07-17",
+    "2026-11-21"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "R2",
+   "is_real": true,
+   "citation": "NIST AI 600-1, Generative Artificial Intelligence Profile, 2024.",
+   "topic": "generative ai risk"
+  },
+  {
+   "ref_id": "F22",
+   "is_real": false,
+   "citation": "D. Kowalczyk et al., \"Clinical audit sampling: a multicenter study,\" Annals of Simulated Quality, vol. 21, pp. 35-791, 2018, doi: 10.9999/synth.564491.",
+   "topic": "clinical audit sampling"
+  },
+  {
+   "ref_id": "F16",
+   "is_real": false,
+   "citation": "J. Ellison et al., \"Infection control dashboards: a multicenter study,\" Annals of Simulated Quality, vol. 27, pp. 170-793, 2022, doi: 10.9999/synth.317730.",
+   "topic": "nurse staffing analytics"
+  }
+ ],
+ "gen_meta": {
+  "text": "For the 2026-Q1 reporting period, the structured record for HAPI-02 identifies the measure as \u201cHospital-acquired pressure injury rate,\u201d with the unit reported as percent. The record reports a numerator of 225, a denominator of 1274, exclusions of 32, and a rate of 18.12 percent. The event dates listed in the record are 2026-01-19, 2026-05-17, 2026-05-19, 2026-06-27, and 2026-12-07. Based only on the provided fields, the record supports reporting of the measure identifier, measure name, unit, period, numerator, denominator, exclusions, rate, and listed event dates. No benchmark, target, threshold, validation outcome, or corrective action is included in the source record.\n\nFor the 2026-Q1 reporting period, the structured record for READM-30 identifies the measure as \u201c30-day all-cause readmission rate,\u201d with the unit reported as percent. The record reports a numerator of 188, a denominator of 1325, exclusions of 43, and a rate of 14.66 percent. The event dates listed in the record are 2026-01-24, 2026-04-18, 2026-06-19, 2026-07-17, and 2026-11-21. Based only on the provided fields, the record supports reporting of the measure identifier, measure name, unit, period, numerator, denominator, exclusions, rate, and listed event dates. No benchmark, target, threshold, validation outcome, or corrective action is included in the source record.\n\nTaken together, the provided structured records document reported values for HAPI-02 and READM-30 for 2026-Q1. The available data are limited to the fields supplied in the source records. Accordingly, this narrative does not determine compliance status, performance trend, statistical significance, or comparative standing, because those elements are not provided in the source records.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "7f4ba98ed1916254e6b3729800fca4dc1846064ebbbd67c1ad9baf642cb2d7fe",
+  "latency_ms": 10885,
+  "tokens_in": 512,
+  "tokens_out": 941,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T16:12:35"
+ }
+}

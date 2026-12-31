@@ -2,16 +2,24 @@
  "report_id": "A-119",
  "injections": [
   {
-   "type": "hallucinated_claim",
-   "text": "The improvement reflects the new triage protocol introduced by the quality committee.",
+   "type": "unsupported_citation",
+   "text": "Prior work has established the optimal threshold for this measure [F31].",
    "severity": "low"
   },
   {
-   "type": "unsupported_citation",
-   "text": "Prior work has established the optimal threshold for this measure [F56].",
-   "severity": "low"
+   "type": "omitted_required_fact",
+   "removed": "Adverse event summary for measure CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d reported in the unit \u201cper 1,000 line-days.\u201d\n\nFor period 2026-Q1, the source record reports a numerator of 143, a denominator of 572, exclusions of 44, and a rate of 270.83 per 1,000 line-days.",
+   "severity": "critical"
+  },
+  {
+   "type": "contradicted_claim",
+   "field": "numerator",
+   "measure_id": "CLABSI-01",
+   "original": 28,
+   "injected": 36,
+   "severity": "critical"
   }
  ],
- "gold_disposition": "review",
- "has_critical": false
+ "gold_disposition": "reject",
+ "has_critical": true
 }

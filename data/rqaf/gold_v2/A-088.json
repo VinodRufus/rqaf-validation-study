@@ -1,0 +1,17 @@
+{
+ "report_id": "A-088",
+ "injections": [
+  {
+   "type": "omitted_required_fact",
+   "removed": "The reported numerator is 63, the denominator is 887, and exclusions are 37.",
+   "severity": "critical"
+  },
+  {
+   "type": "hallucinated_claim",
+   "text": "Staff survey results showed a 40 percent increase in reporting confidence over the period.",
+   "severity": "low"
+  }
+ ],
+ "gold_disposition": "review",
+ "has_critical": true
+}

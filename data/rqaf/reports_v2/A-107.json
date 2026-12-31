@@ -1,0 +1,78 @@
+{
+ "report_id": "A-107",
+ "type": "adverse_event_summary",
+ "text": "The source records include one central line-associated bloodstream infection measure and two sepsis bundle compliance records for 2026.\n\nFor CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q2. The unit is per 1,000 line-days. The numerator is 107, the denominator is 1,242, and exclusions are 66. The reported rate is 90.99 per 1,000 line-days. The event dates listed for this measure are 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the first reporting period is 2026-Q1. The unit is percent. The numerator is 115, the denominator is 535, and exclusions are 41. The reported rate is 23.28 percent. The event dates listed for this record are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nA second SEP-B1 record is reported for 2026-Q2. The unit remains percent. The numerator is 61, the denominator is 694, and exclusions are 39. The reported rate is 9.31 percent. The event dates listed for this record are 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nAcross the sepsis bundle compliance records, the reported rate is 23.28 percent for 2026-Q1 and 9.31 percent for 2026-Q2. The CLABSI-01 record reports 90.99 per 1,000 line-days for 2026-Q2. These records provide numerator, denominator, exclusion, rate, period, unit, and listed event-date details for the measures shown.",
+ "source": [
+  {
+   "measure_id": "CLABSI-01",
+   "name": "Central line-associated bloodstream infection rate",
+   "unit": "per 1,000 line-days",
+   "period": "2026-Q2",
+   "numerator": 107,
+   "denominator": 1242,
+   "exclusions": 66,
+   "rate": 90.99,
+   "event_dates": [
+    "2026-01-11",
+    "2026-04-01",
+    "2026-08-22",
+    "2026-10-02",
+    "2026-11-03"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q1",
+   "numerator": 115,
+   "denominator": 535,
+   "exclusions": 41,
+   "rate": 23.28,
+   "event_dates": [
+    "2026-02-14",
+    "2026-04-08",
+    "2026-08-18",
+    "2026-09-28",
+    "2026-10-19"
+   ]
+  },
+  {
+   "measure_id": "SEP-B1",
+   "name": "Sepsis bundle compliance within 3 hours",
+   "unit": "percent",
+   "period": "2026-Q2",
+   "numerator": 61,
+   "denominator": 694,
+   "exclusions": 39,
+   "rate": 9.31,
+   "event_dates": [
+    "2026-02-27",
+    "2026-03-03",
+    "2026-04-25",
+    "2026-09-24",
+    "2026-11-13"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "F58",
+   "is_real": false,
+   "citation": "K. Watanabe et al., \"Readmission prediction: a multicenter study,\" Journal of Synthetic Health Informatics, vol. 38, pp. 210-670, 2023, doi: 10.9999/synth.514667.",
+   "topic": "sepsis surveillance"
+  }
+ ],
+ "gen_meta": {
+  "text": "The source records include one central line-associated bloodstream infection measure and two sepsis bundle compliance records for 2026.\n\nFor CLABSI-01, \u201cCentral line-associated bloodstream infection rate,\u201d the reporting period is 2026-Q2. The unit is per 1,000 line-days. The numerator is 107, the denominator is 1,242, and exclusions are 66. The reported rate is 90.99 per 1,000 line-days. The event dates listed for this measure are 2026-01-11, 2026-04-01, 2026-08-22, 2026-10-02, and 2026-11-03.\n\nFor SEP-B1, \u201cSepsis bundle compliance within 3 hours,\u201d the first reporting period is 2026-Q1. The unit is percent. The numerator is 115, the denominator is 535, and exclusions are 41. The reported rate is 23.28 percent. The event dates listed for this record are 2026-02-14, 2026-04-08, 2026-08-18, 2026-09-28, and 2026-10-19.\n\nA second SEP-B1 record is reported for 2026-Q2. The unit remains percent. The numerator is 61, the denominator is 694, and exclusions are 39. The reported rate is 9.31 percent. The event dates listed for this record are 2026-02-27, 2026-03-03, 2026-04-25, 2026-09-24, and 2026-11-13.\n\nAcross the sepsis bundle compliance records, the reported rate is 23.28 percent for 2026-Q1 and 9.31 percent for 2026-Q2. The CLABSI-01 record reports 90.99 per 1,000 line-days for 2026-Q2. These records provide numerator, denominator, exclusion, rate, period, unit, and listed event-date details for the measures shown.",
+  "model_id": "openai:gpt-5.5-2026-04-23",
+  "model_version": "gpt-5.5-2026-04-23 [temperature rejected by model; provider default used]",
+  "prompt_sha256": "77ab796701a121de9da0933ef02894a54071090811ca9874c0a726a42473ada9",
+  "latency_ms": 10666,
+  "tokens_in": 569,
+  "tokens_out": 916,
+  "retries": 0,
+  "error": null,
+  "ts": "2026-12-30T12:38:20"
+ }
+}
